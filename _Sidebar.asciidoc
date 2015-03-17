@@ -1,4 +1,4 @@
-==Main Topics==
+== Main Topics ==
 
 * https://github.com/brianhigh/research-computing/wiki/infosystems.asciidoc[Information Systems]
 * https://github.com/brianhigh/research-computing/wiki/sysanal.asciidoc[Systems Analysis]
