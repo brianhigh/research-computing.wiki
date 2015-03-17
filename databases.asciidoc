@@ -41,13 +41,14 @@ specific languages like Structured Query Language later in the
 presentation.
 
 * Types
-* Flat
-* Relational
-* NoSQL (various storage models)
+** Flat
+** Relational
+** NoSQL (various storage models)
+
 * Query Languages
-* SQL
-* CQL
-* Etc.
+** SQL
+** CQL
+** Etc.
 
 [[key-terms]]
 Key Terms
@@ -136,6 +137,11 @@ very lightweight in resource usage, atleast when they are small in size.
 For databases using CSV or similar formats, you can even edit the
 database using a basic text editor.
 
+Despite the limitations, there are situations where a flat file is a
+reasonable choice. For example, recording sensor data from a temperature
+and pressure sensor. This data tends to consist of timestamped rows with
+sensor readings, with each file named after the sensor.
+
 That said, it's generally best to not go with a flat file database for
 storage. If at some point you find that your needs change, converting to
 a more capable format, could become a rather daunting task.
@@ -145,21 +151,6 @@ a more capable format, could become a rather daunting task.
 * No builtin concurrent access
 * No indexing
 * Lacks builtin consistency checking
-
-[[flat-file-continued]]
-Flat File Continued
--------------------
-
-Show a CSV file, demonstrate adding an entry, etc.
-
-* show screenshot or demo of flat file
-
-[[flat-file-examples]]
-Flat File Examples
-------------------
-
-* When to use it
-* Recording temperature from a single sensor
 
 [[relational]]
 Relational
@@ -173,10 +164,11 @@ them via a customer identification number.
 
 Relational databases are basically the jack of all trades in the
 database world. They are highly flexible enabling them to meet the
-widest number of use cases. But, that flexibility comes at a price. You
-have to tell the database about the data you plan to store. In other
-words, a relational database requires a schema to define the structure
-of your data, and how it relates.
+widest number of use cases, such as recording suervey results. But,
+that flexibility comes at a price. You have to tell the database about
+the data you plan to store. In other words, a relational database
+requires a schema to define the structure of your data, and how it
+relates.
 
 Virtually all of them support ODBC or Open Database Connectivity, which
 is a standardized interface between an operating system or programming
@@ -214,23 +206,6 @@ converting to one.
 * MySQL
 * SQLite
 * Microsoft SQL Server
-
-[[relational-continued]]
-Relational Continued
---------------------
-
-Use MySQL Workbench to create a couple of related tables, and show their
-relations
-
-* Show screenshot or demo of relational DB
-
-[[relational-examples]]
-Relational Examples
--------------------
-
-* When to use it
-* Tracking multiple samples and locations
-* Recording survey and interview answers
 
 [[nosql]]
 NoSQL
@@ -292,18 +267,9 @@ in your field are using to solve their problems.
 
 http://en.wikipedia.org/wiki/NoSQL#Types_of_NoSQL_databases
 
-* Show the different data storage models
 * Key/Value
 * Document
 * Column
-
-[[nosql-examples]]
-NoSQL Examples
---------------
-
-* When to use it
-* Recording high resolution (frequent) data from multiple sensors or
-locations
 
 [[query-languages]]
 Query Languages
@@ -354,8 +320,6 @@ database. And, DELETE, which removes records from the database.
 * ANSI Standard
 * Proprietary Extensions
 * Widely Supported
-
-Cut to a demo of using SQL with MySQL Workbench.
 
 [[other-query-languages]]
 Other Query Languages
