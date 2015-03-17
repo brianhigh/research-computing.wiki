@@ -148,8 +148,7 @@ we need various types of systems.
 
 '''''
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Pair_programming_1.jpg/640px-Pair_programming_1.jpg[paired
-programming]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Pair_programming_1.jpg/640px-Pair_programming_1.jpg[paired programming, height=320]
 
 Source:
 http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg[Ted & Ian,
@@ -344,8 +343,7 @@ http://en.wikipedia.org/wiki/Waterfall_model[Waterfall model]. It has
 basically same same steps as the SDLC, but visualizes them as cascading
 stair-steps instead of a circle.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Waterfall_model.svg/640px-Waterfall_model.svg.png[Waterfall
-model]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Waterfall_model.svg/640px-Waterfall_model.svg.png["Waterfall model", height=350]
 
 Source:
 http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
