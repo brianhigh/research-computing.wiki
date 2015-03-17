@@ -91,7 +91,7 @@ http://en.wikipedia.org/wiki/Data_journalism[data journalism]. Of
 course, the analysis may make use of _cloud computing_ in terms of cloud
 storage and processing.
 
-==Credit==
+=== Copyright ===
 
 This page was copied from the https://github.com/brianhigh/computing-basics/wiki/buzzwords[Computing Basics Wiki]. Copyright © The
 https://github.com/brianhigh/computing-basics[Computing Basics Team].
