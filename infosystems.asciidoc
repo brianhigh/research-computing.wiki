@@ -215,8 +215,8 @@ http://en.wikipedia.org/wiki/Software_development_process[software
 development process] using several different approaches. Let's take a
 look at a few of the most popular models.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Three_software_development_patterns_mashed_together.svg/507px-Three_software_development_patterns_mashed_together.svg.png[Software
-Development Types]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Three_software_development_patterns_mashed_together.svg/507px-Three_software_development_patterns_mashed_together.svg.png["Software
+Development Types", height=507]
 
 Source:
 http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg[Beao
@@ -234,7 +234,7 @@ development life cycle (SDLC)] is the classic model. It involves lots of
 up-front planning and is risk averse.
 
 http://en.wikipedia.org/wiki/Waterfall_model[Waterfall development] is
-another and "old school" favorite, It's ike the SDLC but does not offer
+another and "old school" favorite, It's like the SDLC but does not offer
 any sort of feedback loop.
 
 http://en.wikipedia.org/wiki/Software_prototyping[Prototyping] is a
@@ -254,7 +254,7 @@ The idea is that the _entire process_ is repeated over and over until
 you are finally satisfied.
 
 http://en.wikipedia.org/wiki/Rapid_application_development[Rapid
-application development (RAD)] focusses on development more than
+application development (RAD)] focuses on development more than
 up-front planning.
 
 http://en.wikipedia.org/wiki/Agile_software_development[Agile
@@ -284,8 +284,7 @@ Since information systems are so complex, it is very helpful to follow a
 standard development model to make sure you take care of all of the
 little details without missing any.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png[SDLC
-cycle]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=360]
 
 Source:
 http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
