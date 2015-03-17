@@ -1,0 +1,9 @@
+The latest version of this document is online at:
+https://github.com/brianhigh/research-computing/wiki Copyright © The
+https://github.com/brianhigh/research-computing[Research Computing Team].
+This information is provided for educational purposes only. See
+https://github.com/brianhigh/research-computing/blob/master/LICENSE[LICENSE]
+for more information.
+https://creativecommons.org/licenses/by/4.0/[Creative Commons
+Attribution 4.0 International Public License].
+

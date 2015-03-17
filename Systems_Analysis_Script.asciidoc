@@ -1,0 +1,541 @@
+[[systems-analysis]]
+Systems Analysis
+----------------
+
+[[research-computing-and-data-management]]
+Research Computing and Data Management
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+http://github.com/brianhigh/research-computing
+
+ This work is licensed under a Creative Commons Attribution-ShareAlike
+4.0 International License.
+
+[[introduction]]
+Introduction
+------------
+
+Investing time and money into a computer or information system without a
+clear course of action can be expensive and wasteful. By taking some
+time to fully consider the issue at hand and pursue a disciplined
+approach to finding a practical solution, you greatly increase your odds
+of success and decrease costs. We call this process _Systems Analysis_.
+
+[[systems-development-life-cycle]]
+Systems Development Life Cycle
+------------------------------
+
+Systems analysis is an important part of an overall approach to _systems
+development_.
+
+The life of an information system follows a cycle. The classic
+development model is called the Systems Development Life Cycle, or SDLC.
+
+[[planning-phase]]
+Planning Phase
+~~~~~~~~~~~~~~
+
+The
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Planning]
+phase defines the primary issue (_problem_ or _goal_) and performs a
+http://en.wikipedia.org/wiki/Feasibility_study[feasibility study]. Here,
+you clarify the project scope, compare your best options, and come up
+with a plan.
+
+[[analysis-phase]]
+Analysis Phase
+~~~~~~~~~~~~~~
+
+The
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
+phase focusses on the issue, defined previously, and studies its role in
+the current (or proposed) system. The system is explored, piece by
+piece, in light of the project goals, to determine system requirements.
+
+[[design-phase]]
+Design Phase
+~~~~~~~~~~~~
+
+In the
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#Design[Design]
+phase, a detailed model of the proposed system is created. Various
+components or modules address each of the requirements identified
+earlier.
+
+[[implementation-phase]]
+Implementation Phase
+~~~~~~~~~~~~~~~~~~~~
+
+During the
+http://en.wikipedia.org/wiki/Implementation#Information_Technology_.28IT.29[Implementation]
+phase, a working system is built from the design and put into use.
+
+[[maintenance-phase]]
+Maintenance Phase
+~~~~~~~~~~~~~~~~~
+
+The http://en.wikipedia.org/wiki/Software_maintenance[Maintenance] phase
+includes ongoing updates and evaluation. As changes are needed, the
+cycle repeats with more planning, analysis, and so on.
+
+ Source:
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]
+
+We will take a closer look at the
+*http://en.wikipedia.org/wiki/Systems_analysis[systems analysis]* phase
+next.
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png[SDLC
+cycle]
+
+ Source:
+http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
+CC BY-SA 3.0, (Wikimedia)]
+
+[[what-will-you-need]]
+What will you need?
+-------------------
+
+Essentially, in _http://en.wikipedia.org/wiki/Systems_analysis[Systems
+analysis]_ we answer the question, "_What will you need_ to reach your
+goal?" In other words, *"What are your requirements?"*
+
+A *primary goal* of this course is to help you develop your skills in
+_http://en.wikipedia.org/wiki/Requirements_analysis[requirements
+analysis]_.
+
+http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] helps
+you *clarify your project needs* and *plan ahead* in order to _obtain
+and allocate_ *critical resources*.
+
+The main idea here is ...
+
+______________________________________________________________
+If you don't _know_ what you _need_, how can you _ask_ for it?
+______________________________________________________________
+
+[[systems-analysis-1]]
+Systems Analysis
+----------------
+
+After completing an initial
+http://en.wikipedia.org/wiki/Feasibility_study[feasibility study] to
+"determine if creating a new or improved system is a viable solution",
+proposing the project, and gaining approval from
+http://en.wikipedia.org/wiki/Project_stakeholder[stakeholders], you may
+then conduct a http://en.wikipedia.org/wiki/Systems_analysis[systems
+analysis].
+
+http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] will
+involve "http://en.wikipedia.org/wiki/Work_breakdown_structure[breaking
+down] the system in different pieces to analyze the situation,
+*analyzing project goals*, breaking down what needs to be created and
+attempting to *engage users* so that
+*http://en.wikipedia.org/wiki/Requirements_analysis[definite
+requirements]* can be defined."
+
+ Source:
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]
+
+[[systems-analysis-definition]]
+Systems Analysis Definition
+---------------------------
+
+So, what, exactly, _is_ "Systems Analysis"?
+
+* "A _system_ is a set of interacting or interdependent components"1
+* _Analysis_ means "to take apart"2
+
+Lonnie D. Bentley, author of _Systems Analysis and Design for the Global
+Enterprise_, writes:
+
+________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] is a
+problem solving technique that decomposes a system into its component
+pieces for the purpose of the studying how well those component parts
+work and interact to accomplish their purpose.3
+________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+We will accomplish this analysis by working through a series of
+http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[five
+phases].
+
+ 1. Source: http://en.wikipedia.org/wiki/System[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0] 2. Source:
+http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0] 3. Source: _Systems Analysis and Design for the Global
+Enterprise 7th ed._, by Lonnie D. Bentley, as quoted by
+http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia]
+
+[[systems-analysis-phases]]
+Systems Analysis Phases
+-----------------------
+
+Systems Analysis has its own series of phases. We will look at each of
+these one by one.
+
+image:./images/systems_analysis_01.png[systems analysis phases]
+
+During http://en.wikipedia.org/wiki/Scope_%28project_management%29[Scope
+definition], we establish our system boundaries. In our
+http://en.wikipedia.org/wiki/Problem_statement[Problem analysis] phase,
+we identify the symptoms and causes. Our
+http://en.wikipedia.org/wiki/Requirements_analysis[Requirements
+analysis] determines our system goals. The
+http://en.wikipedia.org/wiki/Systems_design#Logical_design[Logical
+design] phase models relationships within the system. And our
+http://en.wikipedia.org/wiki/Decision_analysis[Decision analysis]
+evaluates the various alternatives.
+
+ Source:
+http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]
+
+[[scope-definition]]
+Scope Definition
+----------------
+
+So, do we mean by _scope_?
+
+_______________________________________________________________________________________________________________________________________________________________________
+*Scope* involves _getting information_ required to start a project, and
+the _features_ the product would need to have in order to meet its
+_stakeholders requirements_.
+_______________________________________________________________________________________________________________________________________________________________________
+
+Put another way, _project_ scope defines the _work to be done_ whereas
+_product_ scope is concerned with the _desired features and functions_.
+
+By being careful to define scope _early on_, we can be more watchful for
+_scope creep_.
+
+___________________________________________________________________________________________________________________________________________________
+*Scope creep* is [...] the _incremental expansion_ of the scope of a
+project [...], while nevertheless _failing to adjust_ the schedule and
+budget.
+___________________________________________________________________________________________________________________________________________________
+
+ Source:
+http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]
+
+[[problem-analysis]]
+Problem Analysis
+----------------
+
+Problem analysis is critical. When we say, _problem_, we can also think
+_goal_, _research question_, or _issue_. If you don't get this right,
+you can waste a lot of time and money solving the _wrong problem_ or
+address a _non-issue_.
+
+We can summarize the key points of problem analysis (with some help from
+Jenette Nagy of Kansas University) as:
+
+* Define and clarify the problem (or issue)
+** _What exactly are we trying to solve?_
+* Determine the problem's importance
+** _How much does it matter?_
+* Assess the feasibility of solving the problem
+** _Do we have the resources we need?_
+* Consider any negative impacts (unintended consequences)
+** _What could go wrong?_
+* Prioritize problems to solve (bottlenecks? low-hanging fruit?)
+** _What are the most critical issues?_
+* Answer: _what_, _why_, _who_, _when_, _where_, and _how much_?
+** _Drill down into the problem with all kinds of questions to expose
+dependencies._
+* Find *causes* (especially
+http://en.wikipedia.org/wiki/Root_cause_analysis[root cause]) and
+*symptoms* (effects)
+** _What is really going on here?_
+
+ Source:
+http://ctb.ku.edu/en/table-of-contents/analyze/analyze-community-problems-and-solutions/define-analyze-problem/main[Jenette
+Nagy, Kansas University, CC BY-NC-SA 3.0 US]
+
+[[root-cause-analysis]]
+Root Cause Analysis
+-------------------
+
+There are several methods of root cause analysis, but one simple one is
+...
+
+_"Ask Why Five Times"_
+
+image:http://upload.wikimedia.org/wikipedia/commons/2/20/Root_Cause_Analysis_Tree_Diagram.jpg[Ask
+Why Five Times]
+
+... where you keep asking "Why? But, why? But, Why?" over and over again
+until there is a clear root cause that you can actually do something
+about.
+
+A real example is mentioned in
+http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask
+Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
+(wikibooks.org)], where the US National Park Service was able to slow
+the rate of deterioration of the Jefferson memorial simply by changing
+the lighting schedule.
+
+This method may also be used in Requirements Analysis.
+
+ Source:
+http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless,
+CC BY-SA 3.0 Unported (Wikimedia)] See also:
+http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask
+Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
+(Wikibooks)]
+
+[[requirements-analysis]]
+Requirements Analysis
+---------------------
+
+* http://en.wikipedia.org/wiki/Requirements_analysis#Overview[Elicit,
+Analyze, and Record (EAR)]:
+* System and project
+http://en.wikipedia.org/wiki/Requirements_analysis[requirements]
+
+EAR Analysis is all about _listening_.
+
+Gather requirements by interviewing stakeholders. Observe how people
+currently do their work or use the system. Make sure the requirements
+are detailed, clear, unambigious, and comprehensive. Document the
+requirements as a list, in diagrams, or narratives.
+
+As an example, in Spring 2014, we held a meeting with our graduate
+students and asked them about what sort of computing needs they had. We
+had a discussion, _listened_ to what they had to say, summarized the
+main concerns, and documented them.
+
+* Further elucidate
+http://en.wikipedia.org/wiki/Requirements_analysis#Measurable_goals[Measurable
+goals]
+
+By continuing to ask questions like "Why? ... Why? ... Why? ...", get
+more specific until the goals become quantifiable. Measured goals are
+easier to meet since you can measure your progress in achieving them.
+
+Mission objectives determine the goals. Compare the stated goals against
+mission objectives to produce a small set of critical, measured goals.
+
+* Output:
+http://en.wikipedia.org/wiki/Requirements_specification[Requirements
+specification]
+
+This document will be used in the _logical design_ phase to model the
+relationships within the system. So, it should be clear and thorough.
+The more specific and unambiguous this specification is, the easier it
+will be to design the system to meet the requirements.
+
+One way to be more clear is to organize the requirements by type.
+
+ Source: http://en.wikipedia.org/wiki/Requirements_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]
+
+[[requirements-categories]]
+Requirements Categories
+~~~~~~~~~~~~~~~~~~~~~~~
+
+You may categorize requirements according to several important types:
+
+http://en.wikipedia.org/wiki/Requirements_analysis#Types_of_Requirements[Types
+of requirements]:
+
+Operational requirements are the *utility, effectiveness, and
+deployment* needs, with repect to practical use of the system within the
+overall operation. These are the *customer Requirements*.
+
+http://en.wikipedia.org/wiki/Functional_requirement[Functional]
+requirements are specific things the system must *do*.
+
+http://en.wikipedia.org/wiki/Non-functional_requirement[Non-functional]
+requirements are specific things the system must *provide*.
+
+http://en.wikipedia.org/wiki/Systems_architecture[Architectural]
+requirements define how the system must be *structured*, in other words,
+how the components must *interrelate*.
+
+Behavioral requirements describe how *users* and other systems will
+*interact* with the system and how the *system* will respond.
+
+Performance requirements define *how well* the systems needs to do
+things, *measured* in terms of quantity, quality, coverage, timeliness
+or readiness.
+
+While there are other ways to group requirements, these are the most
+significant categories.
+
+[[requirements-modeling-example]]
+Requirements Modeling: Example
+------------------------------
+
+Another way to make requirements clear is through _requirements
+modeling_. Here is an example of modeling behavioral requirements with a
+http://en.wikipedia.org/wiki/Use_case[Use Case Diagram].
+
+*Survey Data System*
+
+The behavioral requirements are stated in *role* _goal_ format.
+
+* *Researcher* _uploads survey_.
+* *Subject* _takes survey_.
+* *Subject* _uploads results_.
+* *Researcher* _downloads results_.
+
+Gramatically speaking, the role is the _subject_ and the goal is stated
+as a _verb_ and its _object_. Each of these requirements forms the basis
+of a _use case_.
+
+[[use-case-diagram]]
+Use Case Diagram
+~~~~~~~~~~~~~~~~
+
+The http://en.wikipedia.org/wiki/Use_case[Use Case Diagram] is a
+standard means of showing these requirements pictorially.
+
+image:https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/research_survey_data_system.png[research
+survey data system]
+
+ Source:
+https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png[Brian
+High, Github], http://creativecommons.org/publicdomain/zero/1.0/[Public
+Domain, CC0 1.0]
+
+Here, human _actors_ are depicted as stick figures. These are the
+*roles*. The _goal_ is the line connecting the role to a system activity
+or function, shown as an oval. In this example, the _system_ is drawn as
+a box with the actors outside the box. The reason is that the system's
+_product scope_ was defined to be the electronic data system. The human
+actors interact with that system. The information flowing to and from an
+actor, as well as data flows within a system, will be modeled in the
+_logical design_.
+
+[[logical-design]]
+Logical Design
+--------------
+
+Once system behaviours have been modeled from the perspective of user
+interaction, we can begin to model the internal workings of the system
+with the _logical design_. The _logical_ part means that this is an
+_abstract representation_ of the system. Therefore, the system is
+modeled in terms of abstractions such as _data flows, entities, and
+relationships_. We model how the system will satisfy function
+requirements such as _inputs and outputs_. To make the abstract more
+concrete, we make use of _Graphical modeling_ techniques to produce
+graphics such as the http://en.wikipedia.org/wiki/Data_flow_diagram[Data
+Flow Diagram (DFD)] and
+http://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model[Entity
+Relationship Diagram (ERD)].
+
+ Source:
+http://en.wikipedia.org/wiki/Systems_design#Logical_design[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]
+
+[[example-entity-relationship-diagram-erd]]
+Example Entity Relationship Diagram (ERD)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For example, let's consider a systems which records the playlists of
+musical performances at a local pub. You will want to store which artist
+performs which song. The relationship between an artist and a song can
+be shown in a simple
+http://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model[Entity
+Relationship Diagram]. We start with the behavioral _use case_ written
+as *Artist* _performs Song_. Then, using a standard set of symbols, we
+can produce this diagram.
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/9/91/ERD-artist-performs-song.svg/640px-ERD-artist-performs-song.svg.png[artist
+performs song]
+
+The boxes represent _entities_ and the line connecting them is the
+relationship. Here, the symbols indicate that there is a one-to-many
+relationship. This diagram is saying that exactly one artist performs
+one or more songs, (or doesn't perform any).
+
+Since this "system" describes only solo performers, you would want to
+model it differently to include groups of artists that perform more than
+one song. You would want a many-to-many relationship as well as other
+entities to represent the musical groups. Since there will by many
+performances, you will also want an entity to represent the
+performances.
+
+The value of this type of diagram is that complex relationships can be
+mapped to a great level of detail. In fact, they can be used to
+automatically generate database schemas.
+
+ Source:
+http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg[Bignose,
+Wikimedia], http://en.wikipedia.org/wiki/Public_domain[Public Domain]
+
+[[logical-design-diagrams]]
+Logical Design: Diagrams
+------------------------
+
+Several examples of these diagrams can be found in the
+https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[Systems
+Analysis and Design] turorial.
+
+This
+https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[tutorial]1
+(https://canvas.uw.edu/courses/951183/modules/items/5479924[PDF],
+https://canvas.uw.edu/courses/951183/modules/items/5479962[HTML],
+https://canvas.uw.edu/courses/951183/modules/items/5479995[MP4])
+provides several examples from a fictitious public health research
+study.
+
+You will find several other real-world examples from actual public
+health research projects in that course repository.
+
+ 1. See also: _https://canvas.uw.edu/courses/951183/modules[Data
+Management]_, UW Canvas.
+
+'''''
+
+image:https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/analysis_and_design.png[DFD
+and ERD]
+
+ Source:
+https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png[Brian
+High, Github], http://creativecommons.org/publicdomain/zero/1.0/[Public
+Domain, CC0 1.0]
+
+[[decision-analysis]]
+Decision Analysis
+-----------------
+
+These models and diagrams will help you make a very important decision.
+Before you go further in the system design process, you need to decide
+whether to buy a system or build one. Or you may consider building a
+system of components, some of which you might buy and others might be
+custom built. You will want to come up with a few of the best
+alternatives and present them to your stakeholders. In your case that
+might be your lab manager, principal investigator, or funding agency.
+
+Your presentation will also include a
+http://en.wikipedia.org/wiki/Decision_analysis[Decision analysis] to
+weigh +
+the pros and cons of the various options against the requirements in
+order to help the stakeholders with their decision. You should conclude
+your analysis with a recommendation of your top choice and explain why
+this choice is the most compelling. Then you will want to get a
+decision, and the approval to continue, before you invest any more time
+on further analysis.
+
+The system development life cycle (SDLC) continues on to other phases,
+which we do not have time to cover here. However, we hope that this
+glimpse at the systems analysis phase has demonstrated the value of this
+approach in gathering and clarifying requirements that can be used to
+design and build an information system.
+
+ Source: http://en.wikipedia.org/wiki/Decision_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]
