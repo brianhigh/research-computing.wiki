@@ -354,7 +354,7 @@ releases.
 
 image:http://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Agile_Software_Development_methodology.jpg/387px-Agile_Software_Development_methodology.jpg[Agile Software Development methodology, height=320]
 
-_Source:http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
+_Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
 Inc., CC BY-SA 3.0, (Wikimedia)]_
 
 Smaller teams that can meet regularly, ideally face-to-face. Working in
