@@ -281,7 +281,7 @@ Since information systems are so complex, it is very helpful to follow a
 standard development model to make sure you take care of all of the
 little details without missing any.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=320]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=280]
 
 Source:
 http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
@@ -365,8 +365,7 @@ budding organizations. Hallmarks of this model include methods such as
 pair programming, test-driven development, and frequent product
 releases.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Agile_Software_Development_methodology.jpg/387px-Agile_Software_Development_methodology.jpg[Agile
-Software Development methodology]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Agile_Software_Development_methodology.jpg/387px-Agile_Software_Development_methodology.jpg[Agile Software Development methodology, height=320]
 
 Source:
 http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
