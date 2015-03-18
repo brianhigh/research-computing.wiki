@@ -15,9 +15,9 @@ use them, or they do not serve the people's needs, then they are
 worthless! Today we will take a closer look at how information systems
 are designed to help us.
 
-[small dark gray]#Source: http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#
+BY-SA 3.0]#_
 
 image:http://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Personal_computer%2C_exploded_5.svg/446px-Personal_computer%2C_exploded_5.svg.png["personal computer", height=223]
 
