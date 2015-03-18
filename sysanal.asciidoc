@@ -73,8 +73,8 @@ next.
 image::360px-SDLC-Maintenance-Highlighted.png[SDLC cycle]
 
 _[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png["Dzonatas,
-CC BY-SA 3.0, Wikimedia"]#_
+http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
+CC BY-SA 3.0, Wikimedia]#_
 
 [[what-will-you-need]]
 === What will you need? ===
@@ -249,11 +249,10 @@ the lighting schedule.
 This method may also be used in Requirements Analysis.
 
 _[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg["KellyLawless,
-CC BY-SA 3.0 Unported, Wikimedia"] See also:
+http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless,
+CC BY-SA 3.0 Unported, Wikimedia] See also:
 http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask
-Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
-(Wikibooks)]#_
+Why 5 Times, Business Analysis Guidebook/Root Cause Analysis, Wikibooks]#_
 
 [[requirements-analysis]]
 === Requirements Analysis ===
@@ -427,8 +426,8 @@ mapped to a great level of detail. In fact, they can be used to
 automatically generate database schemas.
 
 _[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg["Bignose,
-Wikimedia"], http://en.wikipedia.org/wiki/Public_domain[Public Domain]#_
+http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg[Bignose,
+Wikimedia], http://en.wikipedia.org/wiki/Public_domain[Public Domain]#_
 
 [[logical-design-diagrams]]
 === Logical Design: Diagrams ===

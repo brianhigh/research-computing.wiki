@@ -24,8 +24,8 @@ BY-SA 3.0]#_
 
 image::446px-Personal_computer_exploded_5.png["personal computer", height=223]
 
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg["Gustavb,
-CC BY-SA 3.0, Wikimedia"]#_
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg[Gustavb,
+CC BY-SA 3.0, Wikimedia]#_
 
 [[hardware]]
 === Hardware ===
@@ -150,8 +150,8 @@ we need various types of systems.
 
 image::640px-Pair_programming_1.jpg["paired programming", height=320]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg["Ted & Ian,
-CC BY 2,0, Wikimedia"]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg[Ted & Ian,
+CC BY 2,0, Wikimedia]#_
 
 [[information-system-types]]
 === Information System Types ===
@@ -214,8 +214,8 @@ look at a few of the most popular models.
 
 image::507px-Three_software_development_patterns_mashed_together.png["Software Development Types", height=320]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg["Beao
-Old waterfall: Paul Smith, Public Domain, Wikimedia"]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg[Beao
+Old waterfall: Paul Smith, Public Domain, Wikimedia]#_
 
 '''''
 
@@ -280,8 +280,8 @@ little details without missing any.
 
 image::360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=280]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png["Dzonatas,
-CC BY-SA 3.0, Wikimedia"]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
+CC BY-SA 3.0, Wikimedia]#_
 
 For years, the standard development model was known as the SDLC, or
 Systems Development Life Cycle. It works well for large, complex,
@@ -334,8 +334,8 @@ stair-steps instead of a circle.
 
 image::640px-Waterfall_model.png["Waterfall model", height=280]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Waterfall_model.svg["Peter Kemp /
-Paul Smith, CC BY 3.0, Wikimedia"]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
+Paul Smith, CC BY 3.0, Wikimedia]#_
 
 It's basically similar to the SDLC, but without the feedback loop. There
 are cascading stair-steps, where one phase leads to another and the
@@ -357,8 +357,8 @@ releases.
 
 image::387px-Agile_Software_Development_methodology.jpg[Agile Software Development methodology, height=320]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg["VersionOne,
-Inc., CC BY-SA 3.0, Wikimedia"]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
+Inc., CC BY-SA 3.0, Wikimedia]#_
 
 Smaller teams that can meet regularly, ideally face-to-face. Working in
 pairs, with one person coding and other helping "over the shoulder".
