@@ -275,7 +275,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]
 
 [[systems-development-life-cycle]]
-=== Systems Development Life Cycle ===
+==== Systems Development Life Cycle ====
 
 Since information systems are so complex, it is very helpful to follow a
 standard development model to make sure you take care of all of the
@@ -334,14 +334,14 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]
 
 [[waterfall-model]]
-=== Waterfall Model ===
+==== Waterfall Model ====
 
 A related model is the
 http://en.wikipedia.org/wiki/Waterfall_model[Waterfall model]. It has
 basically same same steps as the SDLC, but visualizes them as cascading
 stair-steps instead of a circle.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Waterfall_model.svg/640px-Waterfall_model.svg.png["Waterfall model", height=320]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Waterfall_model.svg/640px-Waterfall_model.svg.png["Waterfall model", height=280]
 
 Source:
 http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
@@ -357,7 +357,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]
 
 [[agile-model]]
-=== Agile Model ===
+==== Agile Model ====
 
 http://en.wikipedia.org/wiki/Agile_software_development[The Agile model]
 is a newer, but very popular, especially among smaller teams within
@@ -383,7 +383,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]
 
 [[transparency]]
-=== Transparency ===
+==== Transparency ====
 
 Information systems vary in the
 http://en.wikipedia.org/wiki/Open_system_%28computing%29[openness] of
@@ -402,7 +402,7 @@ other implementations.
 Or systems be _closed_, or
 http://en.wikipedia.org/wiki/Proprietary_software[proprietary], where an
 organization keeps the details to itself, making it more difficult for
-competitors to interoperate. While this may provide a competetive
+competitors to inter-operate. While this may provide a competitive
 advantage for the producer it contributes to what is called
 http://en.wikipedia.org/wiki/Vendor_lock-in[vendor lock-in], where a
 consumer becomes dependent on the vendor, unable to switch to another
@@ -423,7 +423,7 @@ All of those are important when you are collaborating, sharing data and
 files with others, who might be using different platforms.
 
 By using transparent systems, you not only increase your ease of
-communication and collaboration, you also contribute to openess in a
+communication and collaboration, you also contribute to openness in a
 broader, social context.
 
 Information
@@ -464,7 +464,7 @@ We have an open content license, the Creative Commons Attribution
 Share-Alike http://creativecommons.org/licenses/by-sa/4.0/[CC BY-SA 4.0
 International] license.
 
-We have open development where our source is freely and publically
+We have open development where our source is freely and publicly
 available on http://github.com/brianhigh/research-computing[GitHub]).
 
 We are using open file formats
@@ -499,7 +499,7 @@ https://github.com/brianhigh/computing-basics/wiki/hardware[hardware]
 and
 https://github.com/brianhigh/computing-basics/wiki/software[software].
 
-Next time we will take a closer look at
+In the next module, we will take a closer look at
 http://en.wikipedia.org/wiki/Requirements_elicitation[requirements
 gathering] and http://en.wikipedia.org/wiki/Systems_analysis[systems
 analysis], two of the most important topics of this course.
