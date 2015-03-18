@@ -196,7 +196,7 @@ Put another way, _project_ scope defines the _work to be done_ whereas
 _product_ scope is concerned with the _desired features and functions_.
 
 By being careful to define scope _early on_, we can be more watchful for
-_scope creep_.
+_scope creep_.^2^
 
 ___________________________________________________________________________________________________________________________________________________
 *Scope creep* is [...] the _incremental expansion_ of the scope of a
@@ -207,6 +207,7 @@ ________________________________________________________________________________
 Notes:
 
 1. [small dark gray]#http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]#
+2. Ibid.
 
 [[problem-analysis]]
 === Problem Analysis ===
