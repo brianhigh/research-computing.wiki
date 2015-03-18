@@ -184,7 +184,7 @@ BY-SA 3.0]#_
 [[scope-definition]]
 === Scope Definition ===
 
-So, do we mean by _scope_?
+So, do we mean by _scope_?^1^
 
 _______________________________________________________________________________________________________________________________________________________________________
 *Scope* involves _getting information_ required to start a project, and
@@ -204,7 +204,9 @@ project [...], while nevertheless _failing to adjust_ the schedule and
 budget.
 ___________________________________________________________________________________________________________________________________________________
 
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]#_
+Notes:
+
+1. [small dark gray]#http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]#
 
 [[problem-analysis]]
 === Problem Analysis ===
