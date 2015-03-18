@@ -20,7 +20,7 @@ http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]
 
-image:http://upload.wikimedia.org/wikipedia/commons/thum/7/7a/Personal_computer%2C_exploded_5%2C_unlabeled.svg/446px-Personal_computer%2C_exploded_5%2C_unlabeled.svg.png[personal computer]
+image:http://upload.wikimedia.org/wikipedia/commons/thum/7/7a/Personal_computer%2C_exploded_5%2C_unlabeled.svg/446px-Personal_computer%2C_exploded_5%2C_unlabeled.svg.png["personal computer", height=223]
 
 Source:
 http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg[Gustavb,
@@ -132,8 +132,7 @@ information system.
 
 '''''
 
-image:http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png[linked
-data]
+image:http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png["linked data", height=320]
 
 Source: http://linkeddata.org/[Linked Data, CC BY-SA 3.0]
 
@@ -214,8 +213,7 @@ http://en.wikipedia.org/wiki/Software_development_process[software
 development process] using several different approaches. Let's take a
 look at a few of the most popular models.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Three_software_development_patterns_mashed_together.svg/507px-Three_software_development_patterns_mashed_together.svg.png["Software
-Development Types", height=507]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Three_software_development_patterns_mashed_together.svg/507px-Three_software_development_patterns_mashed_together.svg.png["Software Development Types", height=320]
 
 Source:
 http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg[Beao
@@ -283,7 +281,7 @@ Since information systems are so complex, it is very helpful to follow a
 standard development model to make sure you take care of all of the
 little details without missing any.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=360]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=320]
 
 Source:
 http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
@@ -343,7 +341,7 @@ http://en.wikipedia.org/wiki/Waterfall_model[Waterfall model]. It has
 basically same same steps as the SDLC, but visualizes them as cascading
 stair-steps instead of a circle.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Waterfall_model.svg/640px-Waterfall_model.svg.png["Waterfall model", height=350]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Waterfall_model.svg/640px-Waterfall_model.svg.png["Waterfall model", height=320]
 
 Source:
 http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
