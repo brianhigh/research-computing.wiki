@@ -298,22 +298,18 @@ http://en.wikipedia.org/wiki/Systems_development_life_cycle[Systems
 development life cycle] (SDLC)
 http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[phases]:
 
-*
-http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Planning]
+* http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Planning]
 (http://en.wikipedia.org/wiki/Feasibility_study[feasibility study])
 ** There is a focus on careful _planning_ before any design or coding
 takes place. The feasibility study explores your options and gaining
 approval from stakeholders.
-*
-http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
+* http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
 ** _Analysis_ includes a detailed study of the current system and
 clearly identifying requirements before designing a new system.
-*
-http://en.wikipedia.org/wiki/Systems_development_life_cycle#Design[Design]
+* http://en.wikipedia.org/wiki/Systems_development_life_cycle#Design[Design]
 ** Once you have thoroughly defined the requirements, you can begin to
 model the new system.
-*
-http://en.wikipedia.org/wiki/Implementation#Information_Technology_.28IT.29[Implementation]
+* http://en.wikipedia.org/wiki/Implementation#Information_Technology_.28IT.29[Implementation]
 ** _Implementation_ is where the hardware assembly, software coding,
 testing, and deployment takes place.
 * http://en.wikipedia.org/wiki/Software_maintenance[Maintenance]
