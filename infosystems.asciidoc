@@ -154,46 +154,46 @@ CC BY 2,0, (Wikimedia)]#
 === Information System Types ===
 
 Most of us are very familiar with web
-http://en.wikipedia.org/wiki/Web_search_engine[search]
-http://en.wikipedia.org/wiki/Search_engine_%28computing%29[engines],
+_http://en.wikipedia.org/wiki/Web_search_engine[search]
+http://en.wikipedia.org/wiki/Search_engine_%28computing%29[engines]_,
 such as http://en.wikipedia.org/wiki/Google_Search[Google Search], but
 many also use domain-specific search engines like
 http://en.wikipedia.org/wiki/PubMed[PubMed].
 
-http://en.wikipedia.org/wiki/Geographic_information_system[Spatial]
-information systems in the form of
+_http://en.wikipedia.org/wiki/Geographic_information_system[Spatial]
+information systems_ in the form of
 http://en.wikipedia.org/wiki/Geographic_information_system[Geographic
 information system (GIS)] have become increasingly important in recent
 years. http://en.wikipedia.org/wiki/ArcGIS[ArcGIS] has dominated this
 field, with the free and open http://en.wikipedia.org/wiki/QGIS[QGIS]
 gaining in popularity.
 
-http://en.wikipedia.org/wiki/Global_information_system[Global]
-information systems (GLIS) are those either developed or used in a
+_http://en.wikipedia.org/wiki/Global_information_system[Global]
+information systems_ (GLIS) are those either developed or used in a
 global context. Public health examples include global health databases
 such as the http://www.unhcr.org/pages/49c3646c4d6.html[UNHCR]
 Statistics & Operational Data Portals and the WHO's
 http://www.who.int/gho/en/[Global Health Observatory (GHO)].
 
-http://en.wikipedia.org/wiki/Enterprise_systems[Enterprise] systems are
+_http://en.wikipedia.org/wiki/Enterprise_systems[Enterprise] systems_ are
 comprehensive organization-wide applications used for
 http://en.wikipedia.org/wiki/Enterprise_resource_planning[Enterprise
 Resource Planning (ERP)].
 
-http://en.wikipedia.org/wiki/Expert_systems[Expert] systems support such
+_http://en.wikipedia.org/wiki/Expert_systems[Expert] systems_ support such
 specialty domains as diagnosis, forecasting, and delivery scheduling.
 They use artificial intelligence to apply knowledge and reasoning in
 order to solve complex problems.
 
-http://en.wikipedia.org/wiki/Office_automation[Office] automation
-systems refer to systems which support the everyday business operations
+_http://en.wikipedia.org/wiki/Office_automation[Office] automation
+systems_ refer to systems which support the everyday business operations
 of an organization.
 http://en.wikipedia.org/wiki/Business_process_automation[Business
 Process Automation (BPA)] uses these systems to improve efficiency by
 streamlining routine activities.
 
-http://en.wikipedia.org/wiki/Personal_information_manager[Personal]
-information systems help people manage their individual communications,
+_http://en.wikipedia.org/wiki/Personal_information_manager[Personal]
+information systems_ help people manage their individual communications,
 http://en.wikipedia.org/wiki/Calendaring_software[calendaring],
 note-taking, diet, and fitness.
 
