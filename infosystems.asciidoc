@@ -157,7 +157,7 @@ Most of us are very familiar _search information systems_ like web
 http://en.wikipedia.org/wiki/Web_search_engine[search] 
 http://en.wikipedia.org/wiki/Search_engine_%28computing%29[engines],
 such as http://en.wikipedia.org/wiki/Google_Search[Google Search], but
-many sitesa use domain-specific search engines like
+many sites use domain-specific search engines like
 http://en.wikipedia.org/wiki/PubMed[PubMed].
 
 _http://en.wikipedia.org/wiki/Geographic_information_system[Spatial]
