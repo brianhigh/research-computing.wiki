@@ -150,7 +150,7 @@ Systems Analysis has its own series of phases. We will look at each of
 these one by one.
 
 [[img-systems-analysis-01]]
-image::systems_analysis_01.png[caption="", title="", alt="systems analysis phases", width="352", height="563"]
+image::systems_analysis_01.png[caption="", title="", alt="systems analysis phases", width="176", height="282"]
 
 During http://en.wikipedia.org/wiki/Scope_%28project_management%29[Scope
 definition], we establish our system boundaries. In our
@@ -400,7 +400,7 @@ Relationship Diagram]. We start with the behavioral _use case_ written
 as *Artist* _performs Song_. Then, using a standard set of symbols, we
 can produce this diagram.
 
-image::640px-ERD-artist-performs-song.png[artist performs song]
+image::640px-ERD-artist-performs-song.png[artist performs song, width=320, height=82]
 
 The boxes represent _entities_ and the line connecting them is the
 relationship. Here, the symbols indicate that there is a one-to-many
