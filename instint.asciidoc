@@ -30,14 +30,14 @@ peripheral may be available in more than one interface type or may be
 equipped with multiple interface options. For example, monitors often
 equipped with both analog and digital inputs.
 
-[[instrument-interfaces-1]]
-Instrument Interfaces
----------------------
+[[instrument-interface-technologies]]
+Instrument Interface Technologies
+---------------------------------
 
 An input/output card expands a computer's I/O options. These can range
 from a basic USB card, to a GPIB controller. Something to keep in mind,
 laptop computers tend to be more limited in their I/O expansion options.
-If you need more than USB and Ethernet capability, a Desktop computer is
+If you need more than USB and Ethernet capability, a desktop computer is
 recommended.
 
 A bus technology allows multiple devices to share a common medium. With
@@ -50,18 +50,18 @@ Bus]. It's a standarized interface bus used by a wide array of scientific
 instruments. One nice feature of GPIB, is the ease of converting it into
 another interface technology such as ethernet or USB.
 
-Ethernet is the most common network interface technology. So common,
+http://en.wikipedia.org/wiki/Ethernet[Ethernet] is the most common network interface technology. So common,
 that most computers built today include ethernet onboard. Many modern
 instruments have native ethernet support, enabling them to be accessed
 directly from a desk, instead of via a computer located next to the
 instrument.
 
-Serial and Parallel are both "legacy" interfaces. Their popularity has
+http://en.wikipedia.org/wiki/Serial_port[Serial] and http://en.wikipedia.org/wiki/Parallel_port[Parallel] are both "legacy" interfaces. Their popularity has
 been in a decline over the past decade, largely being replaced with USB
 and Ethernet. Due to their decline, they aren't typically seen on modern
 computers.
 
-USB is a fairly universal bus technology. It's used to connect
+http://en.wikipedia.org/wiki/USB[USB] is a fairly universal bus technology. It's used to connect
 everything from keyboards to GPIB interface controllers. It's found on
 every computer made in the past 10 years, making it a safe choice when
 compatibility is needed.
@@ -87,9 +87,6 @@ Mobile devices such as smartphones and tablets can be used for field
 data acquisition. They can be used to scan barcodes on sample containers
 and record the location (when equipped with GPS), or used to log notes
 during an interview.
-
-*
-http://coverclock.blogspot.com/2012/01/remote-sensing-with-arduino.html
 
 [[instrument-data-acquisition-software]]
 Instrument Data Acquisition Software
