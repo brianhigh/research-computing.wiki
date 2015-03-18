@@ -70,8 +70,7 @@ We will take a closer look at the
 *http://en.wikipedia.org/wiki/Systems_analysis[systems analysis]* phase
 next.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png[SDLC
-cycle]
+image::360px-SDLC-Maintenance-Highlighted.png[SDLC cycle]
 
 _[small dark gray]#Source:
 http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
@@ -250,8 +249,7 @@ There are several methods of root cause analysis, but one simple one is
 
 _"Ask Why Five Times"_
 
-image:http://upload.wikimedia.org/wikipedia/commons/2/20/Root_Cause_Analysis_Tree_Diagram.jpg[Ask
-Why Five Times]
+image::Root_Cause_Analysis_Tree_Diagram.jpg[Ask Why Five Times]
 
 &#8230; where you keep asking "Why? But, why? But, Why?" over and over again
 until there is a clear root cause that you can actually do something
@@ -377,8 +375,7 @@ of a _use case_.
 The http://en.wikipedia.org/wiki/Use_case[Use Case Diagram] is a
 standard means of showing these requirements pictorially.
 
-image:https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/research_survey_data_system.png[research
-survey data system]
+image::research_survey_data_system.png[research survey data system]
 
 _[small dark gray]#Source:
 https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png[Brian
@@ -427,8 +424,7 @@ Relationship Diagram]. We start with the behavioral _use case_ written
 as *Artist* _performs Song_. Then, using a standard set of symbols, we
 can produce this diagram.
 
-image:http://upload.wikimedia.org/wikipedia/commons/thumb/9/91/ERD-artist-performs-song.svg/640px-ERD-artist-performs-song.svg.png[artist
-performs song]
+image::640px-ERD-artist-performs-song.svg.png[artist performs song]
 
 The boxes represent _entities_ and the line connecting them is the
 relationship. Here, the symbols indicate that there is a one-to-many
@@ -475,8 +471,7 @@ Management]_, UW Canvas.
 
 '''''
 
-image:https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/analysis_and_design.png[DFD
-and ERD]
+image::analysis_and_design.png[DFD and ERD]
 
 _[small dark gray]#Source:
 https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png[Brian

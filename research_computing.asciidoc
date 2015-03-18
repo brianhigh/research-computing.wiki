@@ -1,0 +1,1162 @@
+= Research Computing =
+:imagesdir: images
+== Research Computing
+
+This resource contains teaching materials for an overview course in 
+*research computing*.
+
+=== Audience
+
+The target audience is primarily college students, particularly graduate 
+students, who conduct academic or scientific research. The information will 
+also be useful for working professionals.
+
+=== Course Goals
+
+The main goal of this course is to help students improve their technical 
+readiness for engaging in the increasingly data-centric work that they face 
+in their degree programs, in their related research, and in their future 
+professional and research practice. Students will become acquainted with 
+key concepts in research computing and data management, including overviews 
+of systems analysis techniques, data security and integrity, and database 
+tools, among others.
+
+=== Learning Objectives
+
+At the end of this course students should be able to:
+
+* Analyze requirements for management of data in different situations and projects.
+* Choose appropriate technical tools and techniques to support that data management.
+* Identify hazards and pitfalls in data-related projects.
+* Identify factors that affect performance in the collection and preparation of data for analysis.
+* Describe the core technologies most frequently employed in large-scale research data management.
+
+=== File Contents
+
+The files hosted in the repository consist of the presentation slides in 
+Markdown format as well as transcripts to go with those slides. The transcripts 
+are posted as wiki pages in ASCIIDoc format and are also offered as PDF and Epub 
+eBooks.
+
+=== The Research Computing Team
+
+Thanks to the following people who have contributed to this resource (in
+no particular order):
+
+_Brian High, Jim Hogan, John Yocum, Elliot Norwood, and Lianne Sheppard_
+
+=== Copyright, License and Disclaimer
+
+Copyright © The https://github.com/brianhigh/research-computing[Research Computing
+Team]. This information is provided for educational purposes
+only. See
+https://github.com/brianhigh/research-computing/blob/master/LICENSE[LICENSE]
+for more information.
+https://creativecommons.org/licenses/by/4.0/[Creative Commons
+Attribution 4.0 International Public License].
+[[information-systems]]
+== Information Systems ==
+
+Your research computing experience will involve using _and_ developing
+information systems. We will take a quick look at the various
+components, types, and development models of these systems.
+
+[[information-system-components]]
+=== Information System Components ===
+
+The primary components of an information system are hardware, software,
+data, and _people_ -- the most important component of all! Why? Because
+systems are designed and built _by_ people _for_ people. If people don't
+use them, or they do not serve the people's needs, then they are
+worthless! Today we will take a closer look at how information systems
+are designed to help us.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Personal_computer%2C_exploded_5.svg/446px-Personal_computer%2C_exploded_5.svg.png["personal computer", height=223]
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg[Gustavb,
+CC BY-SA 3.0, (Wikimedia)]#_
+
+[[hardware]]
+=== Hardware ===
+
+The physical machinery of a computer system is called its
+http://en.wikipedia.org/wiki/Computer_hardware[hardware]. Of course,
+this means the computer itself, its chassis and the parts inside it,
+including its core
+http://en.wikipedia.org/wiki/Integrated_circuit[integrated circuit]
+known as the
+http://en.wikipedia.org/wiki/Central_processing_unit[central processing
+unit (CPU)], as well as its memory, called "RAM" or Random Access
+Memory, and any internal storage devices like hard disk drives (HDD) and
+solid state devices (SSD).
+
+Accessories or [peripherals(http://en.wikipedia.org/wiki/Peripheral) are
+the devices you plug into the computer, mostly for input and output.
+
+http://en.wikipedia.org/wiki/Networking_hardware[Networking equipment]
+includes all of the devices that allow your computer to communicate with
+other systems. Examples are the network cables and the boxes they
+connect to, such as routers, switches, hubs, wireless access points, and
+modems.
+
+[[software]]
+=== Software ===
+
+Software is the name for the instructions we give to computing devices
+to tell them what to do. Software is "soft" because the instructions are
+not physical entities like hardware devices. The instructions may be
+stored on physical media like a hard disk or USB thumbrive, just as a
+cooking recipe may be written on a piece of paper or printed in a book.
+However, the recipe itself is just a _conceptual model_ of how to
+perform a task. Likewise, a software program is essentially just a list
+of instructions (or a _logical model_ that issues instructions) for the
+execution of a set of desired computing operations.
+
+[[application-software]]
+==== Application Software ====
+
+As you use a computer, the
+http://en.wikipedia.org/wiki/Software[software] instructions that are
+executed on your behalf by the CPU, such as
+http://en.wikipedia.org/wiki/Computer_program[programs] and
+http://en.wikipedia.org/wiki/Application_software[apps], are called
+http://en.wikipedia.org/wiki/Application_software[application software].
+Applications are the programs that serve a specific purpose for a
+computer https://en.wikipedia.org/wiki/User_%28computing%29[user] or are
+to be used for completing certain tasks, such as exploring the Internet,
+editing a text document, or working with data.
+
+[[system-software]]
+==== System Software ====
+
+[[the-operating-system]]
+===== The Operating System =====
+
+Applications run within a _overall_ software environment called the
+http://en.wikipedia.org/wiki/Operating_system[operating system (OS)].
+
+Notable examples are the familiar
+http://en.wikipedia.org/wiki/Microsoft_Windows[Microsoft Windows],
+http://en.wikipedia.org/wiki/OS_X[OS X],
+http://en.wikipedia.org/wiki/IOS[iOS],
+http://en.wikipedia.org/wiki/Android[Android] and
+http://en.wikipedia.org/wiki/Linux[Linux] operating systems.
+
+[[kernel-drivers-and-firmware]]
+===== Kernel, Drivers, and Firmware =====
+
+An operating system also has a
+http://en.wikipedia.org/wiki/Kernel_(operating_system)[kernel], which is
+the central software program that manages the
+http://en.wikipedia.org/wiki/Data_%28computing%29[data] exchange between
+the CPU and the other components within a computer. The kernel
+communicates with those components using
+http://en.wikipedia.org/wiki/Device_driver[device drivers], which are
+small programs that provide a software
+http://en.wikipedia.org/wiki/Interface_(computing)[interface] to the
+hardware. Devices that contain integrated circuits of their own may
+store software in http://en.wikipedia.org/wiki/Firmware[firmware] that
+allows updates through a procedure called
+http://en.wikipedia.org/wiki/Firmware#Flashing[flashing]. The computing
+system will also contain
+http://en.wikipedia.org/wiki/Utility_software[utility software] such as
+configuration and management tools, plus shared
+http://en.wikipedia.org/wiki/Library_(computing)[software libraries]
+used by both applications _and_ system software.
+
+[[data]]
+=== Data ===
+
+Data refers to all of the information in the system. It may be stored as
+raw (unprocessed) values, or may be in the form of summary tables,
+plots, written documents, photographs, music, videos, or just about any
+other form of information which can be digitized. Data can be _at rest_,
+in which case it will probably be saved in some sort of file or may just
+be occupying some bits of system memory. Data may also be _in motion_,
+flowing between the _components_ within a single computer system or
+between _nodes_ of a network. As the boundaries of an information system
+will usually extend beyond computer systems, data may also reside on
+scraps of paper or may only exist in a person's mind in the form of a
+thought or idea, waiting to be communicated to the rest of the
+information system.
+
+'''''
+
+image:http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png["linked data", height=320]
+
+_[small dark gray]#Source: http://linkeddata.org/[Linked Data, CC BY-SA 3.0]#_
+
+[[people]]
+=== People ===
+
+People are an integral part of the system. We design it, build it, use
+it, maintain it, and adapt it to new uses. Our systems should serve
+_us_, not the other way around. Every aspect of the system should be
+designed to serve people's needs _optimally_. But our needs vary, and so
+we need various types of systems.
+
+'''''
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Pair_programming_1.jpg/640px-Pair_programming_1.jpg[paired programming, height=320]
+
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg[Ted & Ian,
+CC BY 2,0, (Wikimedia)]#_
+
+[[information-system-types]]
+=== Information System Types ===
+
+Most of us are very familiar _search information systems_ like web
+http://en.wikipedia.org/wiki/Web_search_engine[search] 
+http://en.wikipedia.org/wiki/Search_engine_%28computing%29[engines],
+such as http://en.wikipedia.org/wiki/Google_Search[Google Search], but
+many sites use domain-specific search engines like
+http://en.wikipedia.org/wiki/PubMed[PubMed].
+
+_http://en.wikipedia.org/wiki/Geographic_information_system[Spatial]
+information systems_ in the form of
+http://en.wikipedia.org/wiki/Geographic_information_system[Geographic
+information system (GIS)] have become increasingly important in recent
+years. http://en.wikipedia.org/wiki/ArcGIS[ArcGIS] has dominated this
+field, with the free and open http://en.wikipedia.org/wiki/QGIS[QGIS]
+gaining in popularity.
+
+_http://en.wikipedia.org/wiki/Global_information_system[Global]
+information systems_ (GLIS) are those either developed or used in a
+global context. Public health examples include global health databases
+such as the http://www.unhcr.org/pages/49c3646c4d6.html[UNHCR]
+Statistics & Operational Data Portals and the WHO's
+http://www.who.int/gho/en/[Global Health Observatory (GHO)].
+
+_http://en.wikipedia.org/wiki/Enterprise_systems[Enterprise] systems_ are
+comprehensive organization-wide applications used for
+http://en.wikipedia.org/wiki/Enterprise_resource_planning[Enterprise
+Resource Planning (ERP)].
+
+_http://en.wikipedia.org/wiki/Expert_systems[Expert] systems_ support such
+specialty domains as diagnosis, forecasting, and delivery scheduling.
+They use artificial intelligence to apply knowledge and reasoning in
+order to solve complex problems.
+
+_http://en.wikipedia.org/wiki/Office_automation[Office] automation
+systems_ refer to systems which support the everyday business operations
+of an organization.
+http://en.wikipedia.org/wiki/Business_process_automation[Business
+Process Automation (BPA)] uses these systems to improve efficiency by
+streamlining routine activities.
+
+_http://en.wikipedia.org/wiki/Personal_information_manager[Personal]
+information systems_ help people manage their individual communications,
+http://en.wikipedia.org/wiki/Calendaring_software[calendaring],
+note-taking, diet, and fitness.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Information_system#Types_of_information_systems[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[software-development-process]]
+=== Software Development Process ===
+
+Developers undertake the
+http://en.wikipedia.org/wiki/Software_development_process[software
+development process] using several different approaches. Let's take a
+look at a few of the most popular models.
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Three_software_development_patterns_mashed_together.svg/507px-Three_software_development_patterns_mashed_together.svg.png["Software Development Types", height=320]
+
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg[Beao
+Old waterfall: Paul Smith, Public Domain, (Wikimedia)]#_
+
+'''''
+
+Here is a short list of common development models. We have provided
+links from each of these to relevant Wikipedia pages. You are encouraged
+to read more about them. We'll just go through the list quickly to give
+you a rough idea of the differences between them.
+
+The http://en.wikipedia.org/wiki/Systems_development_life_cycle[Systems
+development life cycle (SDLC)] is the classic model. It involves lots of
+up-front planning and is risk averse.
+
+http://en.wikipedia.org/wiki/Waterfall_model[Waterfall development] is
+another and "old school" favorite, It's like the SDLC but does not offer
+any sort of feedback loop.
+
+http://en.wikipedia.org/wiki/Software_prototyping[Prototyping] is a
+useful technique for many models. Good when a small-scale experiment can
+prove an idea without risking heavy investment.
+
+http://en.wikipedia.org/wiki/Iterative_and_incremental_development[Iterative
+and incremental development] might evoke the image of "baby steps" or
+the notion of "try, try, again". There is a central loop, between
+initial planning and final deployment, which repeats as needed. Like
+prototyping, it is a technique which can be used in other models.
+
+Likewise, http://en.wikipedia.org/wiki/Spiral_model[Spiral development]
+is meant to address evolving requirements through cycles of repeated
+analysis and design, getting closer and closer to the desired product.
+The idea is that the _entire process_ is repeated over and over until
+you are finally satisfied.
+
+http://en.wikipedia.org/wiki/Rapid_application_development[Rapid
+application development (RAD)] focuses on development more than
+up-front planning.
+
+http://en.wikipedia.org/wiki/Agile_software_development[Agile
+development] is a more evolved form of RAD, with more of a focus on user
+engagement, and gaining wide popularity.
+
+http://en.wikipedia.org/wiki/Cowboy_coding[Code and fix] sounds like
+what it is -- _cowboy coding_ -- what most lone programmers do, and what
+might seem most familiar to you as a scientific researcher. This can be
+quick for easy projects, but can be very inefficient and expensive for
+larger projects, due to insufficient planning.
+
+They are all useful methods, though, some more generally than others.
+The approach you take should depend upon your situation.
+
+We'll look more closely at three of these right now.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Software_development_process[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[systems-development-life-cycle]]
+==== Systems Development Life Cycle ====
+
+Since information systems are so complex, it is very helpful to follow a
+standard development model to make sure you take care of all of the
+little details without missing any.
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=280]
+
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
+CC BY-SA 3.0, (Wikimedia)]#_
+
+For years, the standard development model was known as the SDLC, or
+Systems Development Life Cycle. It works well for large, complex,
+expensive projects, but can be scaled down as needed. Many of its phases
+are used in the other models as well. Let's take a quick look at them.
+
+'''''
+
+http://en.wikipedia.org/wiki/Systems_development_life_cycle[Systems
+development life cycle] (SDLC)
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[phases]:
+
+* http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Planning]
+(http://en.wikipedia.org/wiki/Feasibility_study[feasibility study])
+** There is a focus on careful _planning_ before any design or coding
+takes place. The feasibility study explores your options and gaining
+approval from stakeholders.
+* http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
+** _Analysis_ includes a detailed study of the current system and
+clearly identifying requirements before designing a new system.
+* http://en.wikipedia.org/wiki/Systems_development_life_cycle#Design[Design]
+** Once you have thoroughly defined the requirements, you can begin to
+model the new system.
+* http://en.wikipedia.org/wiki/Implementation#Information_Technology_.28IT.29[Implementation]
+** _Implementation_ is where the hardware assembly, software coding,
+testing, and deployment takes place.
+* http://en.wikipedia.org/wiki/Software_maintenance[Maintenance]
+** _Maintenance_ may sound boring, but it is essential to ensure that
+the project is an overall success.
+
+The main idea is that systems development is a cycle -- a continual
+process. You need to allow for maintenance, updates, and new features.
+The use and upkeep of the system provides feedback which goes into
+planning the next version.
+
+We will spend more time on the SDLC and its early phases in a separate
+module.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[waterfall-model]]
+==== Waterfall Model ====
+
+A related model is the
+http://en.wikipedia.org/wiki/Waterfall_model[Waterfall model]. It has
+basically same same steps as the SDLC, but visualizes them as cascading
+stair-steps instead of a circle.
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Waterfall_model.svg/640px-Waterfall_model.svg.png["Waterfall model", height=280]
+
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
+Paul Smith, CC BY 3.0, (Wikimedia)]#_
+
+It's basically similar to the SDLC, but without the feedback loop. There
+are cascading stair-steps, where one phase leads to another and the
+output of one phase becomes sthe input of another. Its came from
+manufactoring where after-the-fact changes are expensive or impossible.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Waterfall_model[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[agile-model]]
+==== Agile Model ====
+
+http://en.wikipedia.org/wiki/Agile_software_development[The Agile model]
+is a newer, but very popular, especially among smaller teams within
+budding organizations. Hallmarks of this model include methods such as
+pair programming, test-driven development, and frequent product
+releases.
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Agile_Software_Development_methodology.jpg/387px-Agile_Software_Development_methodology.jpg[Agile Software Development methodology, height=320]
+
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
+Inc., CC BY-SA 3.0, (Wikimedia)]#_
+
+Smaller teams that can meet regularly, ideally face-to-face. Working in
+pairs, with one person coding and other helping "over the shoulder".
+After you identify use cases, then you write tests and then build the
+system to pass the tests. By developing an automated test and build
+system, releases can be pushed out quickly and more often.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Agile_software_development[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[transparency]]
+==== Transparency ====
+
+Information systems vary in the
+http://en.wikipedia.org/wiki/Open_system_%28computing%29[openness] of
+the their implementations, in terms of both
+http://en.wikipedia.org/wiki/Interoperability[interoperability]
+standards and specific design details.
+
+You can have _open_ systems and
+http://en.wikipedia.org/wiki/Open_standard[standards],
+http://en.wikipedia.org/wiki/Open_source[source]), where the technical
+specifications are publicly available. Different organizations may
+implement them in their own way, yet still maintain
+http://en.wikipedia.org/wiki/Interoperability[interoperability] with
+other implementations.
+
+Or systems be _closed_, or
+http://en.wikipedia.org/wiki/Proprietary_software[proprietary], where an
+organization keeps the details to itself, making it more difficult for
+competitors to inter-operate. While this may provide a competitive
+advantage for the producer it contributes to what is called
+http://en.wikipedia.org/wiki/Vendor_lock-in[vendor lock-in], where a
+consumer becomes dependent on the vendor, unable to switch to another
+due to the high costs and disruption.
+
+These interoperability aspects will include
+http://en.wikipedia.org/wiki/File_format[file formats],
+http://en.wikipedia.org/wiki/Communications_protocol[communications
+protocols], http://en.wikipedia.org/wiki/Information_security[security]
+and http://en.wikipedia.org/wiki/Encryption[encryption].
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Software_standard#Open_v._closed_standards[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+All of those are important when you are collaborating, sharing data and
+files with others, who might be using different platforms.
+
+By using transparent systems, you not only increase your ease of
+communication and collaboration, you also contribute to openness in a
+broader, social context.
+
+Information
+http://en.wikipedia.org/wiki/Transparency_%28behavior%29[transparency]
+supports http://en.wikipedia.org/wiki/Openness[openness] in:
+
+* http://en.wikipedia.org/wiki/Open_government[Government]
+* http://en.wikipedia.org/wiki/Open_research[Research]
+* http://en.wikipedia.org/wiki/Open_education[Education]
+* http://en.wikipedia.org/wiki/OpenCourseWare[Courseware]
+* http://en.wikipedia.org/wiki/Open_content[Content]
+* http://en.wikipedia.org/wiki/Free_culture_movement[Culture]
+
+We have provided links to several popular movements which are working to
+increase openness and transparency in various aspects of society. You
+are encouraged to spend some time learning about these trends.
+
+So, if you want the benefits of openness in your work and more freedom
+to make changes, consider building your information infrastructure with
+open technologies.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Openness[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[transparency-example-this-course]]
+==== Transparency Example: This Course ====
+
+As an example, we have assembled a transparent information system to
+create and support this course.
+
+We have developed the course transparently, using an open content review
+process where students, staff and faculty look at the materials and
+evaluate them to determine whether or not they best meet the course
+goals.
+
+We have an open content license, the Creative Commons Attribution
+Share-Alike http://creativecommons.org/licenses/by-sa/4.0/[CC BY-SA 4.0
+International] license.
+
+We have open development where our source is freely and publicly
+available on http://github.com/brianhigh/research-computing[GitHub]).
+
+We are using open file formats
+(http://en.wikipedia.org/wiki/Markdown[Markdown],
+http://en.wikipedia.org/wiki/HTML[HTML],
+http://en.wikipedia.org/wiki/Cascading_Style_Sheets[CSS],
+http://en.wikipedia.org/wiki/Portable_Network_Graphics[PNG],
+http://en.wikipedia.org/wiki/AsciiDoc[AsciiDoc],
+http://en.wikipedia.org/wiki/Portable_Document_Format[PDF]), open source
+tools tools (http://en.wikipedia.org/wiki/RStudio[RStudio],
+http://en.wikipedia.org/wiki/Git_%28software%29[Git],
+http://en.wikipedia.org/wiki/Redmine[Redmine],
+http://en.wikipedia.org/wiki/Instructure#Canvas[Canvas],
+http://en.wikipedia.org/wiki/Linux[Linux],
+http://en.wikipedia.org/wiki/Bash_%28Unix_shell%29[Bash]) and open
+communications protocol standards
+(http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol[HTTP/HTTPS]).
+
+As you take part in this course, and provide feedback which will go
+toward improving it, we thank _you_ for contributing!
+
+[[wrap-up]]
+=== Wrap-Up ===
+
+We hope that this brief overview of Information Systems has given you a
+more clear picture of the what they are and how they are built.
+
+For more information, please read the related sections in the
+https://github.com/brianhigh/computing-basics/wiki[Computing Basics
+Wiki], particularly, the pages on
+https://github.com/brianhigh/computing-basics/wiki/hardware[hardware]
+and
+https://github.com/brianhigh/computing-basics/wiki/software[software].
+
+In the next module, we will take a closer look at
+http://en.wikipedia.org/wiki/Requirements_elicitation[requirements
+gathering] and http://en.wikipedia.org/wiki/Systems_analysis[systems
+analysis], two of the most important topics of this course.
+
+
+
+[[systems-analysis]]
+== Systems Analysis ==
+
+Investing time and money into a computer or information system without a
+clear course of action can be expensive and wasteful. By taking some
+time to fully consider the issue at hand and pursue a disciplined
+approach to finding a practical solution, you greatly increase your odds
+of success and decrease costs. We call this process _Systems Analysis_.
+
+[[systems-development-life-cycle]]
+=== Systems Development Life Cycle ===
+
+Systems analysis is an important part of an overall approach to _systems
+development_.
+
+The life of an information system follows a cycle. The classic
+development model is called the Systems Development Life Cycle, or SDLC.
+
+[[planning-phase]]
+==== Planning Phase ====
+
+The
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Planning]
+phase defines the primary issue (_problem_ or _goal_) and performs a
+http://en.wikipedia.org/wiki/Feasibility_study[feasibility study]. Here,
+you clarify the project scope, compare your best options, and come up
+with a plan.
+
+[[analysis-phase]]
+==== Analysis Phase ====
+
+The
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
+phase focusses on the issue, defined previously, and studies its role in
+the current (or proposed) system. The system is explored, piece by
+piece, in light of the project goals, to determine system requirements.
+
+[[design-phase]]
+==== Design Phase ====
+
+In the
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#Design[Design]
+phase, a detailed model of the proposed system is created. Various
+components or modules address each of the requirements identified
+earlier.
+
+[[implementation-phase]]
+==== Implementation Phase ====
+
+During the
+http://en.wikipedia.org/wiki/Implementation#Information_Technology_.28IT.29[Implementation]
+phase, a working system is built from the design and put into use.
+
+[[maintenance-phase]]
+==== Maintenance Phase ====
+
+The http://en.wikipedia.org/wiki/Software_maintenance[Maintenance] phase
+includes ongoing updates and evaluation. As changes are needed, the
+cycle repeats with more planning, analysis, and so on.
+
+_[small dark gray]#Source:
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+We will take a closer look at the
+*http://en.wikipedia.org/wiki/Systems_analysis[systems analysis]* phase
+next.
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png[SDLC
+cycle]
+
+_[small dark gray]#Source:
+http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
+CC BY-SA 3.0, (Wikimedia)]#_
+
+[[what-will-you-need]]
+=== What will you need? ===
+
+Essentially, in _http://en.wikipedia.org/wiki/Systems_analysis[Systems
+analysis]_ we answer the question, "_What will you need_ to reach your
+goal?" In other words, *"What are your requirements?"*
+
+A *primary goal* of this course is to help you develop your skills in
+_http://en.wikipedia.org/wiki/Requirements_analysis[requirements
+analysis]_.
+
+http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] helps
+you *clarify your project needs* and *plan ahead* in order to _obtain
+and allocate_ *critical resources*.
+
+The main idea here is ...
+
+______________________________________________________________
+If you don't _know_ what you _need_, how can you _ask_ for it?
+______________________________________________________________
+
+[[systems-analysis-1]]
+=== Systems Analysis ===
+
+After completing an initial
+http://en.wikipedia.org/wiki/Feasibility_study[feasibility study] to
+"determine if creating a new or improved system is a viable solution",
+proposing the project, and gaining approval from
+http://en.wikipedia.org/wiki/Project_stakeholder[stakeholders], you may
+then conduct a http://en.wikipedia.org/wiki/Systems_analysis[systems
+analysis].
+
+http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] will
+involve "http://en.wikipedia.org/wiki/Work_breakdown_structure[breaking
+down] the system in different pieces to analyze the situation,
+*analyzing project goals*, breaking down what needs to be created and
+attempting to *engage users* so that
+*http://en.wikipedia.org/wiki/Requirements_analysis[definite
+requirements]* can be defined."
+
+_[small dark gray]#Source:
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[systems-analysis-definition]]
+=== Systems Analysis Definition ===
+
+So, what, exactly, _is_ "Systems Analysis"?
+
+* "A _system_ is a set of interacting or interdependent components"^1^
+* _Analysis_ means "to take apart"^2^
+
+Lonnie D. Bentley, author of _Systems Analysis and Design for the Global
+Enterprise_, writes:
+
+________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] is a
+problem solving technique that decomposes a system into its component
+pieces for the purpose of the studying how well those component parts
+work and interact to accomplish their purpose.^3^
+________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+We will accomplish this analysis by working through a series of
+http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[five
+phases].
+
+Notes:
+
+1. [small dark gray]#http://en.wikipedia.org/wiki/System[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#
+2. [small dark gray]#http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#
+3. [small dark gray]#_Systems Analysis and Design for the Global
+Enterprise 7th ed._, by Lonnie D. Bentley, as quoted by
+http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia]#
+
+[[systems-analysis-phases]]
+=== Systems Analysis Phases ===
+
+Systems Analysis has its own series of phases. We will look at each of
+these one by one.
+
+[[img-systems-analysis-01]]
+image::systems_analysis_01.png[caption="", title="", alt="systems analysis phases", width="352", height="563"]
+
+During http://en.wikipedia.org/wiki/Scope_%28project_management%29[Scope
+definition], we establish our system boundaries. In our
+http://en.wikipedia.org/wiki/Problem_statement[Problem analysis] phase,
+we identify the symptoms and causes. Our
+http://en.wikipedia.org/wiki/Requirements_analysis[Requirements
+analysis] determines our system goals. The
+http://en.wikipedia.org/wiki/Systems_design#Logical_design[Logical
+design] phase models relationships within the system. And our
+http://en.wikipedia.org/wiki/Decision_analysis[Decision analysis]
+evaluates the various alternatives.
+
+_[small dark gray]#Source:
+http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[scope-definition]]
+=== Scope Definition ===
+
+So, do we mean by _scope_?^1^
+
+_______________________________________________________________________________________________________________________________________________________________________
+*Scope* involves _getting information_ required to start a project, and
+the _features_ the product would need to have in order to meet its
+_stakeholders requirements_.
+_______________________________________________________________________________________________________________________________________________________________________
+
+Put another way, _project_ scope defines the _work to be done_ whereas
+_product_ scope is concerned with the _desired features and functions_.
+
+By being careful to define scope _early on_, we can be more watchful for
+_scope creep_.^2^
+
+___________________________________________________________________________________________________________________________________________________
+*Scope creep* is [...] the _incremental expansion_ of the scope of a
+project [...], while nevertheless _failing to adjust_ the schedule and
+budget.
+___________________________________________________________________________________________________________________________________________________
+
+Notes:
+
+1. [small dark gray]#http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]#
+2. Ibid.
+
+[[problem-analysis]]
+=== Problem Analysis ===
+
+Problem analysis is critical. When we say, _problem_, we can also think
+_goal_, _research question_, or _issue_. If you don't get this right,
+you can waste a lot of time and money solving the _wrong problem_ or
+address a _non-issue_.
+
+We can summarize the key points of problem analysis (with some help from
+Jenette Nagy of Kansas University) as:
+
+* Define and clarify the problem (or issue)
+** _What exactly are we trying to solve?_
+* Determine the problem's importance
+** _How much does it matter?_
+* Assess the feasibility of solving the problem
+** _Do we have the resources we need?_
+* Consider any negative impacts (unintended consequences)
+** _What could go wrong?_
+* Prioritize problems to solve (bottlenecks? low-hanging fruit?)
+** _What are the most critical issues?_
+* Answer: _what_, _why_, _who_, _when_, _where_, and _how much_?
+** _Drill down into the problem with all kinds of questions to expose
+dependencies._
+* Find *causes* (especially
+http://en.wikipedia.org/wiki/Root_cause_analysis[root cause]) and
+*symptoms* (effects)
+** _What is really going on here?_
+
+_[small dark gray]#Source:
+http://ctb.ku.edu/en/table-of-contents/analyze/analyze-community-problems-and-solutions/define-analyze-problem/main[Jenette
+Nagy, Kansas University, CC BY-NC-SA 3.0 US]#_
+
+[[root-cause-analysis]]
+=== Root Cause Analysis ===
+
+There are several methods of root cause analysis, but one simple one is
+...
+
+_"Ask Why Five Times"_
+
+image:http://upload.wikimedia.org/wikipedia/commons/2/20/Root_Cause_Analysis_Tree_Diagram.jpg[Ask
+Why Five Times]
+
+&#8230; where you keep asking "Why? But, why? But, Why?" over and over again
+until there is a clear root cause that you can actually do something
+about.
+
+A real example is mentioned in
+http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask
+Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
+(wikibooks.org)], where the US National Park Service was able to slow
+the rate of deterioration of the Jefferson memorial simply by changing
+the lighting schedule.
+
+This method may also be used in Requirements Analysis.
+
+_[small dark gray]#Source:
+http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless,
+CC BY-SA 3.0 Unported (Wikimedia)] See also:
+http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask
+Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
+(Wikibooks)]#_
+
+[[requirements-analysis]]
+=== Requirements Analysis ===
+
+* http://en.wikipedia.org/wiki/Requirements_analysis#Overview[Elicit,
+Analyze, and Record (EAR)]:
+* System and project
+http://en.wikipedia.org/wiki/Requirements_analysis[requirements]
+
+EAR Analysis is all about _listening_.
+
+Gather requirements by interviewing stakeholders. Observe how people
+currently do their work or use the system. Make sure the requirements
+are detailed, clear, unambigious, and comprehensive. Document the
+requirements as a list, in diagrams, or narratives.
+
+As an example, in Spring 2014, we held a meeting with our graduate
+students and asked them about what sort of computing needs they had. We
+had a discussion, _listened_ to what they had to say, summarized the
+main concerns, and documented them.
+
+* Further elucidate
+http://en.wikipedia.org/wiki/Requirements_analysis#Measurable_goals[Measurable
+goals]
+
+By continuing to ask questions like "Why? ... Why? ... Why? ...", get
+more specific until the goals become quantifiable. Measured goals are
+easier to meet since you can measure your progress in achieving them.
+
+Mission objectives determine the goals. Compare the stated goals against
+mission objectives to produce a small set of critical, measured goals.
+
+* Output:
+http://en.wikipedia.org/wiki/Requirements_specification[Requirements
+specification]
+
+This document will be used in the _logical design_ phase to model the
+relationships within the system. So, it should be clear and thorough.
+The more specific and unambiguous this specification is, the easier it
+will be to design the system to meet the requirements.
+
+One way to be more clear is to organize the requirements by type.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Requirements_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[requirements-categories]]
+==== Requirements Categories ====
+
+You may categorize requirements according to several important types:
+
+http://en.wikipedia.org/wiki/Requirements_analysis#Types_of_Requirements[Types
+of requirements]:
+
+Operational requirements are the *utility, effectiveness, and
+deployment* needs, with repect to practical use of the system within the
+overall operation. These are the *customer Requirements*.
+
+http://en.wikipedia.org/wiki/Functional_requirement[Functional]
+requirements are specific things the system must *do*.
+
+http://en.wikipedia.org/wiki/Non-functional_requirement[Non-functional]
+requirements are specific things the system must *provide*.
+
+http://en.wikipedia.org/wiki/Systems_architecture[Architectural]
+requirements define how the system must be *structured*, in other words,
+how the components must *interrelate*.
+
+Behavioral requirements describe how *users* and other systems will
+*interact* with the system and how the *system* will respond.
+
+Performance requirements define *how well* the systems needs to do
+things, *measured* in terms of quantity, quality, coverage, timeliness
+or readiness.
+
+While there are other ways to group requirements, these are the most
+significant categories.
+
+[[requirements-modeling-example]]
+=== Requirements Modeling: Example ===
+
+Another way to make requirements clear is through _requirements
+modeling_. Here is an example of modeling behavioral requirements with a
+http://en.wikipedia.org/wiki/Use_case[Use Case Diagram].
+
+*Survey Data System*
+
+The behavioral requirements are stated in *role* _goal_ format.
+
+* *Researcher* _uploads survey_.
+* *Subject* _takes survey_.
+* *Subject* _uploads results_.
+* *Researcher* _downloads results_.
+
+Gramatically speaking, the role is the _subject_ and the goal is stated
+as a _verb_ and its _object_. Each of these requirements forms the basis
+of a _use case_.
+
+[[use-case-diagram]]
+==== Use Case Diagram ====
+
+The http://en.wikipedia.org/wiki/Use_case[Use Case Diagram] is a
+standard means of showing these requirements pictorially.
+
+image:https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/research_survey_data_system.png[research
+survey data system]
+
+_[small dark gray]#Source:
+https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png[Brian
+High, Github], http://creativecommons.org/publicdomain/zero/1.0/[Public
+Domain, CC0 1.0]#_
+
+Here, human _actors_ are depicted as stick figures. These are the
+*roles*. The _goal_ is the line connecting the role to a system activity
+or function, shown as an oval. In this example, the _system_ is drawn as
+a box with the actors outside the box. The reason is that the system's
+_product scope_ was defined to be the electronic data system. The human
+actors interact with that system. The information flowing to and from an
+actor, as well as data flows within a system, will be modeled in the
+_logical design_.
+
+[[logical-design]]
+=== Logical Design ===
+
+Once system behaviours have been modeled from the perspective of user
+interaction, we can begin to model the internal workings of the system
+with the _logical design_. The _logical_ part means that this is an
+_abstract representation_ of the system. Therefore, the system is
+modeled in terms of abstractions such as _data flows, entities, and
+relationships_. We model how the system will satisfy function
+requirements such as _inputs and outputs_. To make the abstract more
+concrete, we make use of _Graphical modeling_ techniques to produce
+graphics such as the http://en.wikipedia.org/wiki/Data_flow_diagram[Data
+Flow Diagram (DFD)] and
+http://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model[Entity
+Relationship Diagram (ERD)].
+
+_[small dark gray]#Source:
+http://en.wikipedia.org/wiki/Systems_design#Logical_design[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+[[example-entity-relationship-diagram-erd]]
+==== Example Entity Relationship Diagram (ERD) ====
+
+For example, let's consider a systems which records the playlists of
+musical performances at a local pub. You will want to store which artist
+performs which song. The relationship between an artist and a song can
+be shown in a simple
+http://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model[Entity
+Relationship Diagram]. We start with the behavioral _use case_ written
+as *Artist* _performs Song_. Then, using a standard set of symbols, we
+can produce this diagram.
+
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/9/91/ERD-artist-performs-song.svg/640px-ERD-artist-performs-song.svg.png[artist
+performs song]
+
+The boxes represent _entities_ and the line connecting them is the
+relationship. Here, the symbols indicate that there is a one-to-many
+relationship. This diagram is saying that exactly one artist performs
+one or more songs, (or doesn't perform any).
+
+Since this "system" describes only solo performers, you would want to
+model it differently to include groups of artists that perform more than
+one song. You would want a many-to-many relationship as well as other
+entities to represent the musical groups. Since there will by many
+performances, you will also want an entity to represent the
+performances.
+
+The value of this type of diagram is that complex relationships can be
+mapped to a great level of detail. In fact, they can be used to
+automatically generate database schemas.
+
+_[small dark gray]#Source:
+http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg[Bignose,
+Wikimedia], http://en.wikipedia.org/wiki/Public_domain[Public Domain]#_
+
+[[logical-design-diagrams]]
+=== Logical Design: Diagrams ===
+
+Several examples of these diagrams can be found in the
+https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[Systems
+Analysis and Design] turorial.
+
+This
+https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[tutorial]^1^
+(https://canvas.uw.edu/courses/951183/modules/items/5479924[PDF],
+https://canvas.uw.edu/courses/951183/modules/items/5479962[HTML],
+https://canvas.uw.edu/courses/951183/modules/items/5479995[MP4])
+provides several examples from a fictitious public health research
+study.
+
+You will find several other real-world examples from actual public
+health research projects in that course repository.
+
+Notes:
+
+1. See also: _https://canvas.uw.edu/courses/951183/modules[Data
+Management]_, UW Canvas.
+
+'''''
+
+image:https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/analysis_and_design.png[DFD
+and ERD]
+
+_[small dark gray]#Source:
+https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png[Brian
+High, Github], http://creativecommons.org/publicdomain/zero/1.0/[Public
+Domain, CC0 1.0]#_
+
+[[decision-analysis]]
+=== Decision Analysis ===
+
+These models and diagrams will help you make a very important decision.
+Before you go further in the system design process, you need to decide
+whether to buy a system or build one. Or you may consider building a
+system of components, some of which you might buy and others might be
+custom built. You will want to come up with a few of the best
+alternatives and present them to your stakeholders. In your case that
+might be your lab manager, principal investigator, or funding agency.
+
+Your presentation will also include a
+http://en.wikipedia.org/wiki/Decision_analysis[Decision analysis] to
+weigh +
+the pros and cons of the various options against the requirements in
+order to help the stakeholders with their decision. You should conclude
+your analysis with a recommendation of your top choice and explain why
+this choice is the most compelling. Then you will want to get a
+decision, and the approval to continue, before you invest any more time
+on further analysis.
+
+The system development life cycle (SDLC) continues on to other phases,
+which we do not have time to cover here. However, we hope that this
+glimpse at the systems analysis phase has demonstrated the value of this
+approach in gathering and clarifying requirements that can be used to
+design and build an information system.
+
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Decision_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]#_
+
+== Buzzwords ==
+
+The technology world suffers from excessive use of buzzwords (words
+associated with hype, or "buzz"). Someone coins a term to describe a
+looming problem or seemingly magical solution. The term or phrase gains
+momentum with media exposure, and soon you see it everywhere. 
+
+Yet, often, people are unsure about what the term actually means or if it
+really matters. Relentless exposure to the ill-defined hype results in
+the modern malady known as _buzzword fatigue_. We will help clarify a
+few of them by peering through the clouds.
+
+=== Cloud Computing ===
+
+The notion of "the cloud" in computing comes from the use of a cloud
+symbol in network diagrams. The cloud symbol represents the "rest of the
+network" or the part of the network lying outside of your organization or 
+your network diagram. Usually, this "outside" means the Internet. So,
+http://en.wikipedia.org/wiki/Cloud_computing[cloud computing] is using
+servers outside of your organization, often over the Internet. As you
+may realize, this is not really that new, but more of a increasing
+trend.
+
+You now have several competing services to choose from that present vast
+computing resources as a "commodity", like electricity. Computing
+resources may be rented on an as-needed basis to scale to meet varying
+demand. You only pay for the resources you use. You can even run your
+own http://en.wikipedia.org/wiki/Virtual_machine[virtual machine] in the
+cloud, through the wonders of
+http://en.wikipedia.org/wiki/Virtualization[virtualization], a buzzword
+with its own http://virtualowl.kennesaw.edu/buzzwords.html[family of
+buzzwords].
+
+So, the attraction is not having to buy, house, and maintain hardware,
+networking, and in some cases, software. The potential downsides all 
+relate to "lack of control". 
+
+* *_Security_*: You have to trust the cloud service provider with 
+your data.
+
+* *_Support_*: You have to go through the cloud service provider 
+if something isn't working the way you expect it to work. 
+
+* *_Availability_*: You have to depend on your network connection 
+to the cloud service, in terms of both reliability and performance.
+
+Some people consider "the cloud" as just another name for "the
+network" or "not my computer". In any case, the notion of _cloud
+computing_ involves some degree of "outsourcing" of computing resources
+and accessing those resources through the network.
+
+=== Big Data ===
+
+http://en.wikipedia.org/wiki/Big_data[Big Data] is a term applied to
+very large amounts of data. Search online and you will find many
+different ways to define this. For our purposes, we will use the broad
+definition of: a collection of data so large that its largeness creates
+significant processing problems, but can yield value not found in
+smaller data sets.
+
+Very large data sets are enabled by very low cost storage. For example,
+instead of sampling every hour or even every minute, you can sample
+every second because you have the space to store all of the resultant
+data.
+
+=== Data Mining ===
+
+http://en.wikipedia.org/wiki/Data_mining[Data mining] is looking for
+patterns in a very large data set. Imagine trying to find the "needles
+in a haystack" of huge volumes of data. Much of this is enabled by very
+low cost, https://en.wikipedia.org/wiki/Parallel_computing[parallel
+computing].
+
+The limiting factor here becomes the network because you can only move
+so much data in a given time frame. Here you may turn to _cloud
+computing_ for
+http://en.wikipedia.org/wiki/Massively_parallel_%28computing%29[
+massively parallel] processing power.
+
+=== Data Science ===
+
+http://en.wikipedia.org/wiki/Data_science[Data science] is a term
+generally used to refer to statistical data analysis and the
+presentation of results, often visually. In particular, some people use
+"data science" to mean the analysis of _big data_ using techniques such
+as _data mining_ to produce stunning
+http://en.wikipedia.org/wiki/Data_visualization[visualizations]. The
+publishing of such _data products_ is termed
+http://en.wikipedia.org/wiki/Data_journalism[data journalism]. Of
+course, the analysis may make use of _cloud computing_ in terms of cloud
+storage and processing.
+
+=== Copyright ===
+
+This page was copied from the https://github.com/brianhigh/computing-basics/wiki/buzzwords[Computing Basics Wiki]. Copyright © The
+https://github.com/brianhigh/computing-basics[Computing Basics Team].
+This information is provided for educational purposes only. See
+https://github.com/brianhigh/computing-basics/blob/master/LICENSE[LICENSE]
+for more information.
+https://creativecommons.org/licenses/by/4.0/[Creative Commons
+Attribution 4.0 International Public License].
