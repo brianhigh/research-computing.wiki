@@ -15,13 +15,13 @@ use them, or they do not serve the people's needs, then they are
 worthless! Today we will take a closer look at how information systems
 are designed to help us.
 
-_Source: http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
+[small]_Source: http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]_
 
 image:http://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Personal_computer%2C_exploded_5.svg/446px-Personal_computer%2C_exploded_5.svg.png["personal computer", height=223]
 
-_Source: http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg[Gustavb,
+[small]_Source: http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg[Gustavb,
 CC BY-SA 3.0, (Wikimedia)]_
 
 [[hardware]]
@@ -132,7 +132,7 @@ information system.
 
 image:http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png["linked data", height=320]
 
-_Source: http://linkeddata.org/[Linked Data, CC BY-SA 3.0]_
+[small]_Source: http://linkeddata.org/[Linked Data, CC BY-SA 3.0]_
 
 [[people]]
 === People ===
@@ -147,7 +147,7 @@ we need various types of systems.
 
 image:http://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Pair_programming_1.jpg/640px-Pair_programming_1.jpg[paired programming, height=320]
 
-_Source: http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg[Ted & Ian,
+[small]_Source: http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg[Ted & Ian,
 CC BY 2,0, (Wikimedia)]_
 
 [[information-system-types]]
@@ -197,7 +197,7 @@ information systems help people manage their individual communications,
 http://en.wikipedia.org/wiki/Calendaring_software[calendaring],
 note-taking, diet, and fitness.
 
-_Source: http://en.wikipedia.org/wiki/Information_system#Types_of_information_systems[Wikipedia],
+[small]_Source: http://en.wikipedia.org/wiki/Information_system#Types_of_information_systems[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]_
 
@@ -211,7 +211,7 @@ look at a few of the most popular models.
 
 image:http://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Three_software_development_patterns_mashed_together.svg/507px-Three_software_development_patterns_mashed_together.svg.png["Software Development Types", height=320]
 
-_Source: http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg[Beao
+[small]_Source: http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg[Beao
 Old waterfall: Paul Smith, Public Domain, (Wikimedia)]_
 
 '''''
@@ -264,7 +264,7 @@ The approach you take should depend upon your situation.
 
 We'll look more closely at three of these right now.
 
-_Source: http://en.wikipedia.org/wiki/Software_development_process[Wikipedia],
+[small]_Source: http://en.wikipedia.org/wiki/Software_development_process[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]_
 
@@ -277,7 +277,7 @@ little details without missing any.
 
 image:http://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=280]
 
-_Source: http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
+[small]_Source: http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
 CC BY-SA 3.0, (Wikimedia)]_
 
 For years, the standard development model was known as the SDLC, or
@@ -317,7 +317,7 @@ planning the next version.
 We will spend more time on the SDLC and its early phases in a separate
 module.
 
-_Source: http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia],
+[small]_Source: http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]_
 
@@ -331,7 +331,7 @@ stair-steps instead of a circle.
 
 image:http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Waterfall_model.svg/640px-Waterfall_model.svg.png["Waterfall model", height=280]
 
-_Source: http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
+[small]_Source: http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
 Paul Smith, CC BY 3.0, (Wikimedia)]_
 
 It's basically similar to the SDLC, but without the feedback loop. There
@@ -339,7 +339,7 @@ are cascading stair-steps, where one phase leads to another and the
 output of one phase becomes sthe input of another. Its came from
 manufactoring where after-the-fact changes are expensive or impossible.
 
-_Source: http://en.wikipedia.org/wiki/Waterfall_model[Wikipedia],
+[small]_Source: http://en.wikipedia.org/wiki/Waterfall_model[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]_
 
@@ -354,7 +354,7 @@ releases.
 
 image:http://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Agile_Software_Development_methodology.jpg/387px-Agile_Software_Development_methodology.jpg[Agile Software Development methodology, height=320]
 
-_Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
+[small]_Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
 Inc., CC BY-SA 3.0, (Wikimedia)]_
 
 Smaller teams that can meet regularly, ideally face-to-face. Working in
@@ -363,7 +363,7 @@ After you identify use cases, then you write tests and then build the
 system to pass the tests. By developing an automated test and build
 system, releases can be pushed out quickly and more often.
 
-_Source: http://en.wikipedia.org/wiki/Agile_software_development[Wikipedia],
+[small]_Source: http://en.wikipedia.org/wiki/Agile_software_development[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]_
 
@@ -399,7 +399,7 @@ http://en.wikipedia.org/wiki/Communications_protocol[communications
 protocols], http://en.wikipedia.org/wiki/Information_security[security]
 and http://en.wikipedia.org/wiki/Encryption[encryption].
 
-_Source: http://en.wikipedia.org/wiki/Software_standard#Open_v._closed_standards[Wikipedia],
+[small]_Source: http://en.wikipedia.org/wiki/Software_standard#Open_v._closed_standards[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]_
 
@@ -429,7 +429,7 @@ So, if you want the benefits of openness in your work and more freedom
 to make changes, consider building your information infrastructure with
 open technologies.
 
-_Source: http://en.wikipedia.org/wiki/Openness[Wikipedia],
+[small]_Source: http://en.wikipedia.org/wiki/Openness[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]_
 
