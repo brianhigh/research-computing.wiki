@@ -204,7 +204,7 @@ own ways, there are a variety of http://en.wikipedia.org/wiki/NoSQL#Types_of_NoS
 the data is actually stored within the database. Each storage method is
 best suited to select use cases, or applications. You'll want to consult
 the documentation for each database to see what it's most suited for.
-You may also want to look to sites like biostars.org to see what others
+You may also want to look to sites like http://www.biostars.org/[BioStar] to see what others
 in your field are using to solve their problems.
 
 With all this variation in data storage methods, there has to be a
@@ -255,7 +255,7 @@ everyone's needs, resulting in proprietary extensions to it.
 
 When possible, it's best to avoid the use of proprietary extensions.
 Otherwise, in the future should you need to change your database
-backend, for example switching from MySQL to PostgreSQL. You may find
+back-end, for example switching from MySQL to PostgreSQL. You may find
 yourself rewriting a lot of you queries, and adjusting your database
 schema.
 
@@ -340,5 +340,5 @@ PL/SQL.
 
 * Key Terms: CRUD, ACID, Normalization, Schema, CAP Theorem
 * Types: Flat, Relational, NoSQL
-* Query Languages: SQL, CQL, etc
+* Query Languages: SQL, CQL, etc.
 

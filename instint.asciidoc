@@ -43,16 +43,16 @@ recommended.
 A bus technology allows multiple devices to share a common medium. With
 bus technologies, you can share a single port on your computer with
 multiple devices via a bus specific hub or in some cases via daisy
-chaning devices.
+chaining devices.
 
 Hewlett-Packard Interface Bus evolved into the http://en.wikipedia.org/wiki/IEEE-488[General Purpose Interface
-Bus]. It's a standarized interface bus used by a wide array of scientific
+Bus]. It's a standardized interface bus used by a wide array of scientific
 instruments. One nice feature of GPIB, is the ease of converting it into
-another interface technology such as ethernet or USB.
+another interface technology such as Ethernet or USB.
 
 http://en.wikipedia.org/wiki/Ethernet[Ethernet] is the most common network interface technology. So common,
-that most computers built today include ethernet onboard. Many modern
-instruments have native ethernet support, enabling them to be accessed
+that most computers built today include Ethernet on-board. Many modern
+instruments have native Ethernet support, enabling them to be accessed
 directly from a desk, instead of via a computer located next to the
 instrument.
 
@@ -75,7 +75,7 @@ particulate detection.
 
 Hackable devices have become popular in the past few years. They are
 designed to make development of custom devices and sensor packages more
-accessible to a wider user base. In the past, where a commerically built
+accessible to a wider user base. In the past, where a commercially built
 sensor package would be used, a hackable system may be a suitable
 replacement.
 
@@ -118,7 +118,7 @@ Summary
 To review. Peripherals are typically external input and output devices,
 such as keyboards, and monitors. There are a number of interface
 technologies on the market, the latest instruments can be purchased with
-ethernet builtin, while most older devices will rely on GPIB. As for
+Ethernet built-in, while most older devices will rely on GPIB. As for
 data acquisition, in the field you can use mobile devices like tablets,
 and GPS to aid your work. And, in the lab, use software like LabVIEW to
 process data from an instrument.

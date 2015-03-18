@@ -117,7 +117,7 @@ Summary
 
 To recap, there are three main components to resource management.
 Capacity planning, which is the identification and allocation of
-necessary resources. Utilization monitoring, which is verifing you are
+necessary resources. Utilization monitoring, which is verifying you are
 using the resources you've allocated. And, finally, bottleneck
 resolution. The identification, and correction of performance
 bottlenecks.
