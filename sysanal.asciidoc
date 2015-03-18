@@ -1,20 +1,8 @@
 
+:imagesdir: images
+
 [[systems-analysis]]
-Systems Analysis
-----------------
-
-[[research-computing-and-data-management]]
-Research Computing and Data Management
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-http://github.com/brianhigh/research-computing
-
- This work is licensed under a Creative Commons Attribution-ShareAlike
-4.0 International License.
-
-[[introduction]]
-Introduction
-------------
+== Systems Analysis ==
 
 Investing time and money into a computer or information system without a
 clear course of action can be expensive and wasteful. By taking some
@@ -23,8 +11,7 @@ approach to finding a practical solution, you greatly increase your odds
 of success and decrease costs. We call this process _Systems Analysis_.
 
 [[systems-development-life-cycle]]
-Systems Development Life Cycle
-------------------------------
+=== Systems Development Life Cycle ===
 
 Systems analysis is an important part of an overall approach to _systems
 development_.
@@ -33,8 +20,7 @@ The life of an information system follows a cycle. The classic
 development model is called the Systems Development Life Cycle, or SDLC.
 
 [[planning-phase]]
-Planning Phase
-~~~~~~~~~~~~~~
+==== Planning Phase ====
 
 The
 http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Planning]
@@ -44,8 +30,7 @@ you clarify the project scope, compare your best options, and come up
 with a plan.
 
 [[analysis-phase]]
-Analysis Phase
-~~~~~~~~~~~~~~
+==== Analysis Phase ====
 
 The
 http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
@@ -54,8 +39,7 @@ the current (or proposed) system. The system is explored, piece by
 piece, in light of the project goals, to determine system requirements.
 
 [[design-phase]]
-Design Phase
-~~~~~~~~~~~~
+==== Design Phase ====
 
 In the
 http://en.wikipedia.org/wiki/Systems_development_life_cycle#Design[Design]
@@ -64,16 +48,14 @@ components or modules address each of the requirements identified
 earlier.
 
 [[implementation-phase]]
-Implementation Phase
-~~~~~~~~~~~~~~~~~~~~
+==== Implementation Phase ====
 
 During the
 http://en.wikipedia.org/wiki/Implementation#Information_Technology_.28IT.29[Implementation]
 phase, a working system is built from the design and put into use.
 
 [[maintenance-phase]]
-Maintenance Phase
-~~~~~~~~~~~~~~~~~
+==== Maintenance Phase ====
 
 The http://en.wikipedia.org/wiki/Software_maintenance[Maintenance] phase
 includes ongoing updates and evaluation. As changes are needed, the
@@ -96,8 +78,7 @@ http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas
 CC BY-SA 3.0, (Wikimedia)]#_
 
 [[what-will-you-need]]
-What will you need?
--------------------
+=== What will you need? ===
 
 Essentially, in _http://en.wikipedia.org/wiki/Systems_analysis[Systems
 analysis]_ we answer the question, "_What will you need_ to reach your
@@ -118,8 +99,7 @@ If you don't _know_ what you _need_, how can you _ask_ for it?
 ______________________________________________________________
 
 [[systems-analysis-1]]
-Systems Analysis
-----------------
+=== Systems Analysis ===
 
 After completing an initial
 http://en.wikipedia.org/wiki/Feasibility_study[feasibility study] to
@@ -143,8 +123,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]#_
 
 [[systems-analysis-definition]]
-Systems Analysis Definition
----------------------------
+=== Systems Analysis Definition ===
 
 So, what, exactly, _is_ "Systems Analysis"?
 
@@ -165,25 +144,26 @@ We will accomplish this analysis by working through a series of
 http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[five
 phases].
 
-1. _[small dark gray]#Source: http://en.wikipedia.org/wiki/System[Wikipedia],
+Notes:
+
+1. [small dark gray]#http://en.wikipedia.org/wiki/System[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
-2. _[small dark gray]#Source:
-http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia],
+BY-SA 3.0]#
+2. [small dark gray]#http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
-3. _[small dark gray]#Source: _Systems Analysis and Design for the Global
+BY-SA 3.0]#
+3. [small dark gray]#_Systems Analysis and Design for the Global
 Enterprise 7th ed._, by Lonnie D. Bentley, as quoted by
-http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia]#_
+http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia]#
 
 [[systems-analysis-phases]]
-Systems Analysis Phases
------------------------
+=== Systems Analysis Phases ===
 
 Systems Analysis has its own series of phases. We will look at each of
 these one by one.
 
-image:./images/systems_analysis_01.png[systems analysis phases]
+[[img-systems-analysis-01]]
+image::systems_analysis_01.png[caption="", title="", alt="systems analysis phases", width="352", height="563"]
 
 During http://en.wikipedia.org/wiki/Scope_%28project_management%29[Scope
 definition], we establish our system boundaries. In our
@@ -202,8 +182,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]#_
 
 [[scope-definition]]
-Scope Definition
-----------------
+=== Scope Definition ===
 
 So, do we mean by _scope_?
 
@@ -225,14 +204,12 @@ project [...], while nevertheless _failing to adjust_ the schedule and
 budget.
 ___________________________________________________________________________________________________________________________________________________
 
-_[small dark gray]#Source:
-http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia],
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]#_
 
 [[problem-analysis]]
-Problem Analysis
-----------------
+=== Problem Analysis ===
 
 Problem analysis is critical. When we say, _problem_, we can also think
 _goal_, _research question_, or _issue_. If you don't get this right,
@@ -265,8 +242,7 @@ http://ctb.ku.edu/en/table-of-contents/analyze/analyze-community-problems-and-so
 Nagy, Kansas University, CC BY-NC-SA 3.0 US]#_
 
 [[root-cause-analysis]]
-Root Cause Analysis
--------------------
+=== Root Cause Analysis ===
 
 There are several methods of root cause analysis, but one simple one is
 ...
@@ -276,7 +252,7 @@ _"Ask Why Five Times"_
 image:http://upload.wikimedia.org/wikipedia/commons/2/20/Root_Cause_Analysis_Tree_Diagram.jpg[Ask
 Why Five Times]
 
-... where you keep asking "Why? But, why? But, Why?" over and over again
+&#8230; where you keep asking "Why? But, why? But, Why?" over and over again
 until there is a clear root cause that you can actually do something
 about.
 
@@ -297,8 +273,7 @@ Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
 (Wikibooks)]#_
 
 [[requirements-analysis]]
-Requirements Analysis
----------------------
+=== Requirements Analysis ===
 
 * http://en.wikipedia.org/wiki/Requirements_analysis#Overview[Elicit,
 Analyze, and Record (EAR)]:
@@ -344,8 +319,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]#_
 
 [[requirements-categories]]
-Requirements Categories
-~~~~~~~~~~~~~~~~~~~~~~~
+==== Requirements Categories ====
 
 You may categorize requirements according to several important types:
 
@@ -377,8 +351,7 @@ While there are other ways to group requirements, these are the most
 significant categories.
 
 [[requirements-modeling-example]]
-Requirements Modeling: Example
-------------------------------
+=== Requirements Modeling: Example ===
 
 Another way to make requirements clear is through _requirements
 modeling_. Here is an example of modeling behavioral requirements with a
@@ -398,8 +371,7 @@ as a _verb_ and its _object_. Each of these requirements forms the basis
 of a _use case_.
 
 [[use-case-diagram]]
-Use Case Diagram
-~~~~~~~~~~~~~~~~
+==== Use Case Diagram ====
 
 The http://en.wikipedia.org/wiki/Use_case[Use Case Diagram] is a
 standard means of showing these requirements pictorially.
@@ -422,8 +394,7 @@ actor, as well as data flows within a system, will be modeled in the
 _logical design_.
 
 [[logical-design]]
-Logical Design
---------------
+=== Logical Design ===
 
 Once system behaviours have been modeled from the perspective of user
 interaction, we can begin to model the internal workings of the system
@@ -444,8 +415,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]#_
 
 [[example-entity-relationship-diagram-erd]]
-Example Entity Relationship Diagram (ERD)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+==== Example Entity Relationship Diagram (ERD) ====
 
 For example, let's consider a systems which records the playlists of
 musical performances at a local pub. You will want to store which artist
@@ -480,8 +450,7 @@ http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg[Bignose,
 Wikimedia], http://en.wikipedia.org/wiki/Public_domain[Public Domain]#_
 
 [[logical-design-diagrams]]
-Logical Design: Diagrams
-------------------------
+=== Logical Design: Diagrams ===
 
 Several examples of these diagrams can be found in the
 https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[Systems
@@ -498,6 +467,8 @@ study.
 You will find several other real-world examples from actual public
 health research projects in that course repository.
 
+Notes:
+
 1. See also: _https://canvas.uw.edu/courses/951183/modules[Data
 Management]_, UW Canvas.
 
@@ -512,8 +483,7 @@ High, Github], http://creativecommons.org/publicdomain/zero/1.0/[Public
 Domain, CC0 1.0]#_
 
 [[decision-analysis]]
-Decision Analysis
------------------
+=== Decision Analysis ===
 
 These models and diagrams will help you make a very important decision.
 Before you go further in the system design process, you need to decide
