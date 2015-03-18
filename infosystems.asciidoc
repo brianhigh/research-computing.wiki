@@ -20,7 +20,7 @@ http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]
 
-image:http://upload.wikimedia.org/wikipedia/commons/thum/7/7a/Personal_computer%2C_exploded_5%2C_unlabeled.svg/446px-Personal_computer%2C_exploded_5%2C_unlabeled.svg.png["personal computer", height=223]
+image:http://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Personal_computer%2C_exploded_5.svg/446px-Personal_computer%2C_exploded_5.svg.png["personal computer", height=223]
 
 Source:
 http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg[Gustavb,
