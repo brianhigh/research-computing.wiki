@@ -153,11 +153,11 @@ CC BY 2,0, (Wikimedia)]#
 [[information-system-types]]
 === Information System Types ===
 
-Most of us are very familiar with web
-_http://en.wikipedia.org/wiki/Web_search_engine[search] _
-_http://en.wikipedia.org/wiki/Search_engine_%28computing%29[engines],_
+Most of us are very familiar _search information systems_ like web
+http://en.wikipedia.org/wiki/Web_search_engine[search] 
+http://en.wikipedia.org/wiki/Search_engine_%28computing%29[engines],
 such as http://en.wikipedia.org/wiki/Google_Search[Google Search], but
-many also use domain-specific search engines like
+many sitesa use domain-specific search engines like
 http://en.wikipedia.org/wiki/PubMed[PubMed].
 
 _http://en.wikipedia.org/wiki/Geographic_information_system[Spatial]
