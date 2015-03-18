@@ -2,19 +2,6 @@
 Databases
 ---------
 
-[[research-computing-and-data-management]]
-Research Computing and Data Management
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-http://github.com/brianhigh/research-computing
-
- This work is licensed under a Creative Commons Attribution-ShareAlike
-4.0 International License.
-
-[[introduction]]
-Introduction
-------------
-
 Research produces data, and information that need to stored for future
 review or processing. Databases are one such solution, offering an
 integrated system of information storage, and management. There are a
@@ -57,8 +44,7 @@ related query languages, we have to get some key terms out of the way.
 These terms will come up again later, in addition to being found in
 numerous database books, and articles.
 
-* CRUD: Create, Read, Update, Delete
-(http://en.wikipedia.org/wiki/Create,_read,_update_and_delete)
+* http://en.wikipedia.org/wiki/Create,_read,_update_and_delete[CRUD: Create, Read, Update, Delete]
 
 CRUD represents the four most basic database operations. Create refers
 to creating new entries, or adding new data to the database. Read, as
@@ -66,8 +52,7 @@ the name implies is retrieving data from the database. Update is simply
 changing the contents of an existing database record. And, Delete, is
 the removal of a record.
 
-* ACID: Atomicity, Consistency, Isolation, Durability
-(http://en.wikipedia.org/wiki/ACID)
+* http://en.wikipedia.org/wiki/ACID[ACID: Atomicity, Consistency, Isolation, Durability]
 
 ACID is a method of ensuring that data is stored reliably. Atomicity or
 an atomic operation, means either the transaction or query is completed
@@ -80,14 +65,14 @@ interfere with each other, so that each user has a consistent view of
 the database. Durability means the data has been committed to disk. So,
 that in the event of a power failure, crash, etc. your data is safe.
 
-* Normalization (http://en.wikipedia.org/wiki/Database_normalization)
+* http://en.wikipedia.org/wiki/Database_normalization[Normalization]
 
 Normalization is all about removing redundant data. For example instead
 of storing a customer's contact information with their order. The order
 would refer to a customer ID number, which refers to their contact
 information. Thus, multiple orders can refer to the same data.
 
-* CAP Theorem (http://en.wikipedia.org/wiki/CAP_theorem)
+* http://en.wikipedia.org/wiki/CAP_theorem[CAP Theorem]
 
 CAP Theorem is mostly relevant to distributed NoSQL databases. That is
 databases which are spread across many servers. It states that you can
@@ -96,7 +81,7 @@ responded to, and tolerate a failure in the system at the same time. In
 other words, you must compromise in one of those areas, to guarantee the
 other two.
 
-* Schema (http://en.wikipedia.org/wiki/Database_schema)
+* http://en.wikipedia.org/wiki/Database_schema[Schema]
 
 A database schema is a formal description of the database structure. It
 defines the tables, data types, and other rules governing the database.

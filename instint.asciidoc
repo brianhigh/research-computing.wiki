@@ -2,19 +2,6 @@
 Instrument Interfaces
 ---------------------
 
-[[research-computing-and-data-management]]
-Research Computing and Data Management
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-http://github.com/brianhigh/research-computing
-
- This work is licensed under a Creative Commons Attribution-ShareAlike
-4.0 International License.
-
-[[introduction]]
-Introduction
-------------
-
 Data is waiting to become information. Through instrument interfaces,
 and data acquisition software you can transform raw data into useful
 information.
@@ -58,8 +45,8 @@ bus technologies, you can share a single port on your computer with
 multiple devices via a bus specific hub or in some cases via daisy
 chaning devices.
 
-Hewlett-Packard Interface Bus evolved into the General Purpose Interface
-Bus. It's a standarized interface bus used by a wide array of scientific
+Hewlett-Packard Interface Bus evolved into the http://en.wikipedia.org/wiki/IEEE-488[General Purpose Interface
+Bus]. It's a standarized interface bus used by a wide array of scientific
 instruments. One nice feature of GPIB, is the ease of converting it into
 another interface technology such as ethernet or USB.
 
@@ -78,8 +65,6 @@ USB is a fairly universal bus technology. It's used to connect
 everything from keyboards to GPIB interface controllers. It's found on
 every computer made in the past 10 years, making it a safe choice when
 compatibility is needed.
-
-* http://en.wikipedia.org/wiki/IEEE-488
 
 [[remote-data-aquisition]]
 Remote Data Aquisition
@@ -116,21 +101,18 @@ additional processing capability. Keep in mind, some software and
 formats are limited to specific brands of instruments. So, be sure the
 software you wish to use will work with your equipment and other tools.
 
-LabVIEW is a popular package due to it's unique development language,
+http://en.wikipedia.org/wiki/LabVIEW[LabVIEW] is a popular package due to it's unique development language,
 called G. What sets G a part from others, is the graphical development
 model. Instead of writing pages of code, you graphically build your
 acquisition system by dragging and dropping objects on the screen.
 
-ChemStation from Agilent is one of many chromatography packages. Like
+http://en.wikipedia.org/wiki/Agilent_ChemStation[ChemStation] from Agilent is one of many chromatography packages. Like
 many instrument acquisition packages, it's a vendor specific software
 package limited to use with Agilent equipment.
 
 Torrent Suite is a modern sequence analysis package. It's available with
 an open source license, making it free software. Open source
 alternatives exist for a variety of proprietary software.
-
-* http://en.wikipedia.org/wiki/LabVIEW
-* http://en.wikipedia.org/wiki/Agilent_ChemStation
 
 [[summary]]
 Summary
