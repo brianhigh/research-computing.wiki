@@ -143,18 +143,6 @@ We will accomplish this analysis by working through a series of
 http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[five
 phases].
 
-_[small dark gray]#Notes:#_
-
-^1^[small dark gray]#http://en.wikipedia.org/wiki/System[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]# +
-^2^[small dark gray]#http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]# +
-^3^[small dark gray]#_Systems Analysis and Design for the Global
-Enterprise 7th ed._, by Lonnie D. Bentley, as quoted by
-http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia]#
-
 [[systems-analysis-phases]]
 === Systems Analysis Phases ===
 
@@ -183,7 +171,7 @@ BY-SA 3.0]#_
 [[scope-definition]]
 === Scope Definition ===
 
-So, do we mean by _scope_?^1^
+So, do we mean by _scope_?footnote:[http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
 
 _______________________________________________________________________________________________________________________________________________________________________
 *Scope* involves _getting information_ required to start a project, and
@@ -195,7 +183,7 @@ Put another way, _project_ scope defines the _work to be done_ whereas
 _product_ scope is concerned with the _desired features and functions_.
 
 By being careful to define scope _early on_, we can be more watchful for
-_scope creep_.^2^
+_scope creep_.footnote:[Ibid.]
 
 ___________________________________________________________________________________________________________________________________________________
 *Scope creep* is [...] the _incremental expansion_ of the scope of a
@@ -203,10 +191,6 @@ project [...], while nevertheless _failing to adjust_ the schedule and
 budget.
 ___________________________________________________________________________________________________________________________________________________
 
-_[small dark gray]#Notes:#_
-
-^1^[small dark gray]#http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]# +
-^2^[small dark gray]#Ibid.#
 
 [[problem-analysis]]
 === Problem Analysis ===
@@ -454,7 +438,7 @@ https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Desi
 Analysis and Design] turorial.
 
 This
-https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[tutorial] ^1^
+https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[tutorial]footnote:[See also: _https://canvas.uw.edu/courses/951183/modules[Data Management]_, UW Canvas.]
 (https://canvas.uw.edu/courses/951183/modules/items/5479924[PDF],
 https://canvas.uw.edu/courses/951183/modules/items/5479962[HTML],
 https://canvas.uw.edu/courses/951183/modules/items/5479995[MP4])
@@ -463,11 +447,6 @@ study.
 
 You will find several other real-world examples from actual public
 health research projects in that course repository.
-
-_[small dark gray]#Notes:#_
-
-^1^See also: _https://canvas.uw.edu/courses/951183/modules[Data
-Management]_, UW Canvas.
 
 '''''
 
