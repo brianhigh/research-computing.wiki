@@ -70,7 +70,7 @@ We will take a closer look at the
 *http://en.wikipedia.org/wiki/Systems_analysis[systems analysis]* phase
 next.
 
-image::360px-SDLC-Maintenance-Highlighted.png[SDLC cycle]
+image::360px-SDLC-Maintenance-Highlighted.png[SDLC cycle, width=288, height=288]
 
 _[small dark gray]#Source:
 http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
@@ -230,7 +230,7 @@ Nagy, Kansas University, CC BY-NC-SA 3.0 US]#_
 There are several methods of root cause analysis, but one simple one is
 "Ask Why Five Times" &#8230;
 
-image::root_cause_anal.jpg["Ask Why Five Times", width=573, height=479]
+image::root_cause_anal.jpg["Ask Why Five Times", width=430, height=359]
 
 _[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless, CC BY-SA 3.0 Unported, Wikimedia]#_
 
@@ -351,7 +351,7 @@ of a _use case_.
 The http://en.wikipedia.org/wiki/Use_case[Use Case Diagram] is a
 standard means of showing these requirements pictorially.
 
-image::research_survey_data_system.png[research survey data system]
+image::research_survey_data_system.png[research survey data system, width=276, height=161]
 
 _[small dark gray]#Source:
 https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png[Brian
