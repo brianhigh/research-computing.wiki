@@ -2,8 +2,6 @@
 Databases
 ---------
 
-author: John Yocum date: January 08, 2015 transition: fade
-
 [[research-computing-and-data-management]]
 Research Computing and Data Management
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -202,10 +200,6 @@ converting to one.
 * General purpose
 * Wide application support through ODBC
 * Less duplicate data
-* Example Engines
-* MySQL
-* SQLite
-* Microsoft SQL Server
 
 [[nosql]]
 NoSQL
@@ -230,6 +224,16 @@ store. A document being an object containing a series of values. Where a
 value could be as simple as a name, to an entire PDF. In addition,
 objects can be related to each other through their unique IDs.
 
+Much like there are a number of NoSQL databases, each excelling in their
+own ways, there are a variety of storage models. A storage model is how
+the data is actually stored within the database. Each storage method is
+best suited to select use cases, or applications. You'll want to consult
+the documentation for each database to see what it's most suited for.
+You may also want to look to sites like biostars.org to see what others
+in your field are using to solve their problems.
+
+http://en.wikipedia.org/wiki/NoSQL#Types_of_NoSQL_databases
+
 With all this variation in data storage methods, there has to be a
 catch. While many relational databases offer ACID compliance, NoSQL
 databases rarely do. They make many sacrifices in order to scale
@@ -246,30 +250,6 @@ example, is it a huge table of values, or millions of documents.
 Finally, look at the other tools you are using. They may include support
 for one or maybe two options. In which case, you are either stuck with
 those choices, or reconsider the tools being used.
-
-* "Not Only SQL"
-* Big Data
-* Example Engines
-* Apache Cassandra
-* mongoDB
-
-[[nosql-continued]]
-NoSQL Continued
----------------
-
-Much like there are a number of NoSQL databases, each excelling in their
-own ways, there are a variety of storage models. A storage model is how
-the data is actually stored within the database. Each storage method is
-best suited to select use cases, or applications. You'll want to consult
-the documentation for each database to see what it's most suited for.
-You may also want to look to sites like biostars.org to see what others
-in your field are using to solve their problems.
-
-http://en.wikipedia.org/wiki/NoSQL#Types_of_NoSQL_databases
-
-* Key/Value
-* Document
-* Column
 
 [[query-languages]]
 Query Languages
@@ -289,10 +269,6 @@ itself.
 Outside of the relational database world, the languages differ from one
 database engine to the next. For example, Apache's Cassandra offers
 Cassandra Query Language which has an SQL inspired syntax.
-
-* SQL
-* CQL
-* Etc
 
 [[structured-query-language]]
 Structured Query Language
