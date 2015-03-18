@@ -22,10 +22,10 @@ _[small dark gray]#Source: http://en.wikipedia.org/wiki/Information_system#Compo
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]#_
 
-image::446px-Personal_computer%2C_exploded_5.svg.png["personal computer", height=223]
+image::446px-Personal_computer_exploded_5.png["personal computer", height=223]
 
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg[Gustavb,
-CC BY-SA 3.0, (Wikimedia)]#_
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg["Gustavb,
+CC BY-SA 3.0, Wikimedia"]#_
 
 [[hardware]]
 === Hardware ===
@@ -148,10 +148,10 @@ we need various types of systems.
 
 '''''
 
-image::640px-Pair_programming_1.jpg[paired programming, height=320]
+image::640px-Pair_programming_1.jpg["paired programming", height=320]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg[Ted & Ian,
-CC BY 2,0, (Wikimedia)]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg["Ted & Ian,
+CC BY 2,0, Wikimedia"]#_
 
 [[information-system-types]]
 === Information System Types ===
@@ -212,10 +212,10 @@ http://en.wikipedia.org/wiki/Software_development_process[software
 development process] using several different approaches. Let's take a
 look at a few of the most popular models.
 
-image::507px-Three_software_development_patterns_mashed_together.svg.png["Software Development Types", height=320]
+image::507px-Three_software_development_patterns_mashed_together.png["Software Development Types", height=320]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg[Beao
-Old waterfall: Paul Smith, Public Domain, (Wikimedia)]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg["Beao
+Old waterfall: Paul Smith, Public Domain, Wikimedia"]#_
 
 '''''
 
@@ -271,7 +271,7 @@ _[small dark gray]#Source: http://en.wikipedia.org/wiki/Software_development_pro
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]#_
 
-[[systems-development-life-cycle]]
+[[systems-development-life-cycle-infosystems]]
 ==== Systems Development Life Cycle ====
 
 Since information systems are so complex, it is very helpful to follow a
@@ -280,8 +280,8 @@ little details without missing any.
 
 image::360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=280]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
-CC BY-SA 3.0, (Wikimedia)]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png["Dzonatas,
+CC BY-SA 3.0, Wikimedia"]#_
 
 For years, the standard development model was known as the SDLC, or
 Systems Development Life Cycle. It works well for large, complex,
@@ -332,10 +332,10 @@ http://en.wikipedia.org/wiki/Waterfall_model[Waterfall model]. It has
 basically same same steps as the SDLC, but visualizes them as cascading
 stair-steps instead of a circle.
 
-image::640px-Waterfall_model.svg.png["Waterfall model", height=280]
+image::640px-Waterfall_model.png["Waterfall model", height=280]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
-Paul Smith, CC BY 3.0, (Wikimedia)]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Waterfall_model.svg["Peter Kemp /
+Paul Smith, CC BY 3.0, Wikimedia"]#_
 
 It's basically similar to the SDLC, but without the feedback loop. There
 are cascading stair-steps, where one phase leads to another and the
@@ -357,8 +357,8 @@ releases.
 
 image::387px-Agile_Software_Development_methodology.jpg[Agile Software Development methodology, height=320]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
-Inc., CC BY-SA 3.0, (Wikimedia)]#_
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg["VersionOne,
+Inc., CC BY-SA 3.0, Wikimedia"]#_
 
 Smaller teams that can meet regularly, ideally face-to-face. Working in
 pairs, with one person coding and other helping "over the shoulder".

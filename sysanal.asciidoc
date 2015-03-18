@@ -10,7 +10,7 @@ time to fully consider the issue at hand and pursue a disciplined
 approach to finding a practical solution, you greatly increase your odds
 of success and decrease costs. We call this process _Systems Analysis_.
 
-[[systems-development-life-cycle]]
+[[systems-development-life-cycle-sysanal]]
 === Systems Development Life Cycle ===
 
 Systems analysis is an important part of an overall approach to _systems
@@ -73,8 +73,8 @@ next.
 image::360px-SDLC-Maintenance-Highlighted.png[SDLC cycle]
 
 _[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
-CC BY-SA 3.0, (Wikimedia)]#_
+http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png["Dzonatas,
+CC BY-SA 3.0, Wikimedia"]#_
 
 [[what-will-you-need]]
 === What will you need? ===
@@ -126,8 +126,8 @@ BY-SA 3.0]#_
 
 So, what, exactly, _is_ "Systems Analysis"?
 
-* "A _system_ is a set of interacting or interdependent components"^1^
-* _Analysis_ means "to take apart"^2^
+* "A _system_ is a set of interacting or interdependent components"footnote:[http://en.wikipedia.org/wiki/System[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
+* _Analysis_ means "to take apart"footnote:[http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
 
 Lonnie D. Bentley, author of _Systems Analysis and Design for the Global
 Enterprise_, writes:
@@ -136,22 +136,22 @@ ________________________________________________________________________________
 http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] is a
 problem solving technique that decomposes a system into its component
 pieces for the purpose of the studying how well those component parts
-work and interact to accomplish their purpose.^3^
+work and interact to accomplish their purpose.footnote:[_Systems Analysis and Design for the Global Enterprise 7th ed._, by Lonnie D. Bentley, as quoted by http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia]]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 We will accomplish this analysis by working through a series of
 http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[five
 phases].
 
-Notes:
+_[small dark gray]#Notes:#_
 
-1. [small dark gray]#http://en.wikipedia.org/wiki/System[Wikipedia],
+^1^[small dark gray]#http://en.wikipedia.org/wiki/System[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#
-2. [small dark gray]#http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia],
+BY-SA 3.0]# +
+^2^[small dark gray]#http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#
-3. [small dark gray]#_Systems Analysis and Design for the Global
+BY-SA 3.0]# +
+^3^[small dark gray]#_Systems Analysis and Design for the Global
 Enterprise 7th ed._, by Lonnie D. Bentley, as quoted by
 http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia]#
 
@@ -203,10 +203,10 @@ project [...], while nevertheless _failing to adjust_ the schedule and
 budget.
 ___________________________________________________________________________________________________________________________________________________
 
-Notes:
+_[small dark gray]#Notes:#_
 
-1. [small dark gray]#http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]#
-2. Ibid.
+^1^[small dark gray]#http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]# +
+^2^[small dark gray]#Ibid.#
 
 [[problem-analysis]]
 === Problem Analysis ===
@@ -245,11 +245,11 @@ Nagy, Kansas University, CC BY-NC-SA 3.0 US]#_
 === Root Cause Analysis ===
 
 There are several methods of root cause analysis, but one simple one is
-...
+&#8230;
 
 _"Ask Why Five Times"_
 
-image::Root_Cause_Analysis_Tree_Diagram.jpg[Ask Why Five Times]
+image::Root_Cause_Analysis_Tree_Diagram.jpg["Ask Why Five Times"]
 
 &#8230; where you keep asking "Why? But, why? But, Why?" over and over again
 until there is a clear root cause that you can actually do something
@@ -265,8 +265,8 @@ the lighting schedule.
 This method may also be used in Requirements Analysis.
 
 _[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless,
-CC BY-SA 3.0 Unported (Wikimedia)] See also:
+http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg["KellyLawless,
+CC BY-SA 3.0 Unported, Wikimedia"] See also:
 http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask
 Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
 (Wikibooks)]#_
@@ -424,7 +424,7 @@ Relationship Diagram]. We start with the behavioral _use case_ written
 as *Artist* _performs Song_. Then, using a standard set of symbols, we
 can produce this diagram.
 
-image::640px-ERD-artist-performs-song.svg.png[artist performs song]
+image::640px-ERD-artist-performs-song.png[artist performs song]
 
 The boxes represent _entities_ and the line connecting them is the
 relationship. Here, the symbols indicate that there is a one-to-many
@@ -443,8 +443,8 @@ mapped to a great level of detail. In fact, they can be used to
 automatically generate database schemas.
 
 _[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg[Bignose,
-Wikimedia], http://en.wikipedia.org/wiki/Public_domain[Public Domain]#_
+http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg["Bignose,
+Wikimedia"], http://en.wikipedia.org/wiki/Public_domain[Public Domain]#_
 
 [[logical-design-diagrams]]
 === Logical Design: Diagrams ===
@@ -454,7 +454,7 @@ https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Desi
 Analysis and Design] turorial.
 
 This
-https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[tutorial]^1^
+https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md[tutorial] ^1^
 (https://canvas.uw.edu/courses/951183/modules/items/5479924[PDF],
 https://canvas.uw.edu/courses/951183/modules/items/5479962[HTML],
 https://canvas.uw.edu/courses/951183/modules/items/5479995[MP4])
@@ -464,9 +464,9 @@ study.
 You will find several other real-world examples from actual public
 health research projects in that course repository.
 
-Notes:
+_[small dark gray]#Notes:#_
 
-1. See also: _https://canvas.uw.edu/courses/951183/modules[Data
+^1^See also: _https://canvas.uw.edu/courses/951183/modules[Data
 Management]_, UW Canvas.
 
 '''''
