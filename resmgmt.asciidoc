@@ -2,19 +2,6 @@
 Resource Management
 -------------------
 
-[[research-computing-and-data-management]]
-Research Computing and Data Management
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-http://github.com/brianhigh/research-computing
-
- This work is licensed under a Creative Commons Attribution-ShareAlike
-4.0 International License.
-
-[[introduction]]
-Introduction
-------------
-
 Information can be processed most efficiently when the appropriate
 resources are allocated, and utilized in an effective manner. In order
 to aid you, we'll go over some methods of determining your resource
@@ -103,9 +90,9 @@ are using applications that operate in this manner, you may need to
 purchase a lot of RAM, or break up your data into smaller chunks which
 can fit within your available resources.
 
-[[cpu-utilization-parallel-processing]]
-CPU Utilization: Parallel Processing
-------------------------------------
+[[cpu-utilization]]
+CPU Utilization
+---------------
 
 With modern CPUs having multiple cores, parallel processing is the only
 effective way to utilize all of the CPU power available. In order to
