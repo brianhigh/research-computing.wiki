@@ -126,8 +126,8 @@ BY-SA 3.0]#_
 
 So, what, exactly, _is_ "Systems Analysis"?
 
-* "A _system_ is a set of interacting or interdependent components"footnote:[http://en.wikipedia.org/wiki/System[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
-* _Analysis_ means "to take apart"footnote:[http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
+* "A _system_ is a set of interacting or interdependent components"footnote:[_System_, http://en.wikipedia.org/wiki/System[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
+* _Analysis_ means "to take apart"footnote:[_Systems analysis_, http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
 
 Lonnie D. Bentley, author of _Systems Analysis and Design for the Global
 Enterprise_, writes:
@@ -171,7 +171,7 @@ BY-SA 3.0]#_
 [[scope-definition]]
 === Scope Definition ===
 
-So, do we mean by _scope_?footnote:[http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
+So, do we mean by _scope_?footnote:[_Scope (project management)_, http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
 
 _______________________________________________________________________________________________________________________________________________________________________
 *Scope* involves _getting information_ required to start a project, and
@@ -221,19 +221,18 @@ http://en.wikipedia.org/wiki/Root_cause_analysis[root cause]) and
 *symptoms* (effects)
 ** _What is really going on here?_
 
-_[small dark gray]#Source:
-http://ctb.ku.edu/en/table-of-contents/analyze/analyze-community-problems-and-solutions/define-analyze-problem/main[Jenette
+_[small dark gray]#Source: http://ctb.ku.edu/en/table-of-contents/analyze/analyze-community-problems-and-solutions/define-analyze-problem/main[Jenette
 Nagy, Kansas University, CC BY-NC-SA 3.0 US]#_
 
 [[root-cause-analysis]]
 === Root Cause Analysis ===
 
 There are several methods of root cause analysis, but one simple one is
-&#8230;
+"Ask Why Five Times" &#8230;
 
-_"Ask Why Five Times"_
+image::root_cause_anal.jpg["Ask Why Five Times", width=573, height=479]
 
-image::Root_Cause_Analysis_Tree_Diagram.jpg["Ask Why Five Times"]
+_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless, CC BY-SA 3.0 Unported, Wikimedia]#_
 
 &#8230; where you keep asking "Why? But, why? But, Why?" over and over again
 until there is a clear root cause that you can actually do something
@@ -244,15 +243,9 @@ http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask
 Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
 (wikibooks.org)], where the US National Park Service was able to slow
 the rate of deterioration of the Jefferson memorial simply by changing
-the lighting schedule.
+the lighting schedule.footnote:[http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask Why 5 Times, Business Analysis Guidebook/Root Cause Analysis, Wikibooks]]
 
 This method may also be used in Requirements Analysis.
-
-_[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless,
-CC BY-SA 3.0 Unported, Wikimedia] See also:
-http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask
-Why 5 Times, Business Analysis Guidebook/Root Cause Analysis, Wikibooks]#_
 
 [[requirements-analysis]]
 === Requirements Analysis ===
