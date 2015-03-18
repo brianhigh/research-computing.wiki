@@ -44,17 +44,13 @@ related query languages, we have to get some key terms out of the way.
 These terms will come up again later, in addition to being found in
 numerous database books, and articles.
 
-* http://en.wikipedia.org/wiki/Create,_read,_update_and_delete[CRUD: Create, Read, Update, Delete]
-
-CRUD represents the four most basic database operations. Create refers
+http://en.wikipedia.org/wiki/Create,_read,_update_and_delete[*CRUD*] represents the four most basic database operations. Create refers
 to creating new entries, or adding new data to the database. Read, as
 the name implies is retrieving data from the database. Update is simply
 changing the contents of an existing database record. And, Delete, is
 the removal of a record.
 
-* http://en.wikipedia.org/wiki/ACID[ACID: Atomicity, Consistency, Isolation, Durability]
-
-ACID is a method of ensuring that data is stored reliably. Atomicity or
+http://en.wikipedia.org/wiki/ACID[*ACID*] is a method of ensuring that data is stored reliably. Atomicity or
 an atomic operation, means either the transaction or query is completed
 fully, or not completed at all. In other words, if the query fails, the
 database must not be changed. Consistency means that database must
@@ -65,25 +61,19 @@ interfere with each other, so that each user has a consistent view of
 the database. Durability means the data has been committed to disk. So,
 that in the event of a power failure, crash, etc. your data is safe.
 
-* http://en.wikipedia.org/wiki/Database_normalization[Normalization]
-
-Normalization is all about removing redundant data. For example instead
+http://en.wikipedia.org/wiki/Database_normalization[*Normalization*] is all about removing redundant data. For example instead
 of storing a customer's contact information with their order. The order
 would refer to a customer ID number, which refers to their contact
 information. Thus, multiple orders can refer to the same data.
 
-* http://en.wikipedia.org/wiki/CAP_theorem[CAP Theorem]
-
-CAP Theorem is mostly relevant to distributed NoSQL databases. That is
+http://en.wikipedia.org/wiki/CAP_theorem[*CAP Theorem*] is mostly relevant to distributed NoSQL databases. That is
 databases which are spread across many servers. It states that you can
 not deliver a consistent database view, ensure that every query is
 responded to, and tolerate a failure in the system at the same time. In
 other words, you must compromise in one of those areas, to guarantee the
 other two.
 
-* http://en.wikipedia.org/wiki/Database_schema[Schema]
-
-A database schema is a formal description of the database structure. It
+http://en.wikipedia.org/wiki/Database_schema[*Database Schema*] is a formal description of the database structure. It
 defines the tables, data types, and other rules governing the database.
 
 [[types]]
@@ -103,7 +93,7 @@ offer various data storage models each with a niche application.
 Flat File
 ---------
 
-Flat file databases are extremely simple. They are simply a single table
+http://en.wikipedia.org/wiki/Flat_file_database[Flat file] databases are extremely simple. They are simply a single table
 of values, just like a spreadsheet. The actual data format varies, there
 are proprietary formats like Excel, but open standards like CSV or comma
 separated values, are widely seen.
@@ -139,7 +129,7 @@ a more capable format, could become a rather daunting task.
 Relational
 ----------
 
-Relational databases, as their name implies, relate data from one table
+http://en.wikipedia.org/wiki/Relational_database[Relational] databases, as their name implies, relate data from one table
 to another. These relations reduce the duplication of data that is
 common to multiple records. For example, in an ordering system, you
 could store your customers within one table, and link their orders to
@@ -153,7 +143,7 @@ the data you plan to store. In other words, a relational database
 requires a schema to define the structure of your data, and how it
 relates.
 
-Virtually all of them support ODBC or Open Database Connectivity, which
+Virtually all of them support http://en.wikipedia.org/wiki/Open_Database_Connectivity[ODBC or Open Database Connectivity], which
 is a standardized interface between an operating system or programming
 language and the database driver. Through ODBC, you can plug your
 database into a huge number of applications, such as R or even Excel.
@@ -190,7 +180,7 @@ converting to one.
 NoSQL
 -----
 
-NoSQL or "Not Only SQL" databases serve a variety of niches. Each
+http://en.wikipedia.org/wiki/NoSQL[NoSQL or "Not Only SQL"] databases serve a variety of niches. Each
 implementation is geared towards a limited set of use cases, in other
 words, they don't try to be general purpose databases. NoSQL databases
 are most commonly associated with Big Data, and High Performance
@@ -210,14 +200,12 @@ value could be as simple as a name, to an entire PDF. In addition,
 objects can be related to each other through their unique IDs.
 
 Much like there are a number of NoSQL databases, each excelling in their
-own ways, there are a variety of storage models. A storage model is how
+own ways, there are a variety of http://en.wikipedia.org/wiki/NoSQL#Types_of_NoSQL_databases[storage models]. A storage model is how
 the data is actually stored within the database. Each storage method is
 best suited to select use cases, or applications. You'll want to consult
 the documentation for each database to see what it's most suited for.
 You may also want to look to sites like biostars.org to see what others
 in your field are using to solve their problems.
-
-http://en.wikipedia.org/wiki/NoSQL#Types_of_NoSQL_databases
 
 With all this variation in data storage methods, there has to be a
 catch. While many relational databases offer ACID compliance, NoSQL
@@ -259,7 +247,7 @@ Cassandra Query Language which has an SQL inspired syntax.
 Structured Query Language
 -------------------------
 
-SQL or Structured Query Language is the most widely used database query
+http://en.wikipedia.org/wiki/SQL[SQL or Structured Query Language] is the most widely used database query
 language. With SQL, you can query for data, create new databases, etc.
 At the core, SQL is an ANSI standardized language, enabling multiple
 database vendors to implement it. That said, SQL itself doesn't meet
