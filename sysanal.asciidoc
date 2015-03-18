@@ -204,9 +204,7 @@ project [...], while nevertheless _failing to adjust_ the schedule and
 budget.
 ___________________________________________________________________________________________________________________________________________________
 
-_[small dark gray]#Source: "http://en.wikipedia.org/wiki/Scope_%28project_management%29"[Wikipedia],
-"http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License"[CC
-BY-SA 3.0]#_
+_[small dark gray]#Source: http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]#_
 
 [[problem-analysis]]
 === Problem Analysis ===
