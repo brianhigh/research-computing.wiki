@@ -150,7 +150,7 @@ Systems Analysis has its own series of phases. We will look at each of
 these one by one.
 
 [[img-systems-analysis-01]]
-image::systems_analysis_01.png[caption="", title="", alt="systems analysis phases", width="264", height="422"]
+image::systems_analysis_01.png["systems analysis phases", width="264", height="422"]
 
 During http://en.wikipedia.org/wiki/Scope_%28project_management%29[Scope
 definition], we establish our system boundaries. In our
