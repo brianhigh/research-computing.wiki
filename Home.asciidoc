@@ -1,3 +1,4 @@
+
 == Introduction ==
 
 This resource contains teaching materials for an overview course in 
@@ -6,18 +7,18 @@ This resource contains teaching materials for an overview course in
 === Audience ===
 
 The target audience is primarily college students, particularly graduate 
-students, who conduct academic or scientific research. The information will 
-also be useful for working professionals.
+students, who conduct academic or scientific research. The information 
+will also be useful for working professionals.
 
 === Course Goals ===
 
-The main goal of this course is to help students improve their technical 
-readiness for engaging in the increasingly data-centric work that they face 
-in their degree programs, in their related research, and in their future 
-professional and research practice. Students will become acquainted with 
-key concepts in research computing and data management, including overviews 
-of systems analysis techniques, data security and integrity, and database 
-tools, among others.
+The main goal of this course is to help students improve their technical
+readiness for engaging in the increasingly data-centric work that they
+face in their degree programs, in their related research, and in their
+future professional and research practice. Students will become
+acquainted with key concepts in research computing and data management,
+including overviews of systems analysis techniques, data security and
+integrity, and database tools, among others.
 
 === Learning Objectives ===
 
@@ -31,10 +32,10 @@ At the end of this course students should be able to:
 
 === File Contents ===
 
-The files hosted in the repository consist of the presentation slides in 
-Markdown format as well as transcripts to go with those slides. The transcripts 
-are posted as wiki pages in ASCIIDoc format and are also offered as PDF and EPUB 
-eBooks.
+The files hosted in the repository consist of the presentation slides in
+Markdown format as well as transcripts to go with those slides. The
+transcripts are posted as wiki pages in ASCIIDoc format and are also
+offered as PDF and EPUB eBooks.
 
 === The Research Computing Team ===
 

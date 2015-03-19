@@ -132,6 +132,8 @@ So, what, exactly, _is_ "Systems Analysis"?
 Lonnie D. Bentley, author of _Systems Analysis and Design for the Global
 Enterprise_, writes:
 
+[quote, Lonnie D. Bentley, Systems Analysis and Design for the Global
+Enterprise]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] is a
 problem solving technique that decomposes a system into its component
@@ -173,6 +175,7 @@ BY-SA 3.0]#_
 
 So, do we mean by _scope_?footnote:[_Scope (project management)_, http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
 
+[quote, Wikipedia, Scope_%28project_management%29]
 _______________________________________________________________________________________________________________________________________________________________________
 *Scope* involves _getting information_ required to start a project, and
 the _features_ the product would need to have in order to meet its
@@ -185,6 +188,7 @@ _product_ scope is concerned with the _desired features and functions_.
 By being careful to define scope _early on_, we can be more watchful for
 _scope creep_.footnote:[Ibid.]
 
+[quote, Wikipedia, Scope_%28project_management%29]
 ___________________________________________________________________________________________________________________________________________________
 *Scope creep* is [...] the _incremental expansion_ of the scope of a
 project [...], while nevertheless _failing to adjust_ the schedule and
@@ -234,9 +238,9 @@ image::root_cause_anal.jpg["Ask Why Five Times", width=430, height=359]
 
 _[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless, CC BY-SA 3.0 Unported, Wikimedia]#_
 
-&#8230; where you keep asking "Why? But, why? But, Why?" over and over again
-until there is a clear root cause that you can actually do something
-about.
+&#8230; where you keep asking "Why? But, why? But, Why?" over and over
+again until there is a clear root cause that you can actually do
+something about.
 
 A real example is mentioned in
 http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask
