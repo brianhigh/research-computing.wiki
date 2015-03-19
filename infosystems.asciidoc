@@ -11,21 +11,16 @@ components, types, and development models of these systems.
 [[information-system-components]]
 === Information System Components ===
 
-The primary components of an information system are hardware, software,
-data, and _people_ -- the most important component of all! Why? Because
-systems are designed and built _by_ people _for_ people. If people don't
-use them, or they do not serve the people's needs, then they are
-worthless! Today we will take a closer look at how information systems
-are designed to help us.
-
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
+The primary components of an information
+systemfootnote:[http://en.wikipedia.org/wiki/Information_system#Components[_Information system - Components_, Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
+BY-SA 3.0]] are hardware, software, data, and _people_ -- the most
+important component of all! Why? Because systems are designed and built
+_by_ people _for_ people. If people don't use them, or they do not serve
+the people's needs, then they are worthless! Today we will take a closer
+look at how information systems are designed to help us.
 
-image::446px-Personal_computer_exploded_5.png["personal computer", height=223]
-
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/File:Personal_computer,_exploded_5.svg[Gustavb,
-CC BY-SA 3.0, Wikimedia]#_
+image::pc_200x215.png[caption="",title="Image: Gustavb, CC BY-SA 3.0 Unported - Exploded view of a personal computer", alt="Exploded view of a personal computer", link="http://commons.wikimedia.org/wiki/File:Personal_computer,_exploded_5,_unlabeled.svg", width=200, height=215]
 
 [[hardware]]
 === Hardware ===
@@ -131,11 +126,7 @@ scraps of paper or may only exist in a person's mind in the form of a
 thought or idea, waiting to be communicated to the rest of the
 information system.
 
-'''''
-
-image::lod-datasets_2009-07-14_cropped.png["linked data", height=320]
-
-_[small dark gray]#Source: http://linkeddata.org/[Linked Data, CC BY-SA 3.0]#_
+image::linked-data.png[caption="", title="Image: linkeddata.org, CC BY-SA 3.0 - Linked Data", alt="Linked Data", link="http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png", width=354, height=263]
 
 [[people]]
 === People ===
@@ -146,15 +137,17 @@ _us_, not the other way around. Every aspect of the system should be
 designed to serve people's needs _optimally_. But our needs vary, and so
 we need various types of systems.
 
-'''''
-
-image::640px-Pair_programming_1.jpg["paired programming", height=320]
-
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg[Ted & Ian,
-CC BY 2,0, Wikimedia]#_
+image::320px-Pair_programming_1.jpg[caption="", title="Image: Ted &amp; Ian, CC BY 2.0 Generic - Pair Programming", alt="Pair Programming", link="http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg", width=320, height=240]
 
 [[information-system-types]]
 === Information System Types ===
+
+We may use several types of information systems each day. Let's take a
+quick look at a few of the most common
+types.footnote:[http://en.wikipedia.org/wiki/Information_system#Types_of_information_systems[_Information
+system_ - _Types of information system_, Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
 
 Most of us are very familiar _search information systems_ like web
 http://en.wikipedia.org/wiki/Web_search_engine[search] 
@@ -183,10 +176,18 @@ comprehensive organization-wide applications used for
 http://en.wikipedia.org/wiki/Enterprise_resource_planning[Enterprise
 Resource Planning (ERP)].
 
-_http://en.wikipedia.org/wiki/Expert_systems[Expert] systems_ support such
-specialty domains as diagnosis, forecasting, and delivery scheduling.
-They use artificial intelligence to apply knowledge and reasoning in
-order to solve complex problems.
+_http://en.wikipedia.org/wiki/Expert_systems[Expert] systems_ support
+such specialty domains as diagnosis, forecasting, and delivery
+scheduling. They use artificial intelligence to apply knowledge and
+reasoning in order to solve complex problems.footnote:[For more
+information about expert systems for public health, see "Decision
+Support and Expert Systems in Public Health" by William A. Yasnoff and
+Perry L. Miller, _Public Health Informatics and Information Systems, 2nd
+Edition_, pp. 449-467 (Springer, 2014). The chapter uses _IMM/Serve_ as
+an example. See also: IMM/Serve: a rule-based program for childhood
+immunization. P. L. Miller, S. J. Frawley, F. G. Sayward, W. A. Yasnoff,
+L. Duncan, D. W. Fleming Proc AMIA Annu Fall Symp. 1996 : 184–188.
+http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2233221/.]
 
 _http://en.wikipedia.org/wiki/Office_automation[Office] automation
 systems_ refer to systems which support the everyday business operations
@@ -200,10 +201,6 @@ information systems_ help people manage their individual communications,
 http://en.wikipedia.org/wiki/Calendaring_software[calendaring],
 note-taking, diet, and fitness.
 
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Information_system#Types_of_information_systems[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
-
 [[software-development-process]]
 === Software Development Process ===
 
@@ -212,17 +209,15 @@ http://en.wikipedia.org/wiki/Software_development_process[software
 development process] using several different approaches. Let's take a
 look at a few of the most popular models.
 
-image::507px-Three_software_development_patterns_mashed_together.png["Software Development Types", height=320]
+image::507px-Three_software_development_patterns_mashed_together.png[caption="", title="Image: Beao, Paul Smith, Public Domain - Three software development patterns mashed together", alt="Three software development patterns mashed together", link="http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg", width=406, height=384]
 
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg[Beao
-Old waterfall: Paul Smith, Public Domain, Wikimedia]#_
-
-'''''
-
-Here is a short list of common development models. We have provided
-links from each of these to relevant Wikipedia pages. You are encouraged
-to read more about them. We'll just go through the list quickly to give
-you a rough idea of the differences between them.
+Here is a short list of common development
+models.footnote:[http://en.wikipedia.org/wiki/Software_development_process[_Software
+development process_, Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]] We have provided links from each of these to relevant
+Wikipedia pages. You are encouraged to read more about them. We'll just
+go through the list quickly to give you a rough idea of the differences between them.
 
 The http://en.wikipedia.org/wiki/Systems_development_life_cycle[Systems
 development life cycle (SDLC)] is the classic model. It involves lots of
@@ -267,10 +262,6 @@ The approach you take should depend upon your situation.
 
 We'll look more closely at three of these right now.
 
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Software_development_process[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
-
 [[systems-development-life-cycle-infosystems]]
 ==== Systems Development Life Cycle ====
 
@@ -278,17 +269,16 @@ Since information systems are so complex, it is very helpful to follow a
 standard development model to make sure you take care of all of the
 little details without missing any.
 
-image::360px-SDLC-Maintenance-Highlighted.png["SDLC cycle", height=280]
-
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
-CC BY-SA 3.0, Wikimedia]#_
+image::200px-SDLC-Maintenance-Highlighted.png[caption="", title="Image: Dzonatas, CC BY-SA 3.0 - SDLC", alt="SDLC", link="http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png", width=200, height=200]
 
 For years, the standard development model was known as the SDLC, or
-Systems Development Life Cycle. It works well for large, complex,
-expensive projects, but can be scaled down as needed. Many of its phases
-are used in the other models as well. Let's take a quick look at them.
-
-'''''
+Systems Development Life
+Cycle.footnote:[http://en.wikipedia.org/wiki/Systems_development_life_cycle[_Systems
+development life cycle_, Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]] It works well for large, complex, expensive projects, but
+can be scaled down as needed. Many of its phases are used in the other
+models as well. Let's take a quick look at them.
 
 http://en.wikipedia.org/wiki/Systems_development_life_cycle[Systems
 development life cycle] (SDLC)
@@ -320,31 +310,23 @@ planning the next version.
 We will spend more time on the SDLC and its early phases in a separate
 module.
 
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
-
 [[waterfall-model]]
 ==== Waterfall Model ====
 
 A related model is the
-http://en.wikipedia.org/wiki/Waterfall_model[Waterfall model]. It has
-basically same same steps as the SDLC, but visualizes them as cascading
-stair-steps instead of a circle.
+http://en.wikipedia.org/wiki/Waterfall_model[Waterfall
+model].footnote:[http://en.wikipedia.org/wiki/Waterfall_model[_Waterfall
+model_, Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]] It has basically same same steps as the SDLC, but visualizes
+them as cascading stair-steps instead of a circle.
 
-image::640px-Waterfall_model.png["Waterfall model", height=280]
-
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Waterfall_model.svg[Peter Kemp /
-Paul Smith, CC BY 3.0, Wikimedia]#_
+image::500px-Waterfall_model.png[caption="", title="Image: Peter Kemp / Paul Smith, CC BY 3.0 - Waterfall model", alt="Waterfall model", link="http://commons.wikimedia.org/wiki/File:Waterfall_model.svg", width=400, height=300]
 
 It's basically similar to the SDLC, but without the feedback loop. There
 are cascading stair-steps, where one phase leads to another and the
 output of one phase becomes sthe input of another. Its came from
 manufactoring where after-the-fact changes are expensive or impossible.
-
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Waterfall_model[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
 
 [[agile-model]]
 ==== Agile Model ====
@@ -353,22 +335,18 @@ http://en.wikipedia.org/wiki/Agile_software_development[The Agile model]
 is a newer, but very popular, especially among smaller teams within
 budding organizations. Hallmarks of this model include methods such as
 pair programming, test-driven development, and frequent product
-releases.
+releases.footnote:[http://en.wikipedia.org/wiki/Agile_software_development[_Agile
+software development_, Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
 
-image::387px-Agile_Software_Development_methodology.jpg[Agile Software Development methodology, height=320]
-
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg[VersionOne,
-Inc., CC BY-SA 3.0, Wikimedia]#_
+image::387px-Agile_Software_Development_methodology.jpg[caption="", title="Image: VersionOne, Inc., CC BY-SA 3.0 - Agile Software Development methodology", alt="Agile Software Development methodology", link="http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg", width=387, height=479]
 
 Smaller teams that can meet regularly, ideally face-to-face. Working in
 pairs, with one person coding and other helping "over the shoulder".
 After you identify use cases, then you write tests and then build the
 system to pass the tests. By developing an automated test and build
 system, releases can be pushed out quickly and more often.
-
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Agile_software_development[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
 
 [[transparency]]
 ==== Transparency ====
@@ -377,13 +355,19 @@ Information systems vary in the
 http://en.wikipedia.org/wiki/Open_system_%28computing%29[openness] of
 the their implementations, in terms of both
 http://en.wikipedia.org/wiki/Interoperability[interoperability]
-standards and specific design details.
+standards and specific design details.footnote:[http://en.wikipedia.org/wiki/Openness[_Openness_, Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
 
-You can have _open_ systems and
+You can have _open_ systems (and
 http://en.wikipedia.org/wiki/Open_standard[standards],
 http://en.wikipedia.org/wiki/Open_source[source]), where the technical
-specifications are publicly available. Different organizations may
-implement them in their own way, yet still maintain
+specifications are publicly
+available.footnote:[http://en.wikipedia.org/wiki/Software_standard[_Software
+standard_, Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]] Different organizations may implement them in their own way,
+yet still maintain
 http://en.wikipedia.org/wiki/Interoperability[interoperability] with
 other implementations.
 
@@ -401,10 +385,6 @@ http://en.wikipedia.org/wiki/File_format[file formats],
 http://en.wikipedia.org/wiki/Communications_protocol[communications
 protocols], http://en.wikipedia.org/wiki/Information_security[security]
 and http://en.wikipedia.org/wiki/Encryption[encryption].
-
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Software_standard#Open_v._closed_standards[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
 
 All of those are important when you are collaborating, sharing data and
 files with others, who might be using different platforms.
@@ -431,10 +411,6 @@ are encouraged to spend some time learning about these trends.
 So, if you want the benefits of openness in your work and more freedom
 to make changes, consider building your information infrastructure with
 open technologies.
-
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Openness[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
 
 [[transparency-example-this-course]]
 ==== Transparency Example: This Course ====

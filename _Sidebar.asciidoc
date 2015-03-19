@@ -15,4 +15,3 @@
 * https://github.com/brianhigh/research-computing/wiki/versctrl[Version Control]
 * https://github.com/brianhigh/research-computing/wiki/datanal[Data Analysis Tools]
 * https://github.com/brianhigh/research-computing/wiki/dataviz[Data Visualization]
-* https://github.com/brianhigh/research-computing/wiki/buzzwords[Buzzwords]

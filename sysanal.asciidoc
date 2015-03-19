@@ -17,7 +17,13 @@ Systems analysis is an important part of an overall approach to _systems
 development_.
 
 The life of an information system follows a cycle. The classic
-development model is called the Systems Development Life Cycle, or SDLC.
+development model is called the Systems Development Life Cycle, or
+SDLC.footnote:[_Systems development life cycle_ - _Phases_,
+http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
+
+image::200px-SDLC-Maintenance-Highlighted.png[caption="", title="Image: Dzonatas, CC BY-SA 3.0 - SDLC", alt="SDLC", link="http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png", width=200, height=200]
 
 [[planning-phase]]
 ==== Planning Phase ====
@@ -59,22 +65,9 @@ phase, a working system is built from the design and put into use.
 
 The http://en.wikipedia.org/wiki/Software_maintenance[Maintenance] phase
 includes ongoing updates and evaluation. As changes are needed, the
-cycle repeats with more planning, analysis, and so on.
-
-_[small dark gray]#Source:
-http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
-
-We will take a closer look at the
+cycle repeats with more planning, analysis, and so on. We will take a closer look at the
 *http://en.wikipedia.org/wiki/Systems_analysis[systems analysis]* phase
 next.
-
-image::360px-SDLC-Maintenance-Highlighted.png[SDLC cycle, width=288, height=288]
-
-_[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png[Dzonatas,
-CC BY-SA 3.0, Wikimedia]#_
 
 [[what-will-you-need]]
 === What will you need? ===
@@ -114,12 +107,7 @@ down] the system in different pieces to analyze the situation,
 *analyzing project goals*, breaking down what needs to be created and
 attempting to *engage users* so that
 *http://en.wikipedia.org/wiki/Requirements_analysis[definite
-requirements]* can be defined."
-
-_[small dark gray]#Source:
-http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
+requirements]* can be defined."footnote:_Systems development life cycle_ - _System investigation_, http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]]
 
 [[systems-analysis-definition]]
 === Systems Analysis Definition ===
@@ -132,8 +120,7 @@ So, what, exactly, _is_ "Systems Analysis"?
 Lonnie D. Bentley, author of _Systems Analysis and Design for the Global
 Enterprise_, writes:
 
-[quote, Lonnie D. Bentley, Systems Analysis and Design for the Global
-Enterprise]
+[quote, Lonnie D. Bentley, Systems Analysis and Design for the Global Enterprise]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] is a
 problem solving technique that decomposes a system into its component
@@ -148,8 +135,11 @@ phases].
 [[systems-analysis-phases]]
 === Systems Analysis Phases ===
 
-Systems Analysis has its own series of phases. We will look at each of
-these one by one.
+Systems Analysisfootnote:[_Systems analysis_ - _Information technology_,
+http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]] has its own series of phases. We will look at each of these
+one by one.
 
 [[img-systems-analysis-01]]
 image::systems_analysis_01.png["systems analysis phases", width="264", height="422"]
@@ -165,17 +155,15 @@ design] phase models relationships within the system. And our
 http://en.wikipedia.org/wiki/Decision_analysis[Decision analysis]
 evaluates the various alternatives.
 
-_[small dark gray]#Source:
-http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
-
 [[scope-definition]]
 === Scope Definition ===
 
-So, do we mean by _scope_?footnote:[_Scope (project management)_, http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
+So, do we mean by _scope_?footnote:[_Scope (project management)_,
+http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
 
-[quote, Wikipedia, Scope_%28project_management%29]
+[quote, Wikipedia, Scope (project_management)]
 _______________________________________________________________________________________________________________________________________________________________________
 *Scope* involves _getting information_ required to start a project, and
 the _features_ the product would need to have in order to meet its
@@ -186,9 +174,12 @@ Put another way, _project_ scope defines the _work to be done_ whereas
 _product_ scope is concerned with the _desired features and functions_.
 
 By being careful to define scope _early on_, we can be more watchful for
-_scope creep_.footnote:[Ibid.]
+_scope creep_.footnote:[_Scope (project management)_,
+http://en.wikipedia.org/wiki/Scope_%28project_management%29[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
 
-[quote, Wikipedia, Scope_%28project_management%29]
+[quote, Wikipedia, Scope (project_management)]
 ___________________________________________________________________________________________________________________________________________________
 *Scope creep* is [...] the _incremental expansion_ of the scope of a
 project [...], while nevertheless _failing to adjust_ the schedule and
@@ -204,8 +195,9 @@ _goal_, _research question_, or _issue_. If you don't get this right,
 you can waste a lot of time and money solving the _wrong problem_ or
 address a _non-issue_.
 
-We can summarize the key points of problem analysis (with some help from
-Jenette Nagy of Kansas University) as:
+We can summarize the key points of problem
+analysisfootnote:[Jenette
+Nagy, http://ctb.ku.edu/en/table-of-contents/analyze/analyze-community-problems-and-solutions/define-analyze-problem/main[_Defining and Analyzing the Problem_, Analyzing Community Problems and Designing and Adapting Community Interventions], Kansas University, https://creativecommons.org/licenses/by-nc-sa/3.0/us/[CC BY-NC-SA 3.0 US]] as:
 
 * Define and clarify the problem (or issue)
 ** _What exactly are we trying to solve?_
@@ -225,18 +217,13 @@ http://en.wikipedia.org/wiki/Root_cause_analysis[root cause]) and
 *symptoms* (effects)
 ** _What is really going on here?_
 
-_[small dark gray]#Source: http://ctb.ku.edu/en/table-of-contents/analyze/analyze-community-problems-and-solutions/define-analyze-problem/main[Jenette
-Nagy, Kansas University, CC BY-NC-SA 3.0 US]#_
-
 [[root-cause-analysis]]
 === Root Cause Analysis ===
 
 There are several methods of root cause analysis, but one simple one is
 "Ask Why Five Times" &#8230;
 
-image::root_cause_anal.jpg["Ask Why Five Times", width=430, height=359]
-
-_[small dark gray]#Source: http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg[KellyLawless, CC BY-SA 3.0 Unported, Wikimedia]#_
+image::root_cause_anal.jpg[caption="", title="Image: KellyLawless, CC BY-SA 3.0 Unported - Root Cause Analysis Tree Diagram", alt="Root Cause Analysis Tree Diagram", link="http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg", width=430, height=359]
 
 &#8230; where you keep asking "Why? But, why? But, Why?" over and over
 again until there is a clear root cause that you can actually do
@@ -249,7 +236,7 @@ Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
 the rate of deterioration of the Jefferson memorial simply by changing
 the lighting schedule.footnote:[http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask Why 5 Times, Business Analysis Guidebook/Root Cause Analysis, Wikibooks]]
 
-This method may also be used in Requirements Analysis.
+This method may also be used in http://en.wikipedia.org/wiki/Requirements_analysis[Requirements Analysis].
 
 [[requirements-analysis]]
 === Requirements Analysis ===
@@ -264,7 +251,11 @@ EAR Analysis is all about _listening_.
 Gather requirements by interviewing stakeholders. Observe how people
 currently do their work or use the system. Make sure the requirements
 are detailed, clear, unambigious, and comprehensive. Document the
-requirements as a list, in diagrams, or narratives.
+requirements as a list, in diagrams, or
+narratives.footnote:[_Requirements analysis_,
+http://en.wikipedia.org/wiki/Requirements_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
 
 As an example, in Spring 2014, we held a meeting with our graduate
 students and asked them about what sort of computing needs they had. We
@@ -292,10 +283,6 @@ The more specific and unambiguous this specification is, the easier it
 will be to design the system to meet the requirements.
 
 One way to be more clear is to organize the requirements by type.
-
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Requirements_analysis[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
 
 [[requirements-categories]]
 ==== Requirements Categories ====
@@ -355,12 +342,7 @@ of a _use case_.
 The http://en.wikipedia.org/wiki/Use_case[Use Case Diagram] is a
 standard means of showing these requirements pictorially.
 
-image::research_survey_data_system.png[research survey data system, width=414, height=241]
-
-_[small dark gray]#Source:
-https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png[Brian
-High, Github], http://creativecommons.org/publicdomain/zero/1.0/[Public
-Domain, CC0 1.0]#_
+image::research_survey_data_system.png[caption="", title="Image: Brian High, CC0 1.0 - Research Survey Data System", alt="Research Survey Data System", link="https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png", width=414, height=241]
 
 Here, human _actors_ are depicted as stick figures. These are the
 *roles*. The _goal_ is the line connecting the role to a system activity
@@ -376,21 +358,19 @@ _logical design_.
 
 Once system behaviours have been modeled from the perspective of user
 interaction, we can begin to model the internal workings of the system
-with the _logical design_. The _logical_ part means that this is an
-_abstract representation_ of the system. Therefore, the system is
-modeled in terms of abstractions such as _data flows, entities, and
-relationships_. We model how the system will satisfy function
-requirements such as _inputs and outputs_. To make the abstract more
-concrete, we make use of _Graphical modeling_ techniques to produce
-graphics such as the http://en.wikipedia.org/wiki/Data_flow_diagram[Data
-Flow Diagram (DFD)] and
+with the _logical design_.footnote:_Systems design_ - _Logical design_,
+[http://en.wikipedia.org/wiki/Systems_design[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]] The _logical_ part means that this is an _abstract
+representation_ of the system. Therefore, the system is modeled in terms
+of abstractions such as _data flows, entities, and relationships_. We
+model how the system will satisfy function requirements such as _inputs
+and outputs_. To make the abstract more concrete, we make use of
+_Graphical modeling_ techniques to produce graphics such as the
+http://en.wikipedia.org/wiki/Data_flow_diagram[Data Flow Diagram (DFD)]
+and
 http://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model[Entity
 Relationship Diagram (ERD)].
-
-_[small dark gray]#Source:
-http://en.wikipedia.org/wiki/Systems_design#Logical_design[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
 
 [[example-entity-relationship-diagram-erd]]
 ==== Example Entity Relationship Diagram (ERD) ====
@@ -404,7 +384,7 @@ Relationship Diagram]. We start with the behavioral _use case_ written
 as *Artist* _performs Song_. Then, using a standard set of symbols, we
 can produce this diagram.
 
-image::640px-ERD-artist-performs-song.png[artist performs song, width=320, height=82]
+image::320px-ERD-artist-performs-song.png[caption="", title="Image: Bignose, Public Domain - ERD artist performs song", alt="ERD artist performs song", link="http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg", width=320, height=82]
 
 The boxes represent _entities_ and the line connecting them is the
 relationship. Here, the symbols indicate that there is a one-to-many
@@ -421,10 +401,6 @@ performances.
 The value of this type of diagram is that complex relationships can be
 mapped to a great level of detail. In fact, they can be used to
 automatically generate database schemas.
-
-_[small dark gray]#Source:
-http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg[Bignose,
-Wikimedia], http://en.wikipedia.org/wiki/Public_domain[Public Domain]#_
 
 [[logical-design-diagrams]]
 === Logical Design: Diagrams ===
@@ -444,14 +420,7 @@ study.
 You will find several other real-world examples from actual public
 health research projects in that course repository.
 
-'''''
-
-image::analysis_and_design.png[DFD and ERD]
-
-_[small dark gray]#Source:
-https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png[Brian
-High, Github], http://creativecommons.org/publicdomain/zero/1.0/[Public
-Domain, CC0 1.0]#_
+image::analysis_and_design.png[caption="", title="Image: Brian High, CC0 1.0 - DFD and ERD", alt="DFD and ERD", link="https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png", width=500, height=350]
 
 [[decision-analysis]]
 === Decision Analysis ===
@@ -466,13 +435,15 @@ might be your lab manager, principal investigator, or funding agency.
 
 Your presentation will also include a
 http://en.wikipedia.org/wiki/Decision_analysis[Decision analysis] to
-weigh +
-the pros and cons of the various options against the requirements in
-order to help the stakeholders with their decision. You should conclude
-your analysis with a recommendation of your top choice and explain why
-this choice is the most compelling. Then you will want to get a
-decision, and the approval to continue, before you invest any more time
-on further analysis.
+weigh the pros and cons of the various options against the requirements
+in order to help the stakeholders with their decision. You should
+conclude your analysis with a recommendation of your top choice and
+explain why this choice is the most compelling. Then you will want to
+get a decision, and the approval to continue, before you invest any more
+time on further analysis.footnote:[_Decision analysis_,
+http://en.wikipedia.org/wiki/Decision_analysis[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
 
 The system development life cycle (SDLC) continues on to other phases,
 which we do not have time to cover here. However, we hope that this
@@ -480,6 +451,3 @@ glimpse at the systems analysis phase has demonstrated the value of this
 approach in gathering and clarifying requirements that can be used to
 design and build an information system.
 
-_[small dark gray]#Source: http://en.wikipedia.org/wiki/Decision_analysis[Wikipedia],
-http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
-BY-SA 3.0]#_
