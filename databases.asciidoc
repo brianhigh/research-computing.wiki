@@ -1,17 +1,11 @@
 [[databases]]
-Databases
----------
+== Databases ==
 
-Research produces data, and information that need to stored for future
+Research produces data, and information that need to be stored for future
 review or processing. Databases are one such solution, offering an
 integrated system of information storage, and management. There are a
 variety of database systems on the market, each with their own pros and
-cons. During this presentation I'll be covering some key terms, database
-types, and example use cases for them.
-
-[[Overview]]
-Overview
---------
+cons.
 
 Databases come in all shapes and sizes. In general, there are three
 basic types. The flat file, which is much like a spreadsheet.
@@ -22,8 +16,7 @@ various storage models for different use cases.
 Much like the variety of database types, there are a variety of query
 languages. A query language is how you interact with the database. With
 it, you can insert new data, update records, etc. We'll go over some
-specific languages like Structured Query Language later in the
-presentation.
+specific languages like Structured Query Language later in the section.
 
 * Types
 ** Flat
@@ -36,8 +29,7 @@ presentation.
 ** Etc.
 
 [[key-terms]]
-Key Terms
----------
+=== Key Terms ===
 
 Before we can discuss the details of each database type, and their
 related query languages, we have to get some key terms out of the way.
@@ -76,22 +68,8 @@ other two.
 http://en.wikipedia.org/wiki/Database_schema[*Database Schema*] is a formal description of the database structure. It
 defines the tables, data types, and other rules governing the database.
 
-[[types]]
-Types
------
-
-There are three basic types of databases. The flat file, which is much
-like a spreadsheet, or table of values. Relational, which is a series of
-tables related based on identifiers. And, finally the NoSQL group, which
-offer various data storage models each with a niche application.
-
-* Flat
-* Relational
-* NoSQL (various storage models)
-
 [[flat-file]]
-Flat File
----------
+=== Flat File ===
 
 http://en.wikipedia.org/wiki/Flat_file_database[Flat file] databases are extremely simple. They are simply a single table
 of values, just like a spreadsheet. The actual data format varies, there
@@ -126,8 +104,7 @@ a more capable format, could become a rather daunting task.
 * Lacks built in consistency checking
 
 [[relational]]
-Relational
-----------
+=== Relational ===
 
 http://en.wikipedia.org/wiki/Relational_database[Relational] databases, as their name implies, relate data from one table
 to another. These relations reduce the duplication of data that is
@@ -177,14 +154,13 @@ converting to one.
 * Less duplicate data
 
 [[nosql]]
-NoSQL
------
+=== NoSQL ===
 
 http://en.wikipedia.org/wiki/NoSQL[NoSQL or "Not Only SQL"] databases serve a variety of niches. Each
 implementation is geared towards a limited set of use cases, in other
 words, they don't try to be general purpose databases. NoSQL databases
-are most commonly associated with Big Data, and High Performance
-Computing. By Big Data, we're talking about databases in the multi
+are most commonly associated with http://en.wikipedia.org/wiki/Big_data[Big Data], and http://en.wikipedia.org/wiki/Supercomputer[High Performance
+Computing]. By Big Data, we're talking about databases in the multi
 terabyte and larger range. But, not only are they big, they generally
 require high throughput either from thousands of concurrent requests or
 simply doing a query across a few billion rows of data in a short period
@@ -225,8 +201,7 @@ for one or maybe two options. In which case, you are either stuck with
 those choices, or reconsider the tools being used.
 
 [[query-languages]]
-Query Languages
----------------
+=== Query Languages ===
 
 A database isn't very useful if you don't have a way to enter, and
 retrieve data from it. A query language enables you to enter data,
@@ -244,8 +219,7 @@ database engine to the next. For example, Apache's Cassandra offers
 Cassandra Query Language which has an SQL inspired syntax.
 
 [[structured-query-language]]
-Structured Query Language
--------------------------
+=== Structured Query Language ===
 
 http://en.wikipedia.org/wiki/SQL[SQL or Structured Query Language] is the most widely used database query
 language. With SQL, you can query for data, create new databases, etc.
@@ -271,10 +245,9 @@ database. And, DELETE, which removes records from the database.
 * Widely Supported
 
 [[other-query-languages]]
-Other Query Languages
----------------------
+=== Other Query Languages ===
 
-Among the numerous non-standard query languages, here are few examples.
+Among the numerous non-standard query languages, here are a few examples.
 Apache's Cassandra implements their Cassandra Query Language, which is
 SQL inspired. Oracle, Microsoft, and others offer http://en.wikipedia.org/wiki/SQL#Procedural_extensions[Procedural Languages]
 which embed some kind of scripting language within the database.
@@ -294,8 +267,7 @@ processing time.
 * Transact-SQL: Microsoft SQL Server
 
 [[summary]]
-Summary
--------
+=== Summary ===
 
 We've gone over quite a bit of basics on databases. So, let's review the
 key points to remember.
@@ -337,8 +309,3 @@ to stick with a single database engine for a lot of projects, it may
 benefit you to become familiar with it's specific language. For
 instance, if working with Oracle a lot, you'll probably want to know
 PL/SQL.
-
-* Key Terms: CRUD, ACID, Normalization, Schema, CAP Theorem
-* Types: Flat, Relational, NoSQL
-* Query Languages: SQL, CQL, etc.
-
