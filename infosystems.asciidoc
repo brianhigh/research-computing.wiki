@@ -20,7 +20,8 @@ _by_ people _for_ people. If people don't use them, or they do not serve
 the people's needs, then they are worthless! Today we will take a closer
 look at how information systems are designed to help us.
 
-image::pc_200x215.png[caption="",title="Image: Gustavb, CC BY-SA 3.0 Unported - Exploded view of a personal computer", alt="Exploded view of a personal computer", link="http://commons.wikimedia.org/wiki/File:Personal_computer,_exploded_5,_unlabeled.svg", width=200, height=215]
+image::pc_200x215.png[caption="",title="Exploded view of a personal computer - Image: Gustavb, CC BY-SA 3.0 Unported", alt="Exploded view of a personal computer", link="http://commons.wikimedia.org/wiki/File:Personal_computer,_exploded_5,_unlabeled.svg", width=200, height=215]
+'''
 
 [[hardware]]
 === Hardware ===
@@ -126,7 +127,8 @@ scraps of paper or may only exist in a person's mind in the form of a
 thought or idea, waiting to be communicated to the rest of the
 information system.
 
-image::linked-data.png[caption="", title="Image: linkeddata.org, CC BY-SA 3.0 - Linked Data", alt="Linked Data", link="http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png", width=354, height=263]
+image::linked-data.png[caption="", title="Linked Data - Image: linkeddata.org, CC BY-SA 3.0", alt="Linked Data", link="http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png", width=354, height=263]
+'''
 
 [[people]]
 === People ===
@@ -137,7 +139,8 @@ _us_, not the other way around. Every aspect of the system should be
 designed to serve people's needs _optimally_. But our needs vary, and so
 we need various types of systems.
 
-image::320px-Pair_programming_1.jpg[caption="", title="Image: Ted &amp; Ian, CC BY 2.0 Generic - Pair Programming", alt="Pair Programming", link="http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg", width=320, height=240]
+image::320px-Pair_programming_1.jpg[caption="", title="Pair Programming - Image: Ted &amp; Ian, CC BY 2.0 Generic", alt="Pair Programming", link="http://commons.wikimedia.org/wiki/File:Pair_programming_1.jpg", width=320, height=240]
+'''
 
 [[information-system-types]]
 === Information System Types ===
@@ -209,7 +212,8 @@ http://en.wikipedia.org/wiki/Software_development_process[software
 development process] using several different approaches. Let's take a
 look at a few of the most popular models.
 
-image::507px-Three_software_development_patterns_mashed_together.png[caption="", title="Image: Beao, Paul Smith, Public Domain - Three software development patterns mashed together", alt="Three software development patterns mashed together", link="http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg", width=406, height=384]
+image::507px-Three_software_development_patterns_mashed_together.png[caption="", title="Three software development patterns mashed together - Image: Beao, Paul Smith, Public Domain", alt="Three software development patterns mashed together", link="http://commons.wikimedia.org/wiki/File:Three_software_development_patterns_mashed_together.svg", width=406, height=384]
+'''
 
 Here is a short list of common development
 models.footnote:[http://en.wikipedia.org/wiki/Software_development_process[_Software
@@ -269,7 +273,8 @@ Since information systems are so complex, it is very helpful to follow a
 standard development model to make sure you take care of all of the
 little details without missing any.
 
-image::200px-SDLC-Maintenance-Highlighted.png[caption="", title="Image: Dzonatas, CC BY-SA 3.0 - SDLC", alt="SDLC", link="http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png", width=200, height=200]
+image::200px-SDLC-Maintenance-Highlighted.png[caption="", title="SDLC - Image: Dzonatas, CC BY-SA 3.0", alt="SDLC", link="http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png", width=200, height=200]
+'''
 
 For years, the standard development model was known as the SDLC, or
 Systems Development Life
@@ -321,7 +326,8 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]] It has basically same same steps as the SDLC, but visualizes
 them as cascading stair-steps instead of a circle.
 
-image::500px-Waterfall_model.png[caption="", title="Image: Peter Kemp / Paul Smith, CC BY 3.0 - Waterfall model", alt="Waterfall model", link="http://commons.wikimedia.org/wiki/File:Waterfall_model.svg", width=400, height=300]
+image::500px-Waterfall_model.png[caption="", title="Waterfall model - Image: Peter Kemp / Paul Smith, CC BY 3.0", alt="Waterfall model", link="http://commons.wikimedia.org/wiki/File:Waterfall_model.svg", width=400, height=300]
+'''
 
 It's basically similar to the SDLC, but without the feedback loop. There
 are cascading stair-steps, where one phase leads to another and the
@@ -340,7 +346,8 @@ software development_, Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
-image::387px-Agile_Software_Development_methodology.jpg[caption="", title="Image: VersionOne, Inc., CC BY-SA 3.0 - Agile Software Development methodology", alt="Agile Software Development methodology", link="http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg", width=387, height=479]
+image::387px-Agile_Software_Development_methodology.jpg[caption="", title="Agile Software Development methodology - Image: VersionOne, Inc., CC BY-SA 3.0", alt="Agile Software Development methodology", link="http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg", width=387, height=479]
+'''
 
 Smaller teams that can meet regularly, ideally face-to-face. Working in
 pairs, with one person coding and other helping "over the shoulder".

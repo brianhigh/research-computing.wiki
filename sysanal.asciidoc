@@ -23,7 +23,8 @@ http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
-image::200px-SDLC-Maintenance-Highlighted.png[caption="", title="Image: Dzonatas, CC BY-SA 3.0 - SDLC", alt="SDLC", link="http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png", width=200, height=200]
+image::200px-SDLC-Maintenance-Highlighted.png[caption="", title="SDLC - Image: Dzonatas, CC BY-SA 3.0", alt="SDLC", link="http://commons.wikimedia.org/wiki/File:SDLC-Maintenance-Highlighted.png", width=200, height=200]
+'''
 
 [[planning-phase]]
 ==== Planning Phase ====
@@ -117,8 +118,7 @@ So, what, exactly, _is_ "Systems Analysis"?
 * "A _system_ is a set of interacting or interdependent components"footnote:[_System_, http://en.wikipedia.org/wiki/System[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
 * _Analysis_ means "to take apart"footnote:[_Systems analysis_, http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
 
-Lonnie D. Bentley, author of _Systems Analysis and Design for the Global
-Enterprise_, writes:
+Putting these two ideas together, we have:
 
 [quote, Lonnie D. Bentley, Systems Analysis and Design for the Global Enterprise]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
@@ -128,7 +128,7 @@ pieces for the purpose of the studying how well those component parts
 work and interact to accomplish their purpose.footnote:[_Systems Analysis and Design for the Global Enterprise 7th ed._, by Lonnie D. Bentley, as quoted by http://en.wikipedia.org/wiki/Systems_analysis[Wikipedia]]
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-We will accomplish this analysis by working through a series of
+We perform this analysis by working through a series of
 http://en.wikipedia.org/wiki/Systems_analysis#Information_technology[five
 phases].
 
@@ -142,7 +142,8 @@ BY-SA 3.0]] has its own series of phases. We will look at each of these
 one by one.
 
 [[img-systems-analysis-01]]
-image::systems_analysis_01.png["systems analysis phases", width="264", height="422"]
+image::systems_analysis_01.png[caption="", title="Systems Analysis Phases - Image: Brian High, CC-BY 4.0 International", alt="Systems Analysis Phases", link="https://github.com/brianhigh/research-computing/", width="264", height="422"]
+'''
 
 During http://en.wikipedia.org/wiki/Scope_%28project_management%29[Scope
 definition], we establish our system boundaries. In our
@@ -223,7 +224,8 @@ http://en.wikipedia.org/wiki/Root_cause_analysis[root cause]) and
 There are several methods of root cause analysis, but one simple one is
 "Ask Why Five Times" &#8230;
 
-image::root_cause_anal.jpg[caption="", title="Image: KellyLawless, CC BY-SA 3.0 Unported - Root Cause Analysis Tree Diagram", alt="Root Cause Analysis Tree Diagram", link="http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg", width=430, height=359]
+image::root_cause_anal.jpg[caption="", title="Root Cause Analysis Tree Diagram - Image: KellyLawless, CC BY-SA 3.0 Unported", alt="Root Cause Analysis Tree Diagram", link="http://commons.wikimedia.org/wiki/File:Root_Cause_Analysis_Tree_Diagram.jpg", width=430, height=359]
+'''
 
 &#8230; where you keep asking "Why? But, why? But, Why?" over and over
 again until there is a clear root cause that you can actually do
@@ -342,7 +344,8 @@ of a _use case_.
 The http://en.wikipedia.org/wiki/Use_case[Use Case Diagram] is a
 standard means of showing these requirements pictorially.
 
-image::research_survey_data_system.png[caption="", title="Image: Brian High, CC0 1.0 - Research Survey Data System", alt="Research Survey Data System", link="https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png", width=414, height=241]
+image::research_survey_data_system.png[caption="", title="Research Survey Data System - Image: Brian High, CC0 1.0", alt="Research Survey Data System", link="https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png", width=414, height=241]
+'''
 
 Here, human _actors_ are depicted as stick figures. These are the
 *roles*. The _goal_ is the line connecting the role to a system activity
@@ -384,7 +387,8 @@ Relationship Diagram]. We start with the behavioral _use case_ written
 as *Artist* _performs Song_. Then, using a standard set of symbols, we
 can produce this diagram.
 
-image::320px-ERD-artist-performs-song.png[caption="", title="Image: Bignose, Public Domain - ERD artist performs song", alt="ERD artist performs song", link="http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg", width=320, height=82]
+image::320px-ERD-artist-performs-song.png[caption="", title="ERD artist performs song - Image: Bignose, Public Domain", alt="ERD artist performs song", link="http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg", width=320, height=82]
+'''
 
 The boxes represent _entities_ and the line connecting them is the
 relationship. Here, the symbols indicate that there is a one-to-many
@@ -420,7 +424,8 @@ study.
 You will find several other real-world examples from actual public
 health research projects in that course repository.
 
-image::analysis_and_design.png[caption="", title="Image: Brian High, CC0 1.0 - DFD and ERD", alt="DFD and ERD", link="https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png", width=500, height=350]
+image::analysis_and_design.png[caption="", title="DFD and ERD - Image: Brian High, CC0 1.0", alt="DFD and ERD", link="https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png", width=500, height=350]
+'''
 
 [[decision-analysis]]
 === Decision Analysis ===
