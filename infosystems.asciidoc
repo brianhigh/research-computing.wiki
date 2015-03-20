@@ -127,7 +127,7 @@ scraps of paper or may only exist in a person's mind in the form of a
 thought or idea, waiting to be communicated to the rest of the
 information system.
 
-image::linked-data.png[caption="", title="Linked Data - Image: linkeddata.org, CC BY-SA 3.0", alt="Linked Data", link="http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png", width=354, height=263]
+image::linked-data.png[caption="", title="Linked Data - Image: linkeddata.org, CC BY-SA 3.0", alt="Linked Data", link="http://linkeddata.org/static/images/lod-datasets_2009-07-14_cropped.png", width=495, height=395]
 '''
 
 [[people]]
