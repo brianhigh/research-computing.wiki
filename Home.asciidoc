@@ -2,7 +2,9 @@
 == Introduction ==
 
 This resource contains teaching materials for an overview course in 
-*research computing*.
+*research computing*. This course offers a broad overview of general 
+computing concepts designed to support research activities in a 
+university setting. 
 
 === Audience ===
 
@@ -32,10 +34,11 @@ At the end of this course students should be able to:
 
 === File Contents ===
 
-The files hosted in the repository consist of the presentation slides in
-Markdown format as well as transcripts to go with those slides. The
+The course materials primarily consist of the presentation slides in
+Markdown format and the transcripts which go along with those slides. The
 transcripts are posted as wiki pages in ASCIIDoc format and are also
-offered as PDF and EPUB eBooks.
+offered as PDF and EPUB eBooks. These materials may be found online at: 
+https://github.com/brianhigh/research-computing. 
 
 === The Research Computing Team ===
 
