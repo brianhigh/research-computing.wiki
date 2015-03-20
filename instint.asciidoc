@@ -1,14 +1,14 @@
+:imagesdir: images
+
 [[instrument-interfaces]]
-Instrument Interfaces
----------------------
+== Instrument Interfaces ==
 
 Data is waiting to become information. Through instrument interfaces,
 and data acquisition software you can transform raw data into useful
 information.
 
 [[inputoutput-io]]
-Input/Output (I/O)
-------------------
+=== Input/Output (I/O) ===
 
 Computers and devices are equipped with a variety of inputs, and
 outputs. Inputs and outputs have both physical and virtual components.
@@ -20,8 +20,7 @@ are growing in popularity. Regardless of the physical medium most are
 digital, however some, such as audio, are analog.
 
 [[peripherals]]
-Peripherals
------------
+=== Peripherals ===
 
 Peripherals are not limited to monitors and keyboards. They also include
 sensors, and complex instruments. Each of these devices connects via
@@ -31,14 +30,16 @@ equipped with multiple interface options. For example, monitors often
 equipped with both analog and digital inputs.
 
 [[instrument-interface-technologies]]
-Instrument Interface Technologies
----------------------------------
+=== Instrument Interface Technologies ===
 
 An input/output card expands a computer's I/O options. These can range
 from a basic USB card, to a GPIB controller. Something to keep in mind,
 laptop computers tend to be more limited in their I/O expansion options.
 If you need more than USB and Ethernet capability, a desktop computer is
 recommended.
+
+image::260px-Chassis-plans-Digital-IO-Card.jpg[caption="", title="Chassis Plans 8011 Digital I/O Card: Lippincott, CC BY 3.0", alt="Chassis Plans 8011 Digital I/O Card", link="http://commons.wikimedia.org/wiki/File:Chassis-plans-Digital-IO-Card.jpg", width=260, height=240]
+'''
 
 A bus technology allows multiple devices to share a common medium. With
 bus technologies, you can share a single port on your computer with
@@ -49,6 +50,9 @@ Hewlett-Packard Interface Bus evolved into the http://en.wikipedia.org/wiki/IEEE
 Bus]. It's a standardized interface bus used by a wide array of scientific
 instruments. One nice feature of GPIB, is the ease of converting it into
 another interface technology such as Ethernet or USB.
+
+image::203px-IEEE-488-Stecker2.jpg[caption="", title="IEEE-488 Connectors: 1-1111, Public Domain", alt="IEEE-488 Connectors", link="http://commons.wikimedia.org/wiki/File:IEEE-488-Stecker2.jpg", width=203, height=240]
+'''
 
 http://en.wikipedia.org/wiki/Ethernet[Ethernet] is the most common network interface technology. So common,
 that most computers built today include Ethernet on-board. Many modern
@@ -67,8 +71,7 @@ every computer made in the past 10 years, making it a safe choice when
 compatibility is needed.
 
 [[remote-data-aquisition]]
-Remote Data Aquisition
-----------------------
+=== Remote Data Aquisition ===
 
 Sensors exist for most everything, from temperature and pressure to
 particulate detection.
@@ -78,6 +81,9 @@ designed to make development of custom devices and sensor packages more
 accessible to a wider user base. In the past, where a commercially built
 sensor package would be used, a hackable system may be a suitable
 replacement.
+
+image::320px-UnoConnections.jpg[caption="", title="Arduino Uno: 1sfoerster, CC BY SA 3.0", alt="Arduino Uno", link="http://commons.wikimedia.org/wiki/File:UnoConnections.jpg", width=320, height=228]
+'''
 
 GPS enables you to quickly and accurately determine location, altitude,
 and time. By integrating GPS into your field data acquisition, you may
@@ -89,8 +95,7 @@ and record the location (when equipped with GPS), or used to log notes
 during an interview.
 
 [[instrument-data-acquisition-software]]
-Instrument Data Acquisition Software
-------------------------------------
+=== Instrument Data Acquisition Software ===
 
 Instruments require acquisition software. It translates the raw data
 from the instrument into a useful file format, or provides some
@@ -111,14 +116,83 @@ Torrent Suite is a modern sequence analysis package. It's available with
 an open source license, making it free software. Open source
 alternatives exist for a variety of proprietary software.
 
-[[summary]]
-Summary
--------
+[[legacy-systems]]
+=== Legacy Systems ===
 
-To review. Peripherals are typically external input and output devices,
-such as keyboards, and monitors. There are a number of interface
-technologies on the market, the latest instruments can be purchased with
-Ethernet built-in, while most older devices will rely on GPIB. As for
-data acquisition, in the field you can use mobile devices like tablets,
-and GPS to aid your work. And, in the lab, use software like LabVIEW to
-process data from an instrument.
+image::287px-Intertec_Superbrain.jpg[caption="", title="Intertec Superbrain: Brighterorange, CC BY SA 3.0", alt="Intertec Superbrain", link="http://commons.wikimedia.org/wiki/File:Intertec_Superbrain.jpg", width=287, height=240]
+'''
+
+Earlier we introduced the idea of "legacy interfaces" like serial and
+parallel, which are showing up on fewer and fewer computers these days.
+Which introduces a problem with both hardware and software used to interface
+with an instrument.
+
+Let's take for example a mid 90s vintage HPLC, which is likely to use GPIB to
+talk with the computer. While the basic GPIB interface is supported on a
+modern system, the instrument may have other requirements. Such as requiring
+manufacturer specific software that depends on their own interface card. And,
+the interface card uses the ISA bus, a bus that hasn't been used in computers in 
+almost 10 years. 
+
+So, why is this a problem? As the computer ages, it's reliability goes down. In
+addition, it's compatibility with peripherals and software becomes worse over
+time. Thus, while the instrument may still do it's job, you may have difficulty
+transferring data from the computer to other systems, printing, etc. These issues
+may first appear as minor annoyances, but can quickly evolve into a work stoppage.
+
+You can help to mitigate this situation, by reviewing the requirements for the
+instrument. For instruments that have a very long life, it's best to avoid ones that
+depend on proprietary hardware interfaces. So, look for units that use USB or
+Ethernet. Review the software support policy, most manufacturers require you to
+purchase updates over time. But, make sure they have plans to support the instrument
+long term. In addition, you may want to see if any third-party software vendors
+support your instrument, as they have a greater financial interest in supporting
+older equipment.
+
+[[instrument-overload]]
+=== Instrument Overload ===
+
+Up til now, we've covered how instruments interface with a computer, software that
+interacts with the instrument, and the pitfalls of legacy systems. Now, we must turn
+our attention to the overall resource needs of instruments.
+
+In a lab environment, it's typical to have 1, maybe 2 instruments connected to a single
+computer. However, in the interest of saving money, and space some attempt to connect
+far more than that to a single computer. If the instruments aren't being used
+simultaneously, you can probably get away with it. But, if you do wish to interact with
+many at once, you're likely to run into issues.
+
+One group actually attempted to connect a couple dozen instruments in a mobile
+environment to a single laptop computer. From a pure software perspective, their tool of
+choice, LabVIEW, is designed to interact with multiple devices at once. But, as the number
+instruments goes up, the amount of CPU, Memory, and Disk activity also goes up. That said,
+their main issue wasn't with any of those resources, it was with interface technology.
+Each instrument connected via USB, which is a bus technology. And, like most bus
+technologies, the more devices on the bus, the slower it gets.
+
+So, when developing a plan involving instruments that require a computer interface, you
+must consider more than just the physical connection, and the software support. You must
+also consider if the interface technology can really support that many active instruments
+at a time. In this example, the lab group ended up purchasing a second computer to divide
+up the work load.
+
+[[summary]]
+=== Summary ===
+
+To review. Peripherals are typically external input and output devices, such as keyboards,
+and monitors. There are a number of interface technologies on the market, the latest
+instruments can be purchased with ethernet builtin, while most older devices will rely on
+GPIB. As for data acquisition, in the field you can use mobile devices like tablets, and
+GPS to aid your work. And, in the lab, use software like LabVIEW to process data from an
+instrument.
+
+When purchasing lab instruments or working with older models keep a few things in mind.
+Older instruments may not work properly with modern computers. In some cases, the
+manufacturer may have a paid option to make it work, such as a software or interface
+upgrade. However, that option may be costly, so it's best to plan ahead for that scenario,
+rather than be stuck trying to keep an old computer alive.
+
+Finally, make sure your instrument needs, don't exceed your computer and interface
+limitations. If you exceed those limits, you could face issues with reliable recording of
+data to possible hardware damage. Ultimately, planning ahead is likely to save time, and
+money.
