@@ -12,7 +12,7 @@ components, types, and development models of these systems.
 === Information System Components ===
 
 The primary components of an information
-systemfootnote:[http://en.wikipedia.org/wiki/Information_system#Components[_Information system - Components_, Wikipedia],
+systemfootnote:[_Information system - Components_, http://en.wikipedia.org/wiki/Information_system#Components[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]] are hardware, software, data, and _people_ -- the most
 important component of all! Why? Because systems are designed and built
@@ -147,8 +147,8 @@ image::320px-Pair_programming_1.jpg[caption="", title="Pair Programming - Image:
 
 We may use several types of information systems each day. Let's take a
 quick look at a few of the most common
-types.footnote:[http://en.wikipedia.org/wiki/Information_system#Types_of_information_systems[_Information
-system_ - _Types of information system_, Wikipedia],
+types.footnote:[_Information
+system_ - _Types of information system_, http://en.wikipedia.org/wiki/Information_system#Types_of_information_systems[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
@@ -216,8 +216,8 @@ image::507px-Three_software_development_patterns_mashed_together.png[caption="",
 '''
 
 Here is a short list of common development
-models.footnote:[http://en.wikipedia.org/wiki/Software_development_process[_Software
-development process_, Wikipedia],
+models.footnote:[_Software
+development process_, http://en.wikipedia.org/wiki/Software_development_process[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]] We have provided links from each of these to relevant
 Wikipedia pages. You are encouraged to read more about them. We'll just
@@ -278,8 +278,8 @@ image::200px-SDLC-Maintenance-Highlighted.png[caption="", title="SDLC - Image: D
 
 For years, the standard development model was known as the SDLC, or
 Systems Development Life
-Cycle.footnote:[http://en.wikipedia.org/wiki/Systems_development_life_cycle[_Systems
-development life cycle_, Wikipedia],
+Cycle.footnote:[_Systems
+development life cycle_, http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]] It works well for large, complex, expensive projects, but
 can be scaled down as needed. Many of its phases are used in the other
@@ -320,8 +320,8 @@ module.
 
 A related model is the
 http://en.wikipedia.org/wiki/Waterfall_model[Waterfall
-model].footnote:[http://en.wikipedia.org/wiki/Waterfall_model[_Waterfall
-model_, Wikipedia],
+model].footnote:[_Waterfall
+model_, http://en.wikipedia.org/wiki/Waterfall_model[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]] It has basically same same steps as the SDLC, but visualizes
 them as cascading stair-steps instead of a circle.
@@ -341,8 +341,8 @@ http://en.wikipedia.org/wiki/Agile_software_development[The Agile model]
 is a newer, but very popular, especially among smaller teams within
 budding organizations. Hallmarks of this model include methods such as
 pair programming, test-driven development, and frequent product
-releases.footnote:[http://en.wikipedia.org/wiki/Agile_software_development[_Agile
-software development_, Wikipedia],
+releases.footnote:[_Agile
+software development_, http://en.wikipedia.org/wiki/Agile_software_development[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
@@ -362,7 +362,7 @@ Information systems vary in the
 http://en.wikipedia.org/wiki/Open_system_%28computing%29[openness] of
 the their implementations, in terms of both
 http://en.wikipedia.org/wiki/Interoperability[interoperability]
-standards and specific design details.footnote:[http://en.wikipedia.org/wiki/Openness[_Openness_, Wikipedia],
+standards and specific design details.footnote:[_Openness_, http://en.wikipedia.org/wiki/Openness[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
@@ -370,15 +370,15 @@ You can have _open_ systems (and
 http://en.wikipedia.org/wiki/Open_standard[standards],
 http://en.wikipedia.org/wiki/Open_source[source]), where the technical
 specifications are publicly
-available.footnote:[http://en.wikipedia.org/wiki/Software_standard[_Software
-standard_, Wikipedia],
+available.footnote:[_Software
+standard_, http://en.wikipedia.org/wiki/Software_standard[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]] Different organizations may implement them in their own way,
 yet still maintain
 http://en.wikipedia.org/wiki/Interoperability[interoperability] with
 other implementations.
 
-Or systems be _closed_, or
+Or systems may be _closed_, or
 http://en.wikipedia.org/wiki/Proprietary_software[proprietary], where an
 organization keeps the details to itself, making it more difficult for
 competitors to inter-operate. While this may provide a competitive

@@ -108,7 +108,7 @@ down] the system in different pieces to analyze the situation,
 *analyzing project goals*, breaking down what needs to be created and
 attempting to *engage users* so that
 *http://en.wikipedia.org/wiki/Requirements_analysis[definite
-requirements]* can be defined."footnote:_Systems development life cycle_ - _System investigation_, http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]]
+requirements]* can be defined."footnote:[_Systems development life cycle_ - _System investigation_, http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]]
 
 [[systems-analysis-definition]]
 === Systems Analysis Definition ===
@@ -236,7 +236,7 @@ http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask
 Why 5 Times, Business Analysis Guidebook/Root Cause Analysis
 (wikibooks.org)], where the US National Park Service was able to slow
 the rate of deterioration of the Jefferson memorial simply by changing
-the lighting schedule.footnote:[http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Ask Why 5 Times, Business Analysis Guidebook/Root Cause Analysis, Wikibooks]]
+the lighting schedule.footnote:[Ask Why 5 Times, Business Analysis Guidebook/Root Cause Analysis, http://en.wikibooks.org/wiki/Business_Analysis_Guidebook/Root_Cause_Analysis#Ask_Why_5_Times[Wikibooks]]
 
 This method may also be used in http://en.wikipedia.org/wiki/Requirements_analysis[Requirements Analysis].
 
@@ -361,8 +361,8 @@ _logical design_.
 
 Once system behaviours have been modeled from the perspective of user
 interaction, we can begin to model the internal workings of the system
-with the _logical design_.footnote:_Systems design_ - _Logical design_,
-[http://en.wikipedia.org/wiki/Systems_design[Wikipedia],
+with the _logical design_.footnote:[_Systems design_ - _Logical design_,
+http://en.wikipedia.org/wiki/Systems_design[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]] The _logical_ part means that this is an _abstract
 representation_ of the system. Therefore, the system is modeled in terms
