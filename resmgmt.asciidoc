@@ -1,3 +1,4 @@
+
 :imagesdir: images
 
 [[resource-management]]
@@ -57,12 +58,12 @@ resources you are using, identify bottlenecks, and eliminate them.
 Every operating system has tools to track resource usage. On Windows,
 the Performance Monitor (example shown below) is the most helpful. It
 gives a breakdown of RAM, CPU, Disk, and Network utilization by
-application. On a Mac, the Activity Monitor is the most user friendly
+application. On a Mac, the _Activity Monitor_ is the most user friendly
 method of tracking resource usage. And, in the newest versions of OS X,
 it has a color coding scheme to help identify if you are hitting the
-limits. On Linux, you've got many choices, but htop is a solid choice
+limits. On Linux, you've got many choices, but `htop` is a solid choice
 for CPU and RAM monitoring. For disk activity, you'll want to use
-iostat.
+`iostat`.
 
 image::Performance_Monitor_-_Windows_7.png[caption="", title="Windows 7 Performance Monitor: Microsoft", alt="Windows 7 Performance Monitor", link="http://en.wikipedia.org/wiki/File:Performance_Monitor_-_Windows_7.png", width=480, height=334]
 '''
@@ -91,7 +92,7 @@ your computer will begin to swap or thrash. The result being poor
 performance, and a possible loss of data.
 
 Allocating memory is made a bit more difficult due to the behavour of
-some applications. Software such as R, Matlab, and Excel by default
+some applications. Software such as R, MATLAB, and Excel by default
 do all of their data processing in RAM. Which means, you need enough
 memory to fit the raw data set, and any changes being made to it.
 

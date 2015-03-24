@@ -1,3 +1,4 @@
+
 :imagesdir: images
 
 [[databases]]
@@ -10,9 +11,9 @@ variety of database systems on the market, each with their own pros and
 cons.
 
 Databases come in all shapes and sizes. In general, there are three
-basic types. The flat file, which is much like a spreadsheet.
-Relational, which is like a series of spreadsheets linked by common
-identifiers. And finally, the family of NoSQL databases, which have
+basic types. The _flat file_, which is much like a spreadsheet.
+_Relational_, which is like a series of spreadsheets linked by common
+identifiers. And finally, the family of _NoSQL_ databases, which have
 various storage models for different use cases.
 
 Much like the variety of database types, there are a variety of query
@@ -131,17 +132,17 @@ relates.
 Virtually all of them support http://en.wikipedia.org/wiki/Open_Database_Connectivity[ODBC or Open Database Connectivity], which
 is a standardized interface between an operating system or programming
 language and the database driver. Through ODBC, you can plug your
-database into a huge number of applications, such as R or even Excel.
+database into a huge number of applications, such as _R_ or even _Excel_.
 
 There are variety of relational database engines on the market, some
 open source, others proprietary. The most common open source database is
-MySQL, which is now owned by Oracle. For those with very small needs,
-there is SQLite which is commonly embedded into other applications like
+_MySQL_, which is now owned by Oracle. For those with very small needs,
+there is _SQLite_ which is commonly embedded into other applications like
 Firefox and Android. Even Microsoft has an offering, in the form of
-Microsoft SQL Server.
+Microsoft _SQL Server_.
 
 So, which should you choose? My advice is to pick an open source option,
-like MySQL or PostgreSQL. They have low minimum resources making them easy
+like MySQL or _PostgreSQL_. They have low minimum resources making them easy
 to setup on a laptop for testing purposes. Documentation is widely
 available. And, more importantly, their free nature means, a lot of
 folks have taken the time to integrate them into a huge array of tools.
@@ -175,10 +176,10 @@ simply doing a query across a few billion rows of data in a short period
 of time.
 
 Within the NoSQL arena, there are a lot of options. A couple commonly
-used are Apache's Cassandra, which functions similarly to a traditional
+used are Apache's _Cassandra_, which functions similarly to a traditional
 database. It has tables, which consist of rows and columns. However, the
 method you query across multiple tables is a bit different than a
-relational database. mongoDB on the other hand, is known as a document
+relational database. _mongoDB_ on the other hand, is known as a document
 store. A document being an object containing a series of values. Where a
 value could be as simple as a name, to an entire PDF. In addition,
 objects can be related to each other through their unique IDs.
@@ -215,16 +216,16 @@ A database isn't very useful if you don't have a way to enter, and
 retrieve data from it. A query language enables you to enter data,
 select data based on criteria, change existing data, and even remove it.
 
-The most prevalent is SQL or Structured Query Language which is a
+The most prevalent is SQL or _Structured Query Language_ which is a
 standardized language implemented by most relational databases. However,
-it's not alone in that arena. Some databases such as Oracle, and
-PostgreSQL have their own add-ons called Procedural Languages which enable
-you to leverage scripting languages like Perl within the database engine
+it's not alone in that arena. Some databases such as _Oracle_, and
+PostgreSQL have their own add-ons called _Procedural Languages_ which enable
+you to leverage scripting languages like _Perl_ within the database engine
 itself.
 
 Outside of the relational database world, the languages differ from one
 database engine to the next. For example, Apache's Cassandra offers
-Cassandra Query Language which has an SQL inspired syntax.
+_Cassandra Query Language_ which has an SQL inspired syntax.
 
 [[structured-query-language]]
 === Structured Query Language ===

@@ -1,3 +1,4 @@
+
 :imagesdir: images
 
 [[instrument-interfaces]]
@@ -70,8 +71,8 @@ everything from keyboards to GPIB interface controllers. It's found on
 every computer made in the past 10 years, making it a safe choice when
 compatibility is needed.
 
-[[remote-data-aquisition]]
-=== Remote Data Aquisition ===
+[[remote-data-acquisition]]
+=== Remote Data Acquisition ===
 
 Sensors exist for most everything, from temperature and pressure to
 particulate detection.
@@ -152,7 +153,7 @@ older equipment.
 [[instrument-overload]]
 === Instrument Overload ===
 
-Up til now, we've covered how instruments interface with a computer, software that
+Up until now, we've covered how instruments interface with a computer, software that
 interacts with the instrument, and the pitfalls of legacy systems. Now, we must turn
 our attention to the overall resource needs of instruments.
 
@@ -181,7 +182,7 @@ up the work load.
 
 To review. Peripherals are typically external input and output devices, such as keyboards,
 and monitors. There are a number of interface technologies on the market, the latest
-instruments can be purchased with ethernet builtin, while most older devices will rely on
+instruments can be purchased with Ethernet built-in, while most older devices will rely on
 GPIB. As for data acquisition, in the field you can use mobile devices like tablets, and
 GPS to aid your work. And, in the lab, use software like LabVIEW to process data from an
 instrument.
