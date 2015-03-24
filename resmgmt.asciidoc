@@ -80,13 +80,29 @@ drive should speed things up.
 [[memory-utilization]]
 === Memory Utilization ===
 
-Memory or RAM must be utilized effectively. Exceeding the available RAM
-in your system can result in a severe drop in performance.
-Unfortunately, applications such as R, and MATLAB are memory intensive,
-and require RAM equal to the size of the data you are processing. If you
-are using applications that operate in this manner, you may need to
-purchase a lot of RAM, or break up your data into smaller chunks which
-can fit within your available resources.
+Random Access Memory or RAM is a finite resource. The amount you can
+install into a system is limited by the CPU, motherboard, and sometimes
+the operating system you are running.
+
+In order for a system to perform efficiently, you must use your available
+RAM in an effective manner. Which means you need to ensure that each
+application or processis allocated enough memory. While at the same time
+you must avoid exceeding the available amount. When you exceed that limit,
+your computer will begin to swap or thrash. The result being poor
+performance, and a possible loss of data.
+
+Allocating memory is made a bit more difficult due to the behavour of
+some applications. Software such as R, MATLAB, and Excel by default
+do all of their data processing in RAM. Which means, you need enough
+memory to fit the raw data set, and any changes being made to it.
+
+If you plan on working with large data sets, you have a few options. The
+first option is to purchase enough memory to do all your work in RAM.
+However, this option can be costly, and doesn't really scale well. Your
+second option is to break up the data into smaller pieces, and do your
+calculations in sections. The third option, is to use a plugin or addon
+for your software that lets you work from disk. This option however isn't
+available for all software.
 
 [[cpu-utilization]]
 === CPU Utilization ===
@@ -98,22 +114,23 @@ processing, your data is divided into pieces, and calculations are done
 on several pieces simultaneously.
 
 Thankfully, there are some well developed tools and techniques to help
-with this. One of the more common is MapReduce which was popularized by
+with this. One of the more common is http://en.wikipedia.org/wiki/MapReduce[MapReduce] which was popularized by
 Apache's Hadoop. MapReduce is a framework for processing large volumes
-of data in parallel. Some lesser seen tools include GNU Parallel which
+of data in parallel. Some lesser seen tools include http://en.wikipedia.org/wiki/GNU_parallel[GNU Parallel] which
 is a tool used to run and manage command-line tools in a parallel
 fashion.
 
 As an example, climate data can be processed in a parallel fashion. The
 data can be divided up by area, and then computation performed on a per
-area basis.
+area basis. Thus, instead of doing calculations for one ZIP code at a time,
+you could process data for 4, 8, or more areas at once.
 
 [[summary]]
 === Summary ===
 
-To recap, there are three main components to resource management.
-Capacity planning, which is the identification and allocation of
-necessary resources. Utilization monitoring, which is verifying you are
-using the resources you've allocated. And, finally, bottleneck
-resolution. The identification, and correction of performance
+In summary, there are three main components to resource management:
+
+* Capacity planning: Identification and allocation of necessary resources. 
+* Utilization monitoring: Verifying you are using the resources you've allocated. 
+* Bottleneck resolution: Identification, and correction of performance
 bottlenecks.
