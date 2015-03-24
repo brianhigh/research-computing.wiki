@@ -127,9 +127,9 @@ you could process data for 4, 8, or more areas at once.
 [[summary]]
 === Summary ===
 
-To recap, there are three main components to resource management.
-Capacity planning, which is the identification and allocation of
-necessary resources. Utilization monitoring, which is verifying you are
-using the resources you've allocated. And, finally, bottleneck
-resolution. The identification, and correction of performance
+In summary, there are three main components to resource management:
+
+* Capacity planning: Identification and allocation of necessary resources. 
+* Utilization monitoring: Verifying you are using the resources you've allocated. 
+* Bottleneck resolution: Identification, and correction of performance
 bottlenecks.
