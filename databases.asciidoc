@@ -241,7 +241,7 @@ back-end, for example switching from MySQL to PostgreSQL. You may find
 yourself rewriting a lot of you queries, and adjusting your database
 schema.
 
-image:640px-SQL_ANATOMOY_wiki.svg.png[caption="", title="SQL Statement Anatomy: Ferdna, CC BY SA 3.0 MIGRATED", alt="SQL Statement Anatomoy", link="http://commons.wikimedia.org/wiki/File:SQL_ANATOMY_wiki.svg", width=640, height=197]
+image:640px-SQL_ANATOMOY_wiki.svg.png[caption="", title="SQL Statement Anatomy: Ferdna, CC BY SA 3.0 MIGRATED", alt="SQL Statement Anatomoy", link="http://commons.wikimedia.org/wiki/File:SQL_ANATOMY_wiki.svg", width=640, height=194]
 '''
 
 So, what does SQL look like? It has a lot of commands, though there are
