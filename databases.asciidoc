@@ -1,3 +1,5 @@
+:imagesdir: images
+
 [[databases]]
 == Databases ==
 
@@ -71,6 +73,9 @@ defines the tables, data types, and other rules governing the database.
 [[flat-file]]
 === Flat File ===
 
+image::Flat_File_Model.jpg[caption="", title="Flat File Model: US Department of Transportation, Public Domain", alt="Flat File", link="http://commons.wikimedia.org/wiki/File:Flat_File_Model.jpg", width=540, height=270]
+'''
+
 http://en.wikipedia.org/wiki/Flat_file_database[Flat file] databases are extremely simple. They are simply a single table
 of values, just like a spreadsheet. The actual data format varies, there
 are proprietary formats like Excel, but open standards like CSV or comma
@@ -105,6 +110,9 @@ a more capable format, could become a rather daunting task.
 
 [[relational]]
 === Relational ===
+
+image:750px-Dbd4_ss_simplemodel.png[caption="", title="fabFORCE.net DBDesigner4: MichaelGZinner, CC BY SA 3.0", alt="Flat File", link="http://commons.wikimedia.org/wiki/File:Dbd4_ss_simplemodel.png", width=750, height=600]
+'''
 
 http://en.wikipedia.org/wiki/Relational_database[Relational] databases, as their name implies, relate data from one table
 to another. These relations reduce the duplication of data that is
@@ -232,6 +240,9 @@ Otherwise, in the future should you need to change your database
 back-end, for example switching from MySQL to PostgreSQL. You may find
 yourself rewriting a lot of you queries, and adjusting your database
 schema.
+
+image:640px-SQL_ANATOMOY_wiki.svg.png[caption="", title="SQL Statement Anatomy: Ferdna, CC BY SA 3.0 MIGRATED", alt="SQL Statement Anatomoy", link="http://commons.wikimedia.org/wiki/File:SQL_ANATOMY_wiki.svg", width=640, height=197]
+'''
 
 So, what does SQL look like? It has a lot of commands, though there are
 4 basic commands which you'll want to get most comfortable with. The
