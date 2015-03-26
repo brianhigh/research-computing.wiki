@@ -104,6 +104,48 @@ calculations in sections. The third option, is to use a plugin or addon
 for your software that lets you work from disk. This option however isn't
 available for all software.
 
+[[resource-management-climate-change-case-study]]
+=== Case Study: Climate Change Project ===
+
+To help provide context, we will look at a real 
+research project conducted by the University of Washington.
+
+Let's start the scenario with a support request made by a research
+assistant to the departmental IT staff. Here is the actual request.
+
+----
+I'm running a SAS program that involves building a large dataset 
+from the meteorology files. Each meteorology file is 864 KB, and
+I'm merging together about 5,000 of these separate meteorology 
+files into one giant dataset. So far I've been running this program
+since Wednesday, and it's still running. I'm thinking that perhaps 
+my computer does not have enough processing memory to run this
+task efficiently. Also, I'm running this off of my C:/drive, so the 
+slow processing time is not due to sending information over the
+network. I think that if I continue to let my program run over the 
+weekend, it should definitely be done by Monday. However, I'm 
+concerned because I will need to run this program again for another 
+set of about 5,000 files later.
+----
+
+This provides sufficient detail to get an idea that this is a resource
+management problem. Either more memory needs to be installed, or the
+SAS program needs to by modified to use less memory.
+
+Let's calculate the memory needed to load the entire dataset into RAM:
+
+----
+5000 * 864 KB = 4320000 KB
+----
+
+4320000 KB is over 4 GB of RAM. The computer running the analysis did
+not have that much RAM installed. So, the main reason this was running
+slowly was that the hard disk was used as "swap space" when the RAM 
+had been consumed. This "swapping out" of memory is extremely slow.
+
+But was it necessary to load the entire dataset into RAM? We'll look 
+into that question in another section.
+
 [[cpu-utilization]]
 === CPU Utilization ===
 
@@ -125,7 +167,7 @@ data can be divided up by area, and then computation performed on a per
 area basis. Thus, instead of doing calculations for one ZIP code at a time,
 you could process data for 4, 8, or more areas at once.
 
-[[summary]]
+[[resource-management-summary]]
 === Summary ===
 
 In summary, there are three main components to resource management:
@@ -134,3 +176,4 @@ In summary, there are three main components to resource management:
 * Utilization monitoring: Verifying you are using the resources you've allocated. 
 * Bottleneck resolution: Identification, and correction of performance
 bottlenecks.
+
