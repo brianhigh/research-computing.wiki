@@ -374,7 +374,7 @@ While this tells us a little about the text format, we still don't know
 the specific encoding standard used.
 
 As you can see, dealing with various character encodings on different
-computing systems can be tricky.footnote:[You will find many cases of this issue discussed on help forums such as http://stackoverflow.com/questions/tagged/mojibake[stackoverflow]. There are modules in programming languages such as https://github.com/dekellum/mojibake[Ruby] and https://github.com/LuminosoInsight/python-ftfy[Python] which help address these problems.] Is there a universal character
+computing systems can be tricky.footnote:[You will find many cases of this issue discussed on help forums such as http://stackoverflow.com/questions/tagged/mojibake[stackoverflow]. There are modules in programming languages such as https://github.com/dekellum/mojibake[Ruby] and https://github.com/LuminosoInsight/python-ftfy[Python] which help address these problems. Applications like MS-Word also allow you to set or https://support.office.com/en-gb/article/Choose-text-encoding-when-you-open-and-save-files-00c46cde-83a4-437d-be83-aca280ff9174[convert] encodings.] Is there a universal character
 encoding standard? Yes, _Unicode_! In the next section, we'll see how 
 we can convert our file to Unicode.footnote:[For a more thorough treatment of dealing with character encoding problems, see "Bad Data Lurking in Plain Text" by Josh Levy, PhD, which is the fourth chapter of Q. Ethan McCallum's _Bad Data Handbook_ (O'Reilly Media, Inc., 2012).]
 
