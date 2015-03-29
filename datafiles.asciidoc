@@ -276,6 +276,12 @@ image::cp1252.gif[caption="", title="Windows-1252 (WinLatin1) - Image: Roman Czy
 
 ==== Why Character Encoding Matters ====
 
+If a file is created using one character encoding, but is viewed using 
+another, the characters are liely to display incorrectly.footnote:[Garbled text resulting from character encoding mismatches are called http://en.wikipedia.org/wiki/Mojibake[mojibake].]
+
+[[img-mojibake-in-ms-word]]
+image::mojibake_sm.png[caption="", title="Mojibake example in MS-Word", alt="Mojibake example in MS-Word", link="https://github.com/brianhigh/research-computing", width="400", height="260"]
+
 We can see how differences in character encodings can matter with a few
 simple examples. Let's first generate a table of characters with Python.
 
@@ -286,7 +292,7 @@ the Windows-1252 character set when run on a Windows system using a
 graphical Python interpreter such as _IDLE_ or _PyScripter_.
 
 [[img-windows-1252-asciitable-py]]
-image::asciitable_output_windows-1252.png[caption="", title="Windows-1252 Table Python Script - Image: Brian High, CC-BY 4.0 International", alt="Windows-1252 Table Python Script", link="https://github.com/brianhigh/research-computing", width="460", height="202"]
+image::asciitable_output_windows-1252.png[caption="", title="Windows-1252 Table Python Script", alt="Windows-1252 Table Python Script", link="https://github.com/brianhigh/research-computing", width="460", height="202"]
 '''
 
 Here is the full code listing for that Python script.
@@ -321,7 +327,7 @@ We can see the characters properly in a non-Windows environment if we
 specifically set the character encoding in the application.
 
 [[img-windows-1252-asciitable-py-terminal]]
-image::asciitable_linux2.png[caption="", title="Changing Character Encoding in Linux Terminal - Image: Brian High, CC-BY 4.0 International", alt="Changing Character Encoding in Linux Terminal", link="https://github.com/brianhigh/research-computing", width="398", height="339"]
+image::asciitable_linux2.png[caption="", title="Changing Character Encoding in Linux Terminal", alt="Changing Character Encoding in Linux Terminal", link="https://github.com/brianhigh/research-computing", width="398", height="339"]
 '''
 
 However, this is not the default setting. Without knowing the output was
@@ -364,7 +370,7 @@ While this tells us a little about the text format, we still don't know
 the specific encoding standard used.
 
 As you can see, dealing with various character encodings on different
-computing systems can be tricky.footnote:[Garbled text resulting from character encoding mismatches are called http://en.wikipedia.org/wiki/Mojibake[mojibake]. You will find many cases of this issue discussed on help forums such as http://stackoverflow.com/questions/tagged/mojibake[stackoverflow]. There are modules in programming languages such as https://github.com/dekellum/mojibake[Ruby] and https://github.com/LuminosoInsight/python-ftfy[Python] which help address these problems.] Is there a universal character
+computing systems can be tricky.footnote:[You will find many cases of this issue discussed on help forums such as http://stackoverflow.com/questions/tagged/mojibake[stackoverflow]. There are modules in programming languages such as https://github.com/dekellum/mojibake[Ruby] and https://github.com/LuminosoInsight/python-ftfy[Python] which help address these problems.] Is there a universal character
 encoding standard? Yes, _Unicode_! In the next section, we'll see how 
 we can convert our file to Unicode.footnote:[For a more thorough treatment of dealing with character encoding problems, see "Bad Data Lurking in Plain Text" by Josh Levy, PhD, which is the fourth chapter of Q. Ethan McCallum's _Bad Data Handbook_ (O'Reilly Media, Inc., 2012).]
 
@@ -733,6 +739,6 @@ ggplot(data=iris, aes(x=Width, y=Length)) +
 -------
 
 [[img-iris-tidy]]
-image::iris.png[caption="", title="Plot using tidy iris data - Image: Brian High, CC-BY 4.0 International", alt="Plot using tidy iris data", link="https://github.com/brianhigh/research-computing", width="344", height="246"]
+image::iris.png[caption="", title="Plot using tidy iris data", alt="Plot using tidy iris data", link="https://github.com/brianhigh/research-computing", width="344", height="246"]
 '''
 
