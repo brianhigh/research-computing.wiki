@@ -141,6 +141,7 @@ there is _SQLite_ which is commonly embedded into other applications like
 Firefox and Android. Even Microsoft has an offering, in the form of
 Microsoft _SQL Server_.
 
+'''
 .Does climate impact human health?
 =====================
 A database can be used to store any kind of data. One group had the challenge
@@ -150,6 +151,7 @@ data that was being used. Through the use of MySQL, they were able to relate
 health care records by location with the climate data. Thus enabling them to
 query the data, and look for patterns.
 =====================
+'''
 
 So, which should you choose? My advice is to pick an open source option,
 like MySQL or _PostgreSQL_. They have low minimum resources making them easy
@@ -210,6 +212,7 @@ basically says you can't ensure every server shows the exact same data,
 handle every query, and not lose access to something in the event of a
 crash.
 
+'''
 .Collecting data from remote sensors.
 ======================
 While NoSQL implies Big Data, it doesn't require it. NoSQL databases lend
@@ -220,6 +223,7 @@ KairosDB is a time-series database, designed for tracking sensor data over
 large periods of time, and from a large number of sensors. Being a purpose
 specific database, it's easily integrated with tools used for trend analysis.
 ======================
+'''
 
 So, which NoSQL option to go with? That isn't an easy question to
 answer. Since each database system varies from the next, you have to
