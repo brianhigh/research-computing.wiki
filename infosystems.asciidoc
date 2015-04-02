@@ -338,7 +338,7 @@ manufactoring where after-the-fact changes are expensive or impossible.
 ==== Agile Model ====
 
 http://en.wikipedia.org/wiki/Agile_software_development[The Agile model]
-is a newer, but very popular, especially among smaller teams within
+is a newer development model that is especially popular among smaller teams within
 budding organizations. Hallmarks of this model include methods such as
 pair programming, test-driven development, and frequent product
 releases.footnote:[_Agile
@@ -349,11 +349,11 @@ BY-SA 3.0]]
 image::387px-Agile_Software_Development_methodology.jpg[caption="", title="Agile Software Development methodology - Image: VersionOne, Inc., CC BY-SA 3.0", alt="Agile Software Development methodology", link="http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg", width=387, height=479]
 '''
 
-Smaller teams that can meet regularly, ideally face-to-face. Working in
-pairs, with one person coding and other helping "over the shoulder".
-After you identify use cases, then you write tests and then build the
-system to pass the tests. By developing an automated test and build
-system, releases can be pushed out quickly and more often.
+Agile development is characterized by smaller teams that can meet regularly, 
+ideally face-to-face, working in pairs, with one person coding and the other 
+helping "over the shoulder". After you identify use cases, then you write 
+tests and then build the system to pass the tests. By developing an automated 
+test and build system, releases can be pushed out quickly and more often.
 
 [[transparency]]
 ==== Transparency ====
