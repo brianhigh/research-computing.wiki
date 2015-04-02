@@ -128,6 +128,8 @@ ____________________________________________
 "He who defends everything defends nothing."
 ____________________________________________
 
+'''
+
 There is a quote, attributed to Frederick the Great, that posits "He who
 defends everything defends nothing". The saying is popular among some
 security professionals. Frederick was talking about war and the need to
