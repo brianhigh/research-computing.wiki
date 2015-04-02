@@ -292,7 +292,7 @@ http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[phases]:
 * http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Planning]
 (http://en.wikipedia.org/wiki/Feasibility_study[feasibility study])
 ** There is a focus on careful _planning_ before any design or coding
-takes place. The feasibility study explores your options and gaining
+takes place. The feasibility study explores your options and gains
 approval from stakeholders.
 * http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
 ** _Analysis_ includes a detailed study of the current system and
