@@ -340,7 +340,7 @@ The behavioral requirements are stated in *role* _goal_ format.
 * *Researcher* _downloads results_.
 
 Gramatically speaking, the role is the _subject_ and the goal is stated
-as a _verb_ and its _object_. Each of these requirements forms the basis
+as a _verb_ and its _object_. Each of these requirements form the basis
 of a _use case_.
 
 [[use-case-diagram]]
