@@ -296,7 +296,7 @@ takes place. The feasibility study explores your options and gains
 approval from stakeholders.
 * http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
 ** _Analysis_ includes a detailed study of the current system and
-clearly identifying requirements before designing a new system.
+clearly identifies requirements before designing a new system.
 * http://en.wikipedia.org/wiki/Systems_development_life_cycle#Design[Design]
 ** Once you have thoroughly defined the requirements, you can begin to
 model the new system.
