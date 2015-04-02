@@ -169,11 +169,12 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]]
 
 [quote, Wikipedia, Scope (project_management)]
-_______________________________________________________________________________________________________________________________________________________________________
+_______________________________________________________________________
 *Scope* involves _getting information_ required to start a project, and
 the _features_ the product would need to have in order to meet its
 _stakeholders requirements_.
-_______________________________________________________________________________________________________________________________________________________________________
+_______________________________________________________________________
+
 
 Put another way, _project_ scope defines the _work to be done_ whereas
 _product_ scope is concerned with the _desired features and functions_.
@@ -185,11 +186,11 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]]
 
 [quote, Wikipedia, Scope (project_management)]
-___________________________________________________________________________________________________________________________________________________
+______________________________________________________________________
 *Scope creep* is [...] the _incremental expansion_ of the scope of a
 project [...], while nevertheless _failing to adjust_ the schedule and
 budget.
-___________________________________________________________________________________________________________________________________________________
+______________________________________________________________________
 
 
 [[problem-analysis]]
