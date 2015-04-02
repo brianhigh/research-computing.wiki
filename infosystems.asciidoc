@@ -37,7 +37,7 @@ unit (CPU)], as well as its memory, called "RAM" or Random Access
 Memory, and any internal storage devices like hard disk drives (HDD) and
 solid state devices (SSD).
 
-Accessories or [peripherals(http://en.wikipedia.org/wiki/Peripheral) are
+Accessories or http://en.wikipedia.org/wiki/Peripheral[peripherals] are
 the devices you plug into the computer, mostly for input and output.
 
 http://en.wikipedia.org/wiki/Networking_hardware[Networking equipment]
@@ -152,7 +152,7 @@ system_ - _Types of information system_, http://en.wikipedia.org/wiki/Informatio
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
-Most of us are very familiar _search information systems_ like web
+Most of us are very familiar with _search information systems_ like web
 http://en.wikipedia.org/wiki/Web_search_engine[search] 
 http://en.wikipedia.org/wiki/Search_engine_%28computing%29[engines],
 such as http://en.wikipedia.org/wiki/Google_Search[Google Search], but
@@ -228,7 +228,7 @@ development life cycle (SDLC)] is the classic model. It involves lots of
 up-front planning and is risk averse.
 
 http://en.wikipedia.org/wiki/Waterfall_model[Waterfall development] is
-another and "old school" favorite, It's like the SDLC but does not offer
+another "old school" favorite, It's like the SDLC but does not offer
 any sort of feedback loop.
 
 http://en.wikipedia.org/wiki/Software_prototyping[Prototyping] is a
@@ -292,11 +292,11 @@ http://en.wikipedia.org/wiki/Systems_development_life_cycle#Phases[phases]:
 * http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_investigation[Planning]
 (http://en.wikipedia.org/wiki/Feasibility_study[feasibility study])
 ** There is a focus on careful _planning_ before any design or coding
-takes place. The feasibility study explores your options and gaining
+takes place. The feasibility study explores your options and gains
 approval from stakeholders.
 * http://en.wikipedia.org/wiki/Systems_development_life_cycle#System_analysis[Analysis]
 ** _Analysis_ includes a detailed study of the current system and
-clearly identifying requirements before designing a new system.
+clearly identifies requirements before designing a new system.
 * http://en.wikipedia.org/wiki/Systems_development_life_cycle#Design[Design]
 ** Once you have thoroughly defined the requirements, you can begin to
 model the new system.
@@ -338,7 +338,7 @@ manufactoring where after-the-fact changes are expensive or impossible.
 ==== Agile Model ====
 
 http://en.wikipedia.org/wiki/Agile_software_development[The Agile model]
-is a newer, but very popular, especially among smaller teams within
+is a newer development model that is especially popular among smaller teams within
 budding organizations. Hallmarks of this model include methods such as
 pair programming, test-driven development, and frequent product
 releases.footnote:[_Agile
@@ -349,11 +349,11 @@ BY-SA 3.0]]
 image::387px-Agile_Software_Development_methodology.jpg[caption="", title="Agile Software Development methodology - Image: VersionOne, Inc., CC BY-SA 3.0", alt="Agile Software Development methodology", link="http://commons.wikimedia.org/wiki/File:Agile_Software_Development_methodology.jpg", width=387, height=479]
 '''
 
-Smaller teams that can meet regularly, ideally face-to-face. Working in
-pairs, with one person coding and other helping "over the shoulder".
-After you identify use cases, then you write tests and then build the
-system to pass the tests. By developing an automated test and build
-system, releases can be pushed out quickly and more often.
+Agile development is characterized by smaller teams that can meet regularly, 
+ideally face-to-face, working in pairs, with one person coding and the other 
+helping "over the shoulder". After you identify use cases, then you write 
+tests and then build the system to pass the tests. By developing an automated 
+test and build system, releases can be pushed out quickly and more often.
 
 [[transparency]]
 ==== Transparency ====
@@ -387,13 +387,12 @@ http://en.wikipedia.org/wiki/Vendor_lock-in[vendor lock-in], where a
 consumer becomes dependent on the vendor, unable to switch to another
 due to the high costs and disruption.
 
-These interoperability aspects will include
+Interoperability aspects will include
 http://en.wikipedia.org/wiki/File_format[file formats],
 http://en.wikipedia.org/wiki/Communications_protocol[communications
 protocols], http://en.wikipedia.org/wiki/Information_security[security]
-and http://en.wikipedia.org/wiki/Encryption[encryption].
-
-All of those are important when you are collaborating, sharing data and
+and http://en.wikipedia.org/wiki/Encryption[encryption]. These become 
+especially important when you are collaborating, sharing data and
 files with others, who might be using different platforms.
 
 By using transparent systems, you not only increase your ease of
@@ -411,9 +410,10 @@ supports http://en.wikipedia.org/wiki/Openness[openness] in:
 * http://en.wikipedia.org/wiki/Open_content[Content]
 * http://en.wikipedia.org/wiki/Free_culture_movement[Culture]
 
-We have provided links to several popular movements which are working to
-increase openness and transparency in various aspects of society. You
-are encouraged to spend some time learning about these trends.
+We have provided links (in the list above) to several popular movements 
+which are working to increase openness and transparency in various 
+aspects of society. You are encouraged to spend some time learning about 
+these trends.
 
 So, if you want the benefits of openness in your work and more freedom
 to make changes, consider building your information infrastructure with
@@ -460,7 +460,7 @@ toward improving it, we thank _you_ for contributing!
 === Wrap-Up ===
 
 We hope that this brief overview of Information Systems has given you a
-more clear picture of the what they are and how they are built.
+more clear picture of what they are and how they are built.
 
 For more information, please read the related sections in the
 https://github.com/brianhigh/computing-basics/wiki[Computing Basics

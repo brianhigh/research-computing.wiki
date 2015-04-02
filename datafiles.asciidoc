@@ -183,34 +183,36 @@ file formats.
 [[character-encodings]]
 === Character Encodings ===
 
-We will now take a closer look at the most popular character encodings 
-for text files.
+We will now take a closer look at the most popular character encoding standards  
+for text files: ASCII, Extended ASCII, and Unicode.
 
-* http://en.wikipedia.org/wiki/ASCII[ASCII] (7-bit): The best-known standard for text.
-* http://en.wikipedia.org/wiki/Extended_ASCII[Extended ASCII] (8-bit): The extra bit allows for a few more special symbols.
-* http://en.wikipedia.org/wiki/Unicode[Unicode] (1-4 bytes): The current standard.
-* Note: 8 http://en.wikipedia.org/wiki/Bit[bits] per
-http://en.wikipedia.org/wiki/Byte[byte]
+ASCII was the primary standard text file encoding for many years. ASCII was then
+extended to include more characters, giving us "Extended ASCII". Lately, in the
+last couple of decades, Unicode has become dominant because it allows for
+thousands of characters (because it uses more bytes). Whereas ASCII was
+originally a seven bit encoding system, Extended ASCII just adds one more bit
+(to make a complete eight bit "byte"), and Uncode uses up to four bytes.
 
 [[ascii]]
 ==== ASCII ====
 
-Some key points to know about ASCII are:
-
-* "American Standard Code for Information Interchange"footnote:[_ASCII_, http://en.wikipedia.org/wiki/ASCII[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
-* http://en.wikipedia.org/wiki/ASCII[ASCII] standard first published in
-1963
-* Current version of US ASCII is
-http://en.wikipedia.org/wiki/American_National_Standards_Institute[ANSI]
-X3.4-1986
-* ASCII was internationalized as
-http://en.wikipedia.org/wiki/ISO/IEC_646[ISO 646:1983]
-* 7-bit character set with 128 characters (2^7 = 128)
+The http://en.wikipedia.org/wiki/ASCII[ASCII] ("American Standard Code for
+Information Interchange"footnote:[_ASCII_,
+http://en.wikipedia.org/wiki/ASCII[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]) standard was published a long time ago in 1963 and the current
+version is from 1986
+(http://en.wikipedia.org/wiki/American_National_Standards_Institute[ANSI]
+X3.4-1986). It was internationalized in 1983
+(http://en.wikipedia.org/wiki/ISO/IEC_646[ISO 646:1983]). ASCII originally used
+a seven-bit character set, so there were 128 characters (which is two to the
+seventh power).
 
 [[ascii-table]]
 ==== ASCII Table ====
 
-The `ascii` command prints all 128 ASCII characters.
+Often we will refer to an ASCII table. There is a command that you can use to
+generate one. The `ascii` command prints all 128 ASCII characters. 
 
 -------
 $ ascii
@@ -258,8 +260,9 @@ bits in our encoding standard, which we will look into next.
 
 ==== Extended ASCII ====
 
-- http://en.wikipedia.org/wiki/ISO/IEC_8859-1[ISO-8859-1] is an 8-bit extension with 191 characters
-- ISO-8859-1 ("ISO Latin 1") was first published in 1987
+Extended ASCII, first published as the
+http://en.wikipedia.org/wiki/ISO/IEC_8859-1[ISO-8859-1] ("ISO Latin 1") standard
+in 1987, adds another bit to ASCII, allowing for 191 characters.
 
 [[img-iso8851-1]]
 image::iso8859-1.gif[caption="", title="ISO-8859-1 (Latin1) - Image: Roman Czyborra", alt="ISO-8859-1", link="http://czyborra.com/charsets/iso8859.html", width="401", height="151"]
@@ -267,8 +270,16 @@ image::iso8859-1.gif[caption="", title="ISO-8859-1 (Latin1) - Image: Roman Czybo
 
 ===== Windows Latin 1 (Windows-1252) =====
 
-- ISO-8859-1 was extended to http://en.wikipedia.org/wiki/Windows-1252[Windows-1252]
-- Windows-1252 is sometimes (incorrectly) called "ANSI"footnote:[_Windows-1252_, http://en.wikipedia.org/wiki/Windows-1252[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]
+Extended ASCII (ISO-8859-1) was extended even further to
+http://en.wikipedia.org/wiki/Windows-1252[Windows-1252], sometimes (incorrectly)
+called "ANSI"footnote:[_Windows-1252_,
+http://en.wikipedia.org/wiki/Windows-1252[Wikipedia],
+http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
+
+Here is a listing of the Windows-1252 character set. You will set that there are
+extra characters at the bottom that we did not have in the original ASCII
+character set.
 
 [[img-windows-1252]]
 image::cp1252.gif[caption="", title="Windows-1252 (WinLatin1) - Image: Roman Czyborra", alt="Windows-1252", link="http://czyborra.com/charsets/codepages.html", width="300", height="150"]
@@ -463,12 +474,19 @@ codes such as [Alt]946 for &beta; (beta).
 
 ==== UTF-8: Encoding the Unicode Code Space ====
 
-- http://en.wikipedia.org/wiki/UTF-8[UTF-8] (1993) is a variable-length
-  8-bit character encoding
-- A UTF-8 character will use one to four 8-bit bytes
-- ASCII characters are the first 128 characters of UTF-8
-- Use of UTF-8 surpassed ASCII on the Web in Dec. 2007
-- UTF-8 is the default encoding for HTML5 and JSON
+As Unicode is an encoding _system_, it depends on various character sets, such
+as UTF-8 (and UTF-16) for practical use.
+
+http://en.wikipedia.org/wiki/UTF-8[UTF-8] (1993) is a variable-length 8-bit
+character encoding, which means that it can use one to four 8-bit bytes to
+represent each character. The first group of 128 characters in UTF-8 are the
+original 128 ASCII characters. This means that software configured to use
+Unicode will also be able to work with ASCII
+(http://en.wikipedia.org/wiki/ISO/IEC_646[ISO 646:1983]) files. 
+
+The popularity of UTF-8 has increased since it was released. As of 2007, UTF-8
+has became more dominant on the web than ASCII itself. UTF-8 is also the default
+encoding for HTML5 and JSON.
 
 [quote, Wikipedia, UTF-8]
 ____
