@@ -349,7 +349,7 @@ of a _use case_.
 The http://en.wikipedia.org/wiki/Use_case[Use Case Diagram] is a
 standard means of showing these requirements pictorially.
 
-image::research_survey_data_system.png[caption="", title="Research Survey Data System - Image: Brian High, CC0 1.0", alt="Research Survey Data System", link="https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png", width=414, height=241]
+image::research_survey_data_system.png[caption="", title="Research Survey Data System", alt="Research Survey Data System", link="https://github.com/brianhigh/data-workshop/blob/master/images/research_survey_data_system.png", width=414, height=241]
 '''
 
 Here, human _actors_ are depicted as stick figures. These are the
@@ -392,7 +392,7 @@ Relationship Diagram]. We start with the behavioral _use case_ written
 as *Artist* _performs Song_. Then, using a standard set of symbols, we
 can produce this diagram.
 
-image::320px-ERD-artist-performs-song.png[caption="", title="ERD artist performs song - Image: Bignose, Public Domain", alt="ERD artist performs song", link="http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg", width=320, height=82]
+image::320px-ERD-artist-performs-song.png[caption="", title="ERD artist performs song", alt="ERD artist performs song", link="http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg", width=320, height=82]
 '''
 
 The boxes represent _entities_ and the line connecting them is the
@@ -429,7 +429,7 @@ study.
 You will find several other real-world examples from actual public
 health research projects in that course repository.
 
-image::analysis_and_design.png[caption="", title="DFD and ERD - Image: Brian High, CC0 1.0", alt="DFD and ERD", link="https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png", width=500, height=350]
+image::analysis_and_design.png[caption="", title="DFD and ERD", alt="DFD and ERD", link="https://github.com/brianhigh/data-workshop/blob/master/images/analysis_and_design.png", width=500, height=350]
 '''
 
 [[decision-analysis]]
