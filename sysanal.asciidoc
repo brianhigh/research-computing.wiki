@@ -372,7 +372,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]] The _logical_ part means that this is an _abstract
 representation_ of the system. Therefore, the system is modeled in terms
 of abstractions such as _data flows, entities, and relationships_. We
-model how the system will satisfy function requirements such as _inputs
+model how the system will satisfy functional requirements such as _inputs
 and outputs_. To make the abstract more concrete, we make use of
 _Graphical modeling_ techniques to produce graphics such as the
 http://en.wikipedia.org/wiki/Data_flow_diagram[Data Flow Diagram (DFD)]
@@ -383,7 +383,7 @@ Relationship Diagram (ERD)].
 [[example-entity-relationship-diagram-erd]]
 ==== Example Entity Relationship Diagram (ERD) ====
 
-For example, let's consider a systems which records the playlists of
+For example, let's consider a system which records the playlists of
 musical performances at a local pub. You will want to store which artist
 performs which song. The relationship between an artist and a song can
 be shown in a simple
@@ -392,7 +392,7 @@ Relationship Diagram]. We start with the behavioral _use case_ written
 as *Artist* _performs Song_. Then, using a standard set of symbols, we
 can produce this diagram.
 
-image::320px-ERD-artist-performs-song.png[caption="", title="ERD artist performs song", alt="ERD artist performs song", link="http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg", width=320, height=82]
+image::320px-ERD-artist-performs-song.png[caption="", title="ERD: Artist performs song", alt="ERD: Artist performs song", link="http://commons.wikimedia.org/wiki/File:ERD-artist-performs-song.svg", width=320, height=82]
 '''
 
 The boxes represent _entities_ and the line connecting them is the
