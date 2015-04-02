@@ -146,7 +146,7 @@ BY-SA 3.0]] has its own series of phases. We will look at each of these
 one by one.
 
 [[img-systems-analysis-01]]
-image::systems_analysis_01.png[caption="", title="Systems Analysis Phases - Image: Brian High, CC-BY 4.0 International", alt="Systems Analysis Phases", link="https://github.com/brianhigh/research-computing/", width="264", height="422"]
+image::systems_analysis_01.png[caption="", title="Systems Analysis Phases", alt="Systems Analysis Phases", link="https://github.com/brianhigh/research-computing/", width="264", height="422"]
 '''
 
 During http://en.wikipedia.org/wiki/Scope_%28project_management%29[Scope
