@@ -103,12 +103,16 @@ then conduct a http://en.wikipedia.org/wiki/Systems_analysis[systems
 analysis].
 
 http://en.wikipedia.org/wiki/Systems_analysis[Systems analysis] will
-involve "http://en.wikipedia.org/wiki/Work_breakdown_structure[breaking
+involve ...
+
+______________________________________________________________
+http://en.wikipedia.org/wiki/Work_breakdown_structure[breaking
 down] the system in different pieces to analyze the situation,
 *analyzing project goals*, breaking down what needs to be created and
 attempting to *engage users* so that
 *http://en.wikipedia.org/wiki/Requirements_analysis[definite
-requirements]* can be defined."footnote:[_Systems development life cycle_ - _System investigation_, http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]]
+requirements]* can be defined.footnote:[_Systems development life cycle_ - _System investigation_, http://en.wikipedia.org/wiki/Systems_development_life_cycle[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC BY-SA 3.0]]]
+______________________________________________________________
 
 [[systems-analysis-definition]]
 === Systems Analysis Definition ===
