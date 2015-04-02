@@ -167,7 +167,7 @@ TV that cost $1200. You might approach the task of determining the the
 right insurance coverage by calculating something called "Single Loss
 Expectancy". SLE is calculated in the formula:
 
-image::http://upload.wikimedia.org/math/f/7/6/f76081ec21b408d1f1e1488fb335e2d7.png[SLE]
+image::sle.png[SLE]
 
 To arrive at SLE you would calculate the asset values of the Laptop and
 the TV and the so-called "exposure factor" (how much of this stuff some
@@ -225,13 +225,11 @@ risk event occurs with full impact. So, we have controls that are:
 
 [[example-controls]]
 .Example Controls
-*******************************************************
-image::dummy-camera.png[Security Camera (Dummy)]
-image::rex320.jpg[Guard Dog (Rex)]
-image::320concertina.jpg[Concertina Wire]
-image::185-electronic_lock.jpg[Electronic Keypad Lock]
-image::265biometric.jpg[Biometric Lock]
-*******************************************************
+[frame="topbot",grid="none"]
+|======================================================================
+| image:dummy-camera.png[Security Camera (Dummy)] | image:rex320.jpg[Guard Dog (Rex)] .2+^.^| image:265biometric.jpg[Biometric Lock]
+| image:320concertina.jpg[Concertina Wire] | image:185-electronic_lock.jpg[Electronic Keypad Lock]
+|======================================================================
 
 [[an-excercise-in-risk-mangement-calculation-and-control-selection]]
 ==== An excercise in Risk Mangement Calculation and Control selection ====
@@ -605,8 +603,7 @@ their public key available to a friend or the whole world while
 retaining the complementary private key that is required to crypt and
 decrypt.
 
-image:https://upload.wikimedia.org/wikipedia/commons/f/f9/Public_key_encryption.svg[Public
-Key Encryption]
+image::Public_key_encryption.svg[Public Key Encryption]
 
 PGP is a popular software that employs this public key method.
 
