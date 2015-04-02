@@ -387,13 +387,12 @@ http://en.wikipedia.org/wiki/Vendor_lock-in[vendor lock-in], where a
 consumer becomes dependent on the vendor, unable to switch to another
 due to the high costs and disruption.
 
-These interoperability aspects will include
+Interoperability aspects will include
 http://en.wikipedia.org/wiki/File_format[file formats],
 http://en.wikipedia.org/wiki/Communications_protocol[communications
 protocols], http://en.wikipedia.org/wiki/Information_security[security]
-and http://en.wikipedia.org/wiki/Encryption[encryption].
-
-All of those are important when you are collaborating, sharing data and
+and http://en.wikipedia.org/wiki/Encryption[encryption]. These become 
+especially important when you are collaborating, sharing data and
 files with others, who might be using different platforms.
 
 By using transparent systems, you not only increase your ease of
@@ -411,9 +410,10 @@ supports http://en.wikipedia.org/wiki/Openness[openness] in:
 * http://en.wikipedia.org/wiki/Open_content[Content]
 * http://en.wikipedia.org/wiki/Free_culture_movement[Culture]
 
-We have provided links to several popular movements which are working to
-increase openness and transparency in various aspects of society. You
-are encouraged to spend some time learning about these trends.
+We have provided links (in the list above) to several popular movements 
+which are working to increase openness and transparency in various 
+aspects of society. You are encouraged to spend some time learning about 
+these trends.
 
 So, if you want the benefits of openness in your work and more freedom
 to make changes, consider building your information infrastructure with
@@ -460,7 +460,7 @@ toward improving it, we thank _you_ for contributing!
 === Wrap-Up ===
 
 We hope that this brief overview of Information Systems has given you a
-more clear picture of the what they are and how they are built.
+more clear picture of what they are and how they are built.
 
 For more information, please read the related sections in the
 https://github.com/brianhigh/computing-basics/wiki[Computing Basics
