@@ -152,7 +152,7 @@ system_ - _Types of information system_, http://en.wikipedia.org/wiki/Informatio
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
-Most of us are very familiar _search information systems_ like web
+Most of us are very familiar with _search information systems_ like web
 http://en.wikipedia.org/wiki/Web_search_engine[search] 
 http://en.wikipedia.org/wiki/Search_engine_%28computing%29[engines],
 such as http://en.wikipedia.org/wiki/Google_Search[Google Search], but
