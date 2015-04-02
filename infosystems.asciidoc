@@ -37,7 +37,7 @@ unit (CPU)], as well as its memory, called "RAM" or Random Access
 Memory, and any internal storage devices like hard disk drives (HDD) and
 solid state devices (SSD).
 
-Accessories or [peripherals(http://en.wikipedia.org/wiki/Peripheral) are
+Accessories or http://en.wikipedia.org/wiki/Peripheral[peripherals] are
 the devices you plug into the computer, mostly for input and output.
 
 http://en.wikipedia.org/wiki/Networking_hardware[Networking equipment]
