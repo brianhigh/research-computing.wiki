@@ -225,10 +225,11 @@ risk event occurs with full impact. So, we have controls that are:
 
 [[example-controls]]
 .Example Controls
-[frame="topbot",grid="none"]
+[frame="topbot",grid="none",width="50%"]
 |======================================================================
-| image:dummy-camera.png[Security Camera (Dummy)] | image:rex320.jpg[Guard Dog (Rex)] .2+^.^| image:265biometric.jpg[Biometric Lock]
-| image:320concertina.jpg[Concertina Wire] | image:185-electronic_lock.jpg[Electronic Keypad Lock]
+| image:dummy-camera.png[Security Camera (Dummy)] | image:rex240.jpg[Guard Dog (Rex)] 
+| image:240concertina.jpg[Concertina Wire] .2+^.^| image:265biometric.jpg[Biometric Lock]
+| image:185-electronic_lock.jpg[Electronic Keypad Lock]
 |======================================================================
 
 [[an-excercise-in-risk-mangement-calculation-and-control-selection]]
