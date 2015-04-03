@@ -95,9 +95,9 @@ completely on this underlying binary math.
 
 [[question-0]]
 .Question
-*******************************************************************
-Would not Morse code be considered a binary communication protocol?
-*******************************************************************
+********************************************************************
+Would not Morse code be considered a digital communication protocol?
+********************************************************************
 
 [[computer-networks-whats-the-point]]
 === Computer Networks: What's the Point? ===
