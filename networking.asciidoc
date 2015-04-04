@@ -11,8 +11,8 @@ In this day and age, it is rare to use a computer without some sort of
 network connection, so learning more about the ins and outs of
 networking is essential for researchers.
 
-The intent of this 30-minute presentation is to give youa somewhat
-better undertanding of the basic underpinnings of computer networking as
+The intent of this 30-minute presentation is to give you a somewhat
+better understanding of the basic underpinnings of computer networking as
 it relates to Research and Data Management.
 
 We'll cover a number of topics including a bit of history of networking,
@@ -29,13 +29,13 @@ were called optical telegraphs.
 
 The notion of a communications network goes back some time. Think of
 smoke signals or drums and later on semaphore and telegraph systems like
-Chappe's that connected European capitals to their frontier defence
+Chappe's that connected European capitals to their frontier defense
 posts during Napoleonic times. 
 
 Fast forward a bit and you find yourself looking at the electrical
 telegraph and telephone all of which were technological improvements but
 which would be considered as "analog" technologies. Analog
-communications all suffered from problems like amiguity -- "Does that
+communications all suffered from problems like ambiguity -- "Does that
 flag mean attack or retreat?" -- and other limitations depending upon
 the technology. For example, a semaphore system might only be usable
 during periods of clear weather, and sound or smoke traveling over long
@@ -68,10 +68,10 @@ something called "packet switching".
 ==== Some Binary Basics ====
 
 The essential elements in the binary world is that only two data states
-exist - 0 and 1 - yet these can be used to describe incredibly complex
+exist -- 0 and 1 -- yet these can be used to describe incredibly complex
 information. It's importance cannot be over emphasized. However, its
 simple use of zeros and of ones can be very difficult for normal mortals
-to cope with. Consider the following number. Do yuu recognize it?
+to cope with. Consider the following number. Do you recognize it?
 
 ----
 128.95.112.1
@@ -164,7 +164,7 @@ Internet protocol both of which are featured in the suite's name and
 which govern routing on what we now call an Internet-based network. The
 suite includes under its umbrella many other protocols that support
 operations on an Internet-based network these include protocols to look
-up names you may – may recognize DNS in that role – and things like time
+up names you may -- may recognize DNS in that role -- and things like time
 synchronization handled by the protocol NTP or network time protocol.
 
 TCP/IP protocols and their changes and enhancements are embodied in
@@ -190,7 +190,7 @@ To the amusement of some, many of the key protocols begin with the term
 "Simple" when they are hardly that.
 
 Before looking any more closely at protocols it will help to back up a
-bit and look at other defining aspect of "internetworking" in the form
+bit and look at other defining aspect of "inter-networking" in the form
 of the layered model mentioned earlier and at packet switching. Let us
 look at the basics of packet switching first.
 
@@ -217,7 +217,7 @@ Now put yourself in the shoes of the publisher. Hundreds of new
 postcards have arrived from Dickens but they have come across different
 bridges and through different post offices and it's not really obvious
 what the order of these postcards are is supposed to be of whether any
-postcards might be missing. Some of the postcards are bviously damaged
+postcards might be missing. Some of the postcards are obviously damaged
 or smeared. In fact the first part card reads "A Tale of [illegible]
 Cities" and the second "it was the winter of our discontent". What is
 the publisher to make of this text?
@@ -241,12 +241,12 @@ through all five terms.
 "Hops" are mostly an indicator of how many network routing devices are
 given packet must pass through to reach its destination.
 
-"Latency" is a measure of call it lateness – delayed transmission (and
-its reception) over the network – especially over long distances.
+"Latency" is a measure of call it lateness -- delayed transmission (and
+its reception) over the network -- especially over long distances.
 
 "Congestion" is more or less a measure of just how much traffic is on
 the road so to speak. Think of daily traffic on Interstate 5 as it ebbs
-and flows and slows in response to congestion. Internetworks aren't much
+and flows and slows in response to congestion. Inter-networks aren't much
 different.
 
 "Queuing" is essentially a positive component of most networks that
@@ -273,7 +273,7 @@ of factors as these "routing metrics".
 Protocols and jargon beget more protocols and jargon. If we suggested
 that you go to 128.95.230.32 to work on RStudio, it might be hard to
 remember your intended destination. Instead, we are able to say go to
-"phage" or "phage.deohs.washington.edu. This is made possible by a
+"phage" or "phage.deohs.washington.edu". This is made possible by a
 resolution protocol system called the domain name system or DNS with
 which many of you are likely familiar.
 
@@ -286,8 +286,8 @@ its MAC address required another protocol called ARP or address
 resolution protocol. But we may be drifting into the realm of that
 protocol called TMI.
 
-[[the-layerd-tcpip-model]]
-==== The Layerd TCP/IP Model ====
+[[the-layered-tcpip-model]]
+==== The Layered TCP/IP Model ====
 
 To bring more conceptual order to this complicated set of protocols, a
 layered model is used as a reference. Take a look at this diagram. While
@@ -374,22 +374,22 @@ found.
 ===== Link Layer Technologies (Ethernet Rules!) =====
 
 At this point in the history of computer networking it could seem that
-ethernet is the only networking protocol that ever existed to supply
+Ethernet is the only networking protocol that ever existed to supply
 layer 2 networking and switching. While that is not the case, for
 practical purposes it might as well be considered so. Competing
 protocols have come but mostly gone.
 
 Ethernet has continuously evolved, from a bus-based system in the 1980s
-to ethernet utilizing twisted-pair cabling and the familiar RJ 45
+to Ethernet utilizing twisted-pair cabling and the familiar RJ 45
 connector, and can connect over a variety of copper, fiber, and
 wireless/radio media. All brought to us by another important standards
 body, the Institute of Electrical and Electronics Engineers.
 
 While not restricted to local area network technology, network speeds
-are referred to in bits per second – bps – with variations based on the
+are referred to in bits per second -- bps -- with variations based on the
 speed of the network. Probably most familiar is the term megabits
-(million bits) per second – Mbps. Speeds have progressed from 10 Mbps,
-past 100 Mbps, and now range into "gigabit" or billion bits per second –
+(million bits) per second -- Mbps. Speeds have progressed from 10 Mbps,
+past 100 Mbps, and now range into "gigabit" or billion bits per second --
 Gbps.
 
 Take note that the letter B in"bps" is expressed in lower case where a
