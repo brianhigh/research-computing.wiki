@@ -254,7 +254,7 @@ allow data packets (or cars!) To get where they are going by imposing
 certain rules of queuing and by implementing controls to enforce those
 rules. Think of the light controlled on ramps on Interstate 5. Of course
 for queuing to be effective you must have someplace for packets or cars
-to queue up like the entrance ramp off the 45th 25 N. In the network
+to queue up like the entrance ramp off of 45th street. In the network
 world devices that participate in routing traffic include queuing
 capacity by design so that packets have a better chance of reaching
 their destination expeditiously even if there is some delay involved.
@@ -274,17 +274,18 @@ Protocols and jargon beget more protocols and jargon. If we suggested
 that you go to 128.95.230.32 to work on RStudio, it might be hard to
 remember your intended destination. Instead, we are able to say go to
 "phage" or "phage.deohs.washington.edu". This is made possible by a
-resolution protocol system called the domain name system or DNS with
+resolution protocol system called the domain name system or http://en.wikipedia.org/wiki/Domain_Name_System[DNS] with
 which many of you are likely familiar.
 
 Further, resolution is required not simply to that IP address, but to an
 actual hardware device in the computer and to something called a MAC
-(media access control) address. This MAC address is something that is
-equally unfriendly to humans consisting as it does of a string of
+(media access control) address. This
+http://en.wikipedia.org/wiki/MAC_address[MAC address] is something that
+is equally unfriendly to humans consisting as it does of a string of
 hexadecimal numbers. Resolving an IP address to a specific computer and
-its MAC address required another protocol called ARP or address
+its MAC address required another protocol called http://en.wikipedia.org/wiki/Address_Resolution_Protocol[ARP] or address
 resolution protocol. But we may be drifting into the realm of that
-protocol called TMI.
+protocol called http://www.urbandictionary.com/define.php?term=TMI[TMI].
 
 [[the-layered-tcpip-model]]
 ==== The Layered TCP/IP Model ====
