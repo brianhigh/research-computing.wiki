@@ -598,14 +598,14 @@ breakers
 ==== A Public Key Encryption Diagram ====
 
 A breakthrough in cryptography led to the technology referred to a
-Publis Key Encryption. A diagram shows how users can make available
+Public Key Encryption. A diagram shows how users can make available
 their public key available to a friend or the whole world while
 retaining the complementary private key that is required to crypt and
 decrypt.
 
-image::Public_key_encryption.svg[Public Key Encryption]
+image::Public_key_encryption.png[Public Key Encryption]
 
-PGP is a popular software that employs this public key method.
+http://en.wikipedia.org/wiki/Pretty_Good_Privacy[PGP] is a popular software that employs this public key method.
 
 [[part-5-security-best-pracices]]
 === Part 5: Security Best Pracices ===
