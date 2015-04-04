@@ -10,7 +10,7 @@
 You may ask "Why should I care about information security?"
 
 To help answer that question let's try a short, meditative exercise.
-Please pause for a moment consider the following questions:
+Please pause for a moment to consider the following questions:
 
 * What information do I care about? Personal information like bank
 account numbers and credit histories? Documents you have created as part
@@ -38,8 +38,8 @@ material in 5 main areas:
 * Part 4: Encryption
 * Part 5: Security best practices
 
-[[part-1-philosphies-and-foundations]]
-=== Part 1: Philosphies and Foundations ===
+[[part-1-philosophies-and-foundations]]
+=== Part 1: Philosophies and Foundations ===
 
 [[why-security]]
 ==== Why Security? ====
@@ -50,12 +50,14 @@ people with some control issues. While I'm sure you can find some
 security enthusiasts who might be described as "control freaks", a more
 fair picture is that mature security professionals are not interested in
 control anywhere near as much as they are committed to the pursuit of
-risk management. So we see security, and Information security, not as an
-control-freak end in and of itself but rather as a means of identifying
-and dealing with risk.
+https://en.wikipedia.org/wiki/Risk_management[risk management]. So we
+see https://en.wikipedia.org/wiki/Security[security] and
+https://en.wikipedia.org/wiki/Information_security[Information
+security], not as a control-freak _end_, in and of itself, but rather as
+a _means_ of identifying and dealing with risk.
 
-You might still ask "What does security matter to me? Why should I
-care?" With luck the Welcome meditation wil make it less difficult to
+You might still ask "How does security matter to me? Why should I care?"
+With luck the introductory meditation will make it less difficult to
 identify examples of how security, or the lack of it, can have a
 profound impact on your work and career. We'll see a few examples in he
 next sections.
@@ -63,12 +65,13 @@ next sections.
 [[working-for-the-cia]]
 ==== Working for the CIA ====
 
-Information Security, often referred to as "InfoSec" uses a number of
+Information Security, often referred to as "Info-sec" uses a number of
 different frameworks to pursue its desired result. The most
-commonly-used InfoSec principles revolve around the triad "CIA",
-standing for confidentiality, integrity, and availability. There are
-more complex expressions of this concept but for our purposes will stick
-with CIA.
+commonly-used Info-sec principles revolve around the triad "CIA",
+standing for
+https://en.wikipedia.org/wiki/Information_security#Key_concepts[confidentiality,
+integrity, and availability]. There are more complex expressions of this
+concept but for our purposes will stick with CIA.
 
 Confidentiality should be really self-explanatory: only parties who
 should have access to information get it.
@@ -79,7 +82,7 @@ unplanned or unauthorized way and that your data is correct at least
 with respect to your expectation of what the data should be.
 
 Availability is a lofty term for making sure that you can get your data
-– that your data management system is built and designed in such a way
+-- that your data management system is built and designed in such a way
 that it will continue to make your data available to authorized parties
 and mitigate against threats to availability whether they be computer
 failure, network failure, a malicious exploit, or something else.
@@ -95,13 +98,13 @@ collects and stores some private health information (PHI).
 
 Possible results of a failure to assure data confidentiality should be
 obvious these days. Harm to study subjects, lawsuits against the
-sponsoring institution, disciplinary actions, loss of funding… The list
-goes on.
+sponsoring institution, disciplinary actions, loss of funding... The
+list goes on.
 
 Integrity, and a failure to maintain it, are probably easiest to think
 of with an example like a large study that spent millions of dollars,
 collected lots of data, but then discovered at some point that the data
-was more or less corrupt, incorrect, inconsistent, invalid. Possible
+was more or less corrupt, incorrect, inconsistent, and invalid. Possible
 harms? Incorrect conclusions making their way into the scientific
 literature would be one. Withdrawal of funding would be another on top
 of damage to professional reputations.
@@ -112,7 +115,7 @@ integrity if all of your study data was lost in a fire or stolen from
 your laptop in an airport lounge? How good are your backups?
 
 CIA is a mainstay of good Information Security practice, but there are
-many additional elements that form a more complete InfoSec framework.
+many additional elements that form a more complete Info-sec framework.
 
 [[part-2-risk-assessment-and-management]]
 === Part 2: Risk Assessment and Management ===
@@ -134,11 +137,11 @@ There is a quote, attributed to Frederick the Great, that posits "He who
 defends everything defends nothing". The saying is popular among some
 security professionals. Frederick was talking about war and the need to
 manage limited resources and logistics to achieve a strategic victory,
-so the application to InfoSec can get pretty strained. Still, it does
+so the application to Info-sec can get pretty strained. Still, it does
 have bearing in information security as the resources that any one
 organization can bring to bear to secure the organization are limited. A
 contrary assertion -- "He who does not defend everything defends
-nothing" -- also matters a in the InfoSec world, where the failure to
+nothing" -- also matters a in the Info-sec world, where the failure to
 secure even innocent–looking assets could lead to a much greater
 compromise of the organization's information. This is something we'll
 talk about when we cover the concept of "privilege escalation".
@@ -147,7 +150,7 @@ talk about when we cover the concept of "privilege escalation".
 ==== Allocating Resources for Information Security ====
 
 So what is one to do? How do you decide where to spend your finite,
-Limited resources and time to protect your data and information?
+limited resources and time to protect your data and information?
 
 One cornerstone of good information security practices is that of risk
 management. While it might sound rather dull, a risk management approach
@@ -301,7 +304,7 @@ One risk is that you could spend too much time on risk assessment!
 There is a danger in saying "typical" in this context, as risk profiles
 can cover a lot of different areas across different environments. A
 company located in the Swiss Alps may need to account for the risk of
-avalaches while their subsidiary in the Phillipines will need to pay
+avalanches while their subsidiary in the Philippines will need to pay
 attention to the dangers of the Monsoon season.
 
 In this day and age, however, most of the threats that we see
@@ -311,8 +314,8 @@ threats may target a range of networked computers including
 general-purpose computers along with more specialized machines such as
 those operating Web servers. Threats will also vary based on whether a
 computer system is the primary target of criminals, say a bank system or
-a large retailier, or whether the threat is intended to have a more
-general target and result, like pulling PCs into a so-called "Botnet""
+a large retailer, or whether the threat is intended to have a more
+general target and result, like pulling PCs into a so-called "Bot-net""
 or getting Web servers to serve malicious material and scripts, An
 attack against a high value target like a retailer could combine all of
 the above to execute an attack and compromise the retailer's critical
@@ -345,13 +348,13 @@ the crux of many gumshoe detective novels and is not confined to
 information security in the computing and systems sense. Think of a
 detective telling a receptionist "Your boss said I need to fix his
 telephone right away!" when really all the detective wants is to look in
-boss man's file cabinet for evidence. It is a lynchpin of man other
+boss man's file cabinet for evidence. It is a lynch pin of man other
 threats and techniques.
 
 [[threat-trojans]]
 ===== Threat: Trojans =====
 
-A Trojan (from Trogan Horse) is a exploit most commonly delivered over a
+A Trojan (from Trojan Horse) is a exploit most commonly delivered over a
 network (bit not always. USB keys have been used). The key to a Trojan
 is that it does something different than what you might be made to
 believe and it requires an action on the part of the recipient to open
@@ -390,7 +393,7 @@ from encrypted password hashes
 [[threat-escalation-of-privilege]]
 ===== Threat: Escalation of Privilege =====
 
-This is the technique, oten exploratory in nature, by which a
+This is the technique, often exploratory in nature, by which a
 perpetrator gains increased privileges on a computer system over time.
 We've made an analogy for this in a separate short feature.
 
@@ -413,7 +416,7 @@ zero-day
 ===== Threat: SQL Injection =====
 
 "Sequel" injection is an attack method aimed specifically at relational
-database systems and most often through forms on Web sites that ise a
+database systems and most often through forms on Web sites that use a
 SQL-based data story. They work when an poorly-designed/coded Web page
 or form allow an attacker to append SQL commands to a Web site URL such
 that the injected query gets processed. This is just one of a number of
@@ -423,9 +426,9 @@ Web-specific attacks, but perhaps the most common.
 ===== Threat: DoS/DDoS =====
 
 These stand for Denial of Service and Distributed Denial of Service. The
-latter has become increasingy common, whereby a large number of
+latter has become increasingly common, whereby a large number of
 computers are employed to overload another computer by sending vast
-numbers of requests to that computer over an internet.
+numbers of requests to that computer over an Internet.
 
 [[typical-controls-in-information-security]]
 ==== Typical Controls in information Security ====
@@ -457,7 +460,7 @@ and that is followed by a requirement to authenticate this
 identification. Authentication can take a number of distant different
 forms including a stored secret that is known only to you or device like
 a smart card. You are probably familiar with recent discussions about a
-move to so-called "multifactor" authentication systems in payment card
+move to so-called "multi-factor" authentication systems in payment card
 systems and ATMs where a combination of password plus physical device
 are required.
 
@@ -523,7 +526,7 @@ read it." That sounds about right.
 http://en.wikipedia.org/wiki/Cryptography[cryptography] itself goes back in some form to ancient times but "crypto"
 and encryption based on sophisticated mathematical algorithms really
 started to emerge in the 20th century. Late in that century the
-emergence of the Internet helped propel the use of ecryption and
+emergence of the Internet helped propel the use of encryption and
 standards for its use.
 
 Modern cryptography is based on so-called "keys" of differing types.
@@ -608,7 +611,7 @@ image::Public_key_encryption.png[Public Key Encryption]
 http://en.wikipedia.org/wiki/Pretty_Good_Privacy[PGP] is a popular software that employs this public key method.
 
 [[part-5-security-best-pracices]]
-=== Part 5: Security Best Pracices ===
+=== Part 5: Security Best Practices ===
 
 [[some-basic-security-tips]]
 ==== Some Basic Security Tips ====
