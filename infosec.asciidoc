@@ -505,13 +505,13 @@ same programming tasks. The version control offers great benefits even
 for an individual user, and even managing the versioning of things like
 documents or evolving data sets. Formal version control systems use a
 defined repository to store versioned data. We have implemented one here
-in the department using the software called "git"and that repository is
+in the department using the software called "git" and that repository is
 integrated with our Redmine system.
 
 * Backups
 * Snapshots
 * Archives
-* Version control
+* http://en.wikipedia.org/wiki/Revision_control[Version control]
 
 [[part-4-encryption-technologies]]
 === Part 4: Encryption Technologies ===
@@ -520,13 +520,13 @@ Wikipedia says "In cryptography, encryption is the process of encoding
 messages or information in such a way that only authorized parties can
 read it." That sounds about right.
 
-Cryptography itself goes back in some form to ancient times but "crypto"
+http://en.wikipedia.org/wiki/Cryptography[cryptography] itself goes back in some form to ancient times but "crypto"
 and encryption based on sophisticated mathematical algorithms really
 started to emerge in the 20th century. Late in that century the
 emergence of the Internet helped propel the use of ecryption and
 standards for its use.
 
-Modern cryptography is based on so-called keys of differing types.
+Modern cryptography is based on so-called "keys" of differing types.
 
 [[a-key]]
 ==== A Key ====
@@ -559,7 +559,7 @@ All keys appear to be this meaningless!
 [[main-uses-of-encryption]]
 ==== Main Uses of Encryption ====
 
-These uses genrally fall into two main classes:
+These uses generally fall into two main classes:
 
 * Encryption of data in motion - in transport "streams"
 * Encryption that is more or less file-based
@@ -570,29 +570,29 @@ These uses genrally fall into two main classes:
 [[streamsession-based]]
 ===== Stream/Session based: =====
 
-* Protocols and tools like SSH, SFTP (SSL/TLS)
-* Secure Web using SSL and represented by Lock Symbol
-* Digital Certificates mostly for Web sites but also applications
+* Protocols and tools like http://en.wikipedia.org/wiki/Secure_Shell[SSH], http://en.wikipedia.org/wiki/Secure_file_transfer_program[SFTP] (SSL/TLS)
+* Secure Web using http://en.wikipedia.org/wiki/Transport_Layer_Security[SSL] and represented by Lock Symbol
+* http://en.wikipedia.org/wiki/Public_key_certificate[Digital Certificates] mostly for Web sites but also applications
 * Negotiation
 
 [[file-based]]
 ===== File based: =====
 
-* 7-Zip
-* TrueCrypt
-* PDF
-* PGP
+* http://en.wikipedia.org/wiki/7-Zip[7-Zip]
+* http://en.wikipedia.org/wiki/TrueCrypt[TrueCrypt]
+* http://en.wikipedia.org/wiki/Portable_Document_Format[PDF]
+* http://en.wikipedia.org/wiki/Pretty_Good_Privacy[PGP]
 
 [[other-encryption-elements-and-factors]]
 ==== Other Encryption Elements and Factors ====
 
-* Codes/cyphers: the mathematics continue to evolve to defeat code
+* http://en.wikipedia.org/wiki/Code[Codes]/http://en.wikipedia.org/wiki/Cipher[cyphers]: the mathematics continue to evolve to defeat code
 breakers
 * Keys: Length is a "key" factor in strength
-* Standards include NIST standards like
-* DES
-* 3DES
-* AES
+* Standards include http://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology[NIST] standards like
+* http://en.wikipedia.org/wiki/DES[DES]
+* http://en.wikipedia.org/wiki/Triple_DES[3DES]
+* http://en.wikipedia.org/wiki/Advanced_Encryption_Standard[AES]
 
 [[a-public-key-encryption-diagram]]
 ==== A Public Key Encryption Diagram ====
@@ -621,7 +621,7 @@ PGP is a popular software that employs this public key method.
 ==== Best practices ====
 
 * Least Privilege
-* Defaul Deny-All Policies and explicit permissions
+* Default Deny-All Policies and explicit permissions
 * Characterize and understand the baseline security environment and
 leverage it. Don't reinvent and risk possibly making things more
 complicated.
