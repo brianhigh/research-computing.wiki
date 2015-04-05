@@ -9,9 +9,10 @@
 
 In this day and age, it is rare to use a computer without some sort of
 network connection, so learning more about the ins and outs of
-networking is essential for researchers.
+networking is essential for scientific researchers and other computing 
+professionals.
 
-The intent of this 30-minute presentation is to give you a somewhat
+The intent of this presentation is to give you a somewhat
 better understanding of the basic underpinnings of computer networking as
 it relates to Research and Data Management.
 
