@@ -14,7 +14,7 @@ professionals.
 
 The intent of this presentation is to give you a somewhat
 better understanding of the basic underpinnings of computer networking as
-it relates to Research and Data Management.
+it relates to Research Computing and Data Management.
 
 We'll cover a number of topics including a bit of history of networking,
 it's purpose, the evolution to contemporary computer networks, and many
