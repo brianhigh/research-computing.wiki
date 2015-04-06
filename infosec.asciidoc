@@ -228,7 +228,7 @@ risk event occurs with full impact. So, we have controls that are:
 
 [[example-controls]]
 .Example Controls
-[frame="topbot",grid="none",width="50%"]
+[frame="topbot",grid="none",width="75%"]
 |======================================================================
 | image:dummy-camera.png[Security Camera (Dummy)] | image:185-electronic_lock.jpg[Electronic Keypad Lock]
 | image:240concertina.jpg[Concertina Wire] | image:rex240.jpg[Guard Dog (Rex)] 
