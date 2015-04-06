@@ -59,15 +59,15 @@ a _means_ of identifying and dealing with risk.
 You might still ask "How does security matter to me? Why should I care?"
 With luck the introductory meditation will make it less difficult to
 identify examples of how security, or the lack of it, can have a
-profound impact on your work and career. We'll see a few examples in he
+profound impact on your work and career. We'll see a few examples in the
 next sections.
 
 [[working-for-the-cia]]
 ==== Working for the CIA ====
 
-Information Security, often referred to as "Info-sec" uses a number of
+Information Security, often referred to as "InfoSec" uses a number of
 different frameworks to pursue its desired result. The most
-commonly-used Info-sec principles revolve around the triad "CIA",
+commonly-used InfoSec principles revolve around the triad "CIA",
 standing for
 https://en.wikipedia.org/wiki/Information_security#Key_concepts[confidentiality,
 integrity, and availability]. There are more complex expressions of this
@@ -115,7 +115,7 @@ integrity if all of your study data was lost in a fire or stolen from
 your laptop in an airport lounge? How good are your backups?
 
 CIA is a mainstay of good Information Security practice, but there are
-many additional elements that form a more complete Info-sec framework.
+many additional elements that form a more complete InfoSec framework.
 
 [[part-2-risk-assessment-and-management]]
 === Part 2: Risk Assessment and Management ===
@@ -137,11 +137,11 @@ There is a quote, attributed to Frederick the Great, that posits "He who
 defends everything defends nothing". The saying is popular among some
 security professionals. Frederick was talking about war and the need to
 manage limited resources and logistics to achieve a strategic victory,
-so the application to Info-sec can get pretty strained. Still, it does
+so the application to InfoSec can get pretty strained. Still, it does
 have bearing in information security as the resources that any one
 organization can bring to bear to secure the organization are limited. A
 contrary assertion -- "He who does not defend everything defends
-nothing" -- also matters a in the Info-sec world, where the failure to
+nothing" -- also matters a in the InfoSec world, where the failure to
 secure even innocent–looking assets could lead to a much greater
 compromise of the organization's information. This is something we'll
 talk about when we cover the concept of "privilege escalation".
