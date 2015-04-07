@@ -24,9 +24,19 @@ and standards, and networking system components.
 [[networking-history]]
 === Networking History ===
 
+[[img-chappe-network]]
+image::Reseau_chappe77.png[caption="", title="Chappe Network - Image: Jeunamateur, CC BY-SA 3.0", alt="Chappe Network", link="http://commons.wikimedia.org/wiki/File:Reseau_chappe77.pngG", width="350", height="495"]
+'''
+
+
 Here's an example of an early data network that spanned the length and
 breadth of France. They year was 1792 and the Chappe system used what
 were called optical telegraphs.
+
+[[img-chappe-system]]
+image::Chappe_telegraph.png[caption="", title="Chappe System - Image: Morgan Riley, Public Domain", alt="Chappe System", link="http://commons.wikimedia.org/wiki/File:Rees%27s_Cyclopaedia_Chappe_telegraph.png", width="400", height="264"]
+'''
+
 
 The notion of a communications network goes back some time. Think of
 smoke signals or drums and later on semaphore and telegraph systems like
@@ -51,6 +61,10 @@ limitations of analog technology. While a tin can telephone is a far cry
 from the extensive telephone networks that followed, this 1943
 switchboard photo depicts a system using the same fundamental
 technology.
+
+[[img-telephone-switchboard]]
+image::Telephone_Switchboard.jpg[caption="", title="Bell Switchboard - Image: The U.S. National Archives", alt="Bell Switchboard", link="http://commons.wikimedia.org/wiki/File:Photograph_of_Women_Working_at_a_Bell_System_Telephone_Switchboard_%283660047829%29.jpg", width="400", height="328"]
+'''
 
 [[enter-binary]]
 ==== Enter Binary ====
@@ -227,7 +241,11 @@ These issues are all something that packet switched networking must
 address. Routing, address resolution, sequencing, and checking for
 completeness.
 
-This first diagram is a very simple example of network routing that
+[[img-packetswitching]]
+image::packetswitching.png[caption="", title="Routing example - Image: Pluke, CC0 1.0 Public Domain", alt="Routing example", link="http://commons.wikimedia.org/wiki/File:CPT-internet-packetswitching-reroute.svg", width="400", height="269"]
+'''
+
+This diagram is a very simple example of network routing that
 simply shows how traffic may choose another path through the network in
 the event a device along the path has failed. The protocols that we will
 talk about a little later are essential to making sure that, regardless
@@ -309,6 +327,10 @@ have using a networked computer. More on that later.
 [[data-flow-of-the-layered-tcpip-model]]
 ===== Data Flow of the Layered TCP/IP Model =====
 
+[[img-tcpip-model]]
+image::ip_suite.png[caption="", title="TCP/IP Model - Image: renepick/Rob-nowman, CC BY-SA 3.0", alt="TCP/IP Model", link="http://commons.wikimedia.org/wiki/File:Data_Flow_of_the_Internet_Protocol_Suite.PNG", width="500", height="169"]
+'''
+
 Let's look the flow of data through the layer TCP/IP model. You can see
 that data originates in the highest level of the model, the application
 layer and is handed off to the transport layer then next to the Internet
@@ -332,6 +354,10 @@ data network.
 Using our Charles Dickens example, it would be as if Dickens ran out of
 postcards but discovered a cache of envelopes. Think of encapsulation as
 a layer of envelopes around chapters of his long tale.
+
+[[img-tcpip-encapsulation]]
+image::tcp-ip.png[caption="", title="TCP/IP Encapsulation - Image: Cburnett/Kbrose, CC BY-SA 3.0", alt="TCP/IP Encapsulation", link="http://commons.wikimedia.org/wiki/File:UDP_encapsulation.svg", width="320", height="200"]
+'''
 
 This diagram also offers a very clear depiction of the protocols
 associated with each layer.
@@ -372,8 +398,16 @@ found.
 * Mesh Star and Tree arguably more common in this era
 * Complex networks can combine elements of multiple topologies.
 
+[[img-network-topologies]]
+image::NetworkTopologies.png[caption="", title="Topologies - Image: Malyszkz, Public Domain", alt="Topologies", link="http://commons.wikimedia.org/wiki/File:NetworkTopologies.svg", width="508", height="249"]
+'''
+
 [[link-layer-technologies-ethernet-rules]]
 ===== Link Layer Technologies (Ethernet Rules!) =====
+
+[[img-10base2]]
+image::10base2_t-piece.png[caption="", title="10Base2 - Image: Dflock/Zcrayfish, Public Domain", alt="10Base2", link="http://commons.wikimedia.org/wiki/File:10base2_t-piece.png", width="250", height="156"]
+'''
 
 At this point in the history of computer networking it could seem that
 Ethernet is the only networking protocol that ever existed to supply
@@ -381,11 +415,19 @@ layer 2 networking and switching. While that is not the case, for
 practical purposes it might as well be considered so. Competing
 protocols have come but mostly gone.
 
+[[img-rj45-plug]]
+image::CAT5e-RJ45.jpg[caption="", title="RJ-45 plug - Image: Justin, CC BY 2.0", alt="RJ-45 plug", link="http://commons.wikimedia.org/wiki/File:CAT5e-RJ45.jpg", width="299", height="240"]
+'''
+
 Ethernet has continuously evolved, from a bus-based system in the 1980s
-to Ethernet utilizing twisted-pair cabling and the familiar RJ 45
+to Ethernet utilizing twisted-pair cabling and the familiar RJ45
 connector, and can connect over a variety of copper, fiber, and
 wireless/radio media. All brought to us by another important standards
 body, the Institute of Electrical and Electronics Engineers.
+
+[[img-copper-fiber]]
+image::copper-fiber.jpg[caption="", title="copper and fiber - Image: © BrokenSphere / Wikimedia Commons, CC BY 3.0", alt="copper and fiber", link="http://commons.wikimedia.org/wiki/File:Panduit_Pan-Net_Cable_Management_System_bottom_rear.JPG", width="320", height="240"]
+'''
 
 While not restricted to local area network technology, network speeds
 are referred to in bits per second -- bps -- with variations based on the
@@ -414,6 +456,10 @@ LAN while the latter is intended to provide routing services for a WAN.
 
 Another device with which you are probably familiar is a wireless access
 point.
+
+[[img-switch]]
+image::switch.jpg[caption="", title="Switch - Image: ProjectManhattan, CC BY-SA 3.0", alt="Switch", link="http://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg", width="320", height="180"]
+'''
 
 By design these newer devices may combine functions and be hard to
 distinguish solely by appearance or size.
