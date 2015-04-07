@@ -395,7 +395,7 @@ Internet can be considered the biggest example going of a mesh network.
 Closer to home, a star topology is more likely to be found on a local
 area network (LAN).
 
-* Mesh, Star, and Tree arguably more common in this era
+* Mesh, Star, and Tree are arguably more common in this era
 * Complex networks can combine elements of multiple topologies.
 
 [[img-network-topologies]]
