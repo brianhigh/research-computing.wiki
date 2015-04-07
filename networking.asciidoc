@@ -390,12 +390,12 @@ Is the UW network a WAN?footnote:[http://en.wikipedia.org/wiki/Wide_area_network
 ==== Network Topologies ====
 
 Network equipment can be organized in different so-called topologies.
-Common examples include mesh hub and spoke, and bus. The Internet can be
-considered the biggest example going of a mesh network. Closer to home
-and on a LAN a hub and spoke, or star, topology is more likely to be
-found.
+Common examples include mesh, hub and spoke (star), and bus. The
+Internet can be considered the biggest example going of a mesh network.
+Closer to home, a star topology is more likely to be found on a local
+area network (LAN).
 
-* Mesh Star and Tree arguably more common in this era
+* Mesh, Star, and Tree arguably more common in this era
 * Complex networks can combine elements of multiple topologies.
 
 [[img-network-topologies]]
