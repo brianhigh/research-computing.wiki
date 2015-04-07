@@ -356,7 +356,7 @@ postcards but discovered a cache of envelopes. Think of encapsulation as
 a layer of envelopes around chapters of his long tale.
 
 [[img-tcpip-encapsulation]]
-image::tcp-ip.png[caption="", title="TCP/IP Encapsulation - Image: Cburnett/Kbrose, CC BY-SA 3.0", alt="TCP/IP Encapsulation", link="http://commons.wikimedia.org/wiki/File:UDP_encapsulation.svg", width="320", height="200"]
+image::tcp-ip.png[caption="", title="TCP/IP UDP Encapsulation - Image: Cburnett/Kbrose, CC BY-SA 3.0", alt="TCP/IP UDP Encapsulation", link="http://commons.wikimedia.org/wiki/File:UDP_encapsulation.svg", width="320", height="200"]
 '''
 
 This diagram also offers a very clear depiction of the protocols
