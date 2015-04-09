@@ -845,9 +845,10 @@ the difference between the two types of headers.
 Unfortunately, the fourth line, which is the "Phred quality" line,
 contains a quality-character for each nucleotide listed in the second
 line. A variety of alphanumeric and punctuation characters are used for
-Phred quality codes. This could lead to parsing problems. What if a
-particular quality line starts with a "+" or an "@"? A parsing program
-might assume this is a header line and run into trouble.
+Phred quality codes.footnote:[See http://en.wikipedia.org/wiki/FASTQ_format#Encoding[FASTQ format encoding, Wikipedia]] 
+This could lead to parsing problems, especially with fragmented (incomplete) records. 
+What if a particular quality line starts with a "+" or an "@"? A parsing 
+program might assume this is a header line and attempt to read it as a new record.
 
 Are these multi-line text files structured, semi-structured, or
 unstructured? As before, there is no explicit information in the file
@@ -941,8 +942,11 @@ measurements in taxonomic problems. _Annals of Eugenics_, 7, Part II,
 179–188.]
 '''
 
-The "long" layout is arguably tidier if you consider the "species" or
-the "part" of a flower as an observation rather than as a variable. 
+The "long" layout is arguably tidier if you consider the "species" such as _versicolor_ or
+the "part" of a flower such as _Sepal_ as observations rather than as a variables. But in 
+many cases, both wide and long formats are fine if they make sense and suit your analytical 
+needs. The main idea is that you want to spend a little time tidying data so that you 
+don't waste a lot of time trying to analyze untidy data.
 
 [[why-does-tidiness-matter]]
 === Why does tidiness matter? ===
