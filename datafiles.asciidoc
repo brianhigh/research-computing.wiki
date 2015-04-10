@@ -1,5 +1,5 @@
 
-
+:imagesdir: images
 
 [[data-files]]
 == Data Files ==
@@ -24,7 +24,7 @@ _binary_ and _plain text_.
 If a file is binary, the file just contains "zeros and ones". While this
 is technically true of _any_ digital file stored within a binary
 computer system, the contents of a binary file will not necessarily
-conform to any standard
+conform to any _standard_
 http://en.wikipedia.org/wiki/Character_encoding[character encoding]
 system. The binary format may be highly efficient for storage or
 processing, but is essentially _opaque_, in that by simply looking at a
@@ -33,7 +33,7 @@ to read it.footnote:[Actually, byte sequences called
 http://en.wikipedia.org/wiki/File_format#Magic_number[magic numbers] or
 http://en.wikipedia.org/wiki/List_of_file_signatures[file signatures]
 may be used to identify file formats, but their use is not completely
-standardised or universal.] Examples of binary files are database files,
+standardized or universal.] Examples of binary files are database files,
 most multimedia files, and compressed files (such as `zip` files).
 
 Plain text files, on the other hand, are composed of _characters_.
@@ -42,7 +42,7 @@ http://en.wikipedia.org/wiki/Unicode[Unicode] characters represented by
 one or more bytes, where a byte is (generally) 8 bits. A bit can be
 considered either _zero_ (off) or _one_ (on). Plain text file 
 formats are usually open and standard. Examples are web pages
-(http://en.wikipedia.org/wiki/HTML[HTML]) as well as
+(http://en.wikipedia.org/wiki/HTML[HTML]), 
 http://en.wikipedia.org/wiki/XML[XML], and
 http://en.wikipedia.org/wiki/Comma-separated_values[CSV] (comma
 separated value) data files.
@@ -58,15 +58,16 @@ http://en.wikipedia.org/wiki/Filename_extension[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
-Examples of binary filename extensions for images are `.png` and `.jpeg`. To
-launch "executable" programs on Windows systems you will often launch an
-.exe file. The `.dmg` ("disk image") filename extension is used on OS X.
-Common extensions for binary data files are `.xls` and `.sas7bdat`.
+Examples of binary filename extensions for images are `.png` and
+`.jpeg`. To launch "executable" programs on Windows systems you will
+often launch an `.exe` file. The `.dmg` ("disk image") filename
+extension is used on OS X. Common extensions for binary data files are
+`.xls` and `.sas7bdat`.
 
-Plain text file formats for data files include `.csv`, `.tsv`, `.txt`, `.xml`,
-and `.json`, among others. Program source code is usually stored in plain
-text files, with extensions such as `.R`, `.py`, `.pl`, `.c`, `.sh`, `.bat`, and
-`.do`. 
+Plain text file formats for data files include `.csv`, `.tsv`, `.txt`,
+`.xml`, and `.json`, among others. Program source code is usually stored
+in plain text files, with extensions such as `.R`, `.py`, `.pl`, `.c`,
+`.sh`, `.bat`, and `.do`. 
 
 The extension is used to determine which "default application" should
 open it. Within the operating system, the extention is mapped to default
@@ -91,7 +92,7 @@ system with digits 0-F:
 -------
 
 Whereas binary has two possibilities, 0 and 1, hexadecimal has 16, 
-including the ten decimal digits plus the letters a-f.
+including the ten decimal digits plus the letters A-F.
 
 Let's "dump" files in "hex" with
 http://en.wikipedia.org/wiki/Hex_dump[hexdump]&hellip;
@@ -130,20 +131,20 @@ equivalent (in "ASCII") of those character numbers.
 
 We can see that this is an "XML" document with a version number, and the
 character encoding is shown as "UTF-8". The document type ("DOCTYPE") is
-"svg". All of this is contained in XML tags, similar is structure to
+"svg". All of this is contained in XML tags, similar in structure to
 HTML (the language of most web pages). The hexadecimal numbers correlate
 to the ASCII characters because the first 128 characters of the UTF-8
-encoding scheme are the same as the ASCII character set. We go into more
-detail on this matter later in this chapter.
+encoding scheme are the same as the ASCII character set. (We go into more
+detail on this matter later in this module.)
 
 Even if the file was not a text file, and the ASCII printout looked like 
 random characters, we would still be able to look at the hexadecimal 
-dump to lear about the file.
+dump to learn about the file.
 
 For example, here is the
 http://en.wikipedia.org/wiki/Portable_Network_Graphics[PNG] (binary)
 version of that same image. We will use the same syntax with hexdump, 
-bit look inside the `pie.png` file.
+but look inside the `pie.png` file.
 
 -------
 $ hexdump -C -n 64 pie.png
@@ -164,6 +165,7 @@ characters, but all other ASCII characters appear random (meaningless).
 Dots are shown for "non-printing" characters. Since the file is binary,
 and not encoded as characters, the ASCII which has been interpreted by
 `hexdump` is not very useful for learning anything more about the image.
+(As the file is not ASCII encoded, the ASCII interpretation is invalid.) 
 We will just have to open the image in a graphics viewer to see what it
 is. Although both image files would display the same, you can see that 
 there is a big difference between the contents of plain text and binary 
@@ -172,15 +174,16 @@ file formats.
 [[character-encodings]]
 === Character Encodings ===
 
-We will now take a closer look at the most popular character encoding standards  
-for text files: ASCII, Extended ASCII, and Unicode.
+We will now take a closer look at the most popular character encoding
+standards for text files: ASCII, Extended ASCII, and Unicode.
 
-ASCII was the primary standard text file encoding for many years. ASCII was then
-extended to include more characters, giving us "Extended ASCII". Lately, in the
-last couple of decades, Unicode has become dominant because it allows for
-thousands of characters (because it uses more bytes). Whereas ASCII was
-originally a seven bit encoding system, Extended ASCII just adds one more bit
-(to make a complete eight bit "byte"), and Uncode uses up to four bytes.
+ASCII was the primary standard text file encoding for many years. ASCII
+was then extended to include more characters, giving us "Extended
+ASCII". Lately, in the last couple of decades, Unicode has become
+dominant because it allows for thousands of characters (because it uses
+more bytes). Whereas ASCII was originally a seven bit encoding system,
+Extended ASCII just adds one more bit (to make a complete eight bit
+"byte"), and Uncode uses up to four bytes.
 
 [[ascii]]
 ==== ASCII ====
@@ -200,8 +203,9 @@ seventh power).
 [[ascii-table]]
 ==== ASCII Table ====
 
-Often we will refer to an ASCII table. There is a command that you can use to
-generate one. The `ascii` command prints all 128 ASCII characters. 
+Often we will refer to an ASCII table. There is a command that you can
+use to generate one. The `ascii` command prints all 128 ASCII
+characters. 
 
 -------
 $ ascii
@@ -242,7 +246,7 @@ with 2-3 letter codes describing the character. The 33rd character is
 the "Space" so nothing is shown. All other characters are symbols which
 appear on the standard http://en.wikipedia.org/wiki/Keyboard_layout[US
 keyboard]. The punctuation characters and decimal digits are followed by
-capital letters, more puntuation, lower-case letters, more punctuation,
+capital letters, more punctuation, lower-case letters, more punctuation,
 and finally ending with "DEL" (Delete), the 128th character (numbered 
 127, or 7F in hexadecimal). To have more characters, we would need more 
 bits in our encoding standard, which we will look into next.
@@ -266,7 +270,7 @@ http://en.wikipedia.org/wiki/Windows-1252[Wikipedia],
 http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
 BY-SA 3.0]]
 
-Here is a listing of the Windows-1252 character set. You will set that there are
+Here is a listing of the Windows-1252 character set. You will see that there are
 extra characters at the bottom that we did not have in the original ASCII
 character set.
 
@@ -536,7 +540,7 @@ formats.
 A structured data formal is a rigorous design like you would have in a
 relational database. Semi-structed is self-describing and can be
 automatically validated using software. It is validated through markup
-or key-value pairs. Examples of semui-structured file formats are XML
+or key-value pairs. Examples of semi-structured file formats are XML
 and JSON. By having this self-describing format, programs can be run
 which can validate the document and make sure that it's in the proper
 format. Unstructured documents include the majority of documents that
@@ -577,7 +581,7 @@ There are delimiters (commas) separating the fields and there is a
 header line at the top "describing" the values in each column, (much
 like key-value pairs). So, since this seems sort of like a database
 table (structured) or at least similar to a JSON file (semi-structured)
-you might not think it is unstructured. But the structure is _implied_,
+you might _not_ think it is _unstructured_. But the structure is _implied_,
 not _explicit_. The document does not tell you that it is in any
 particular format. You are _assuming_ this format based on the filename
 suffix (extension) of .csv, the prevalence of a lot of commas, or the
@@ -631,7 +635,7 @@ are encoded in these tags.
 * http://en.wikipedia.org/wiki/JSON[JavaScript Object Notation]
 * Open format (ISO and ECMA standards)
 * Human-readable text
-* For transmiting data objects
+* For transmitting data objects
 * Attribute–value pairs
 * Often used in
 http://en.wikipedia.org/wiki/Ajax_%28programming%29[Ajax] web
@@ -642,7 +646,7 @@ open format and standard recognized by two standards bodies (ISO and
 ECMA). Like XML, is is human-readable because it is plain-text, (though
 some may find it more readable than XML). It is used for transmitting
 data objects, meaning sending data structures between programs. It is
-orgranized into a nesting structure of attribute:value (key-value)
+organized into a nested structure of attribute:value (key-value)
 pairs. It is often used in Ajax web applications for transmitting data
 back and forth between the clients (web browsers or locally-installed
 "apps") and the server (server-hosted web application).  
@@ -684,14 +688,14 @@ attribute has it's value enclosed in braces and contains a list of
 attribute:value pairs. The "phoneNumbers" attribute has a value which is
 an array of lists of attribute:value pairs. The "children" attribute's
 value is an empty array and the value for the "spouse" attribute is
-"null" which means "no value". So inead of having tags to enclose data
+"null" which means "no value". So instead of having tags to enclose data
 values, we have a braces, brackets, and attribute names to provide
 a nested structure and describe the data values. 
 
 [[delimited-text-files]]
 === Delimited Text Files ===
 
-Files formated with
+Files formatted with
 http://en.wikipedia.org/wiki/Delimiter-separated_values[delimiter
 separated values] use:
 
@@ -707,17 +711,18 @@ however, is that the pipe symbol is the least likely to be found in most
 typical data values. Unlike the tab, the pipe (|) and comma (,) are
 visible to the eye. 
 
-Taking the example of a CSV, since commas are often found in data values, there
-needs to be a way to differentate the comma as the delimter in a CSV
-file and the comma present merely as data. This is done by "escaping" --
-adding more characters to indicate the special treatment. In a CSV, this
-is often called "comma-quote-delimited". But what happens when the
-escape character also needs to be escaped? Now you can see why using a
-tab or pipe makes the job a lot simpler, because there is far less need
-for adding escape characters. As you might imagine, the addition and
-parsing of these characters is more complicated and thus more prone to
-error (bugs). For this reason, a TSV may be a better choice than a CSV
-in many situations. Many data-import functions assume TSV by default.
+Taking the example of a CSV, since commas are often found in data
+values, there needs to be a way to differentate the comma as the
+delimter in a CSV file and the comma present merely as data. This is
+done by "escaping" -- adding more characters to indicate the special
+treatment. In a CSV, this is often called "comma-quote-delimited". But
+what happens when the escape character also needs to be escaped? Now you
+can see why using a tab or pipe makes the job a lot simpler, because
+there is far less need for adding escape characters. As you might
+imagine, the addition and parsing of these characters is more
+complicated and thus more prone to error (bugs). For this reason, a TSV
+may be a better choice than a CSV in many situations. Many data-import
+functions assume TSV by default.
 
 The records (rows) are separated by
 http://en.wikipedia.org/wiki/Newline[line-ending] characters (newlines):
@@ -852,26 +857,27 @@ implied structure, or "structure by convention".
 
 Regardless, unstructured files are still very useful and are usually
 structured enough to serve their purpose. The only reason we have been
-drawing these distinctions about structure have been to help us
+drawing these distinctions about structure has been to help us
 categorize and evaluate the various alternatives -- to appreciate the
-tradeoffs. 
+tradeoffs and provide clues as to possible processing strategies. 
 
 [[data-file-layout-tidy-data]]
 === Data File Layout: Tidy Data ===
 
 Now that we have an understanding of the types of file formats, we will
-discuss a little of what _do_ with data. In particular, we will see that
-following a few simple guidelines of layout can help immensely when it
-comes time for data analysis.
+discuss a little of what to _do_ with data. In particular, we will see that
+following a few simple _layout_ guidelines can help immensely when it
+comes time for data analysis later on.
 
-Whether your data comes from an XML, CSV, or other data file, you can
+Whether your data comes from an XML, CSV, or other file format, you can
 hopefully view it as a single table of columns and rows, with a single
 value in each "cell" (row-column intersection). If so, that should be
 fairly tidy.
 
 ==== A Table of Columns and Rows ====
 
-Structure each data file as a single table of "columns and rows" &hellip;
+We want to structure each data file as a single table of "columns and
+rows" &hellip;
 
 .A table of columns and rows
 [width="50%", cols=",,",options="header",]
@@ -912,20 +918,20 @@ Is this
 spreadsheetfootnote:[http://www.who.int/healthinfo/statistics/bodgbddeathdalyestimates.xls[WHO]]
 _tidy data_ or not? Why or why not?
 
-We have what looks like columns and rows, but you might notice
-that there are several rows of headers at the top (with levels and
+image:spreadsheet.jpg[spreadsheet]
+
+We have what looks like columns and rows, but you might notice that
+there are apparently several rows of headers at the top (with levels and
 sublevels) and a nested hierarchy of "causes" on the left (listed in
 outline form). It would be confusing to import this table into data
 analysis software that did not know how to interpret those various
 levels. 
 
-There is also color-coding for various columns an rows, which we presume
+There is also color-coding for various columns and rows, which we presume
 must carry some additional meaning, but which might easily be lost upon
 import into our preferred software application. 
 
 How would you go about tidying this dataset?
-
-image:spreadsheet.jpg[spreadsheet]
 
 [[wide-and-long-which-table-is-tidier]]
 === Wide and Long: Which Table is Tidier? ===
@@ -969,11 +975,12 @@ measurements in taxonomic problems. _Annals of Eugenics_, 7, Part II,
 179–188.]
 '''
 
-The "long" layout may be tidier if you consider the "species" such as _versicolor_ or
-the "part" of a flower such as _Sepal_ as observations rather than as a variables. But in 
-many cases, both wide and long formats are fine if they make sense and suit your analytical 
-needs. The main idea is that you want to spend a little time tidying data so that you 
-don't waste a lot of time trying to analyze untidy data.
+The "long" layout may be tidier if you consider the "species" such as
+_versicolor_ or the "part" of a flower such as _Sepal_ as observations
+rather than as a variables. But in many cases, both wide and long
+formats are fine if they make sense and suit your analytical needs. The
+main idea is that you want to spend a little time tidying data so that
+you don't waste a lot of time trying to analyze untidy data.
 
 [[why-does-tidiness-matter]]
 === Why does tidiness matter? ===
