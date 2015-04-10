@@ -4,28 +4,16 @@
 [[data-files]]
 == Data Files ==
 
-[[data-files-overview]]
-=== Data Files Overview ===
+=== Learning Objectives ===
 
-* Data File Types: http://en.wikipedia.org/wiki/Binary_file[Binary] vs.
-http://en.wikipedia.org/wiki/Plain_text[plain text]
-* http://en.wikipedia.org/wiki/Filename_extension[Filename extensions]
-and http://en.wikipedia.org/wiki/File_association[File type
-associations]
-* http://en.wikipedia.org/wiki/ASCII[ASCII],
-http://en.wikipedia.org/wiki/Unicode[Unicode], and
-http://en.wikipedia.org/wiki/UTF-8[UTF-8]
-* http://en.wikipedia.org/wiki/Data_model[Structured],
-http://en.wikipedia.org/wiki/Semi-structured_data[Semi-structured], and
-http://en.wikipedia.org/wiki/Unstructured_data[Unstructured] data
-* http://en.wikipedia.org/wiki/XML[XML] and
-http://en.wikipedia.org/wiki/JSON[JSON]
-* http://en.wikipedia.org/wiki/Delimiter-separated_values[Delimited] and
-http://en.wikipedia.org/wiki/FASTA_format[Multi-Line] file formats
-* http://blog.rstudio.org/2014/07/22/introducing-tidyr/[Data file
-layout] and
-http://cran.r-project.org/web/packages/tidyr/vignettes/tidy-data.html[Tidy
-Data]
+This module will help you:
+
+* Understand the difference between various file types.
+* Learn how to name files to facilitate opening in suitable software.
+* Understand common character encoding standards and how to work with them.
+* Learn how to characterize a document's structure to identify processing strategies.
+* Become familiar with common data file formats and their advantages and disadvantages.
+* Understand the importance of good table layout and how to achieve it.
 
 [[data-file-types-binary-vs-plain-text]]
 === Data File Types: Binary vs. Plain Text ===
@@ -34,18 +22,19 @@ There are essentially two main categories of digital file types,
 _binary_ and _plain text_. 
 
 If a file is binary, the file just contains "zeros and ones". While this
-is technically true of any digital file stored within a binary computer
-system, the contents of a binary file does not conform to any standard
+is technically true of _any_ digital file stored within a binary
+computer system, the contents of a binary file will not necessarily
+conform to any standard
 http://en.wikipedia.org/wiki/Character_encoding[character encoding]
-system. The format may be highly efficient for storage or processing,
-but is essentially _opaque_, in that by simply looking at a binary
-file's contents, you can't really know what the format is or how to read
-it.footnote:[Actually, byte sequences called
+system. The binary format may be highly efficient for storage or
+processing, but is essentially _opaque_, in that by simply looking at a
+binary file's contents, you can't really know what the format is or how
+to read it.footnote:[Actually, byte sequences called
 http://en.wikipedia.org/wiki/File_format#Magic_number[magic numbers] or
 http://en.wikipedia.org/wiki/List_of_file_signatures[file signatures]
 may be used to identify file formats, but their use is not completely
 standardised or universal.] Examples of binary files are database files,
-multimedia files, and compressed files (such as `zip` files).
+most multimedia files, and compressed files (such as `zip` files).
 
 Plain text files, on the other hand, are composed of _characters_.
 Typically they are http://en.wikipedia.org/wiki/ASCII[ASCII] or
@@ -286,6 +275,9 @@ image::cp1252.gif[caption="", title="Windows-1252 (WinLatin1) - Image: Roman Czy
 '''
 
 ==== Why Character Encoding Matters ====
+
+[[img-mojibake-in-email-reply]]
+image::mojibake_in_email.png[caption="", title="Mojibake in email reply", alt="Mojibake in email reply", link="https://github.com/brianhigh/research-computing", width="235", height="47"]
 
 If a file is created using one character encoding, but is viewed using 
 another, the characters are likely to display incorrectly. The resulting 
@@ -853,7 +845,7 @@ Are these multi-line text files structured, semi-structured, or
 unstructured? As before, there is no explicit information in the file
 telling you which format or standard the file structure would adhere to,
 and there is nothing self-describing about the contents of the file,
-with the exception of the "length=" part. So, like delimited and
+with the exception of the "length=36" part. So, like delimited and
 fixed-width files, these are actually "unstructured", despite a lot of
 implied structure, or "structure by convention". 
 
@@ -866,10 +858,21 @@ tradeoffs.
 [[data-file-layout-tidy-data]]
 === Data File Layout: Tidy Data ===
 
-Now that we have an understanding of the types of file formats, we will discuss a little of what _do_ with data. In particular, we will see that following a few simple guidelines of layout can help immensely when it comes time for data analysis.
+Now that we have an understanding of the types of file formats, we will
+discuss a little of what _do_ with data. In particular, we will see that
+following a few simple guidelines of layout can help immensely when it
+comes time for data analysis.
 
-Structure data files as simple "columns and rows" &hellip;
+Whether your data comes from an XML, CSV, or other data file, you can
+hopefully view it as a single table of columns and rows, with a single
+value in each "cell" (row-column intersection). If so, that should be
+fairly tidy.
 
+==== A Table of Columns and Rows ====
+
+Structure each data file as a single table of "columns and rows" &hellip;
+
+.A table of columns and rows
 [width="50%", cols=",,",options="header",]
 |=====================
 |subID |height |weight
@@ -888,6 +891,12 @@ Analysis_. Wiley.]
 
 '''
 
+If you need to, you can link multiple tables together on common "key"
+columns, once you have imported them into your database or analysis
+software.
+
+==== Tidy Data Basic Tenets ====
+
 The basic tenets of _http://vita.had.co.nz/papers/tidy-data.pdf[tidy
 data]_ are:footnote:[Hadley Wickham,
 http://vita.had.co.nz/papers/tidy-data.pdf[Tidy Data]]
@@ -896,19 +905,37 @@ http://vita.had.co.nz/papers/tidy-data.pdf[Tidy Data]]
 * Each observation forms a row.
 * Each type of observational unit forms a table
 
-[[data-file-layout-tidy-data-1]]
-=== Data File Layout: Tidy Data ===
+==== Tidy or Not? ====
 
 Is this
 spreadsheetfootnote:[http://www.who.int/healthinfo/statistics/bodgbddeathdalyestimates.xls[WHO]]
 _tidy data_ or not? Why or why not?
+
+We have what looks like columns and rows, but you might notice
+that there are several rows of headers at the top (with levels and
+sublevels) and a nested hierarchy of "causes" on the left (listed in
+outline form). It would be confusing to import this table into data
+analysis software that did not know how to interpret those various
+levels. 
+
+There is also color-coding for various columns an rows, which we presume
+must carry some additional meaning, but which might easily be lost upon
+import into our preferred software application. 
+
+How would you go about tidying this dataset?
 
 image:spreadsheet.jpg[spreadsheet]
 
 [[wide-and-long-which-table-is-tidier]]
 === Wide and Long: Which Table is Tidier? ===
 
-A table layout can be seen as "wide" or "long". Wide data has lots of columns (variables) and long data has lots of rows (cases, records, observations).
+Once we have a table in a nice column and row format, we may further
+tidy the data by checking that each column should indeed be a column -- 
+or rearrange the table as needed to achieve this.
+
+A table layout can be seen as "wide" or "long". Wide data has lots of
+columns (variables) and long data has lots of rows (cases, records,
+observations).
 
 Here is an example in "wide" format:
 
@@ -941,14 +968,17 @@ measurements in taxonomic problems. _Annals of Eugenics_, 7, Part II,
 179–188.]
 '''
 
-The "long" layout is arguably tidier if you consider the "species" or
-the "part" of a flower as an observation rather than as a variable. 
+The "long" layout may be tidier if you consider the "species" or the
+"part" of a flower as an observation rather than as a variable. 
 
 [[why-does-tidiness-matter]]
 === Why does tidiness matter? ===
 
-Because we have "tidied" our data into a "long" layout, we can "facet" a
-plot by `Species` and `Flower.Part`.
+If "wide" or "long" layout choices seem rather "subjective", consider
+which layout will better facilitate your analysis. 
+
+Because we have "tidied" our example data into a "long" layout, we can
+easily "facet" our plot by `Species` and `Flower.Part`.
 
 -------
 ggplot(data=iris, aes(x=Width, y=Length)) + 
@@ -960,3 +990,11 @@ ggplot(data=iris, aes(x=Width, y=Length)) +
 image::iris.png[caption="", title="Plot using tidy iris data", alt="Plot using tidy iris data", link="https://github.com/brianhigh/research-computing", width="344", height="246"]
 '''
 
+[[data-files-conclusion]]
+=== Conclusion ===
+
+In this module, we have explored file naming, types, and organization.
+We hope that by gaining an understanding of key concepts of data files, 
+that you are better equipped to tackle your data-wrangling needs. We
+will build upon this knowledge in later data management modules, such as 
+"databases", "programming", and "analysis tools".
