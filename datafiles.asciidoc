@@ -271,7 +271,7 @@ http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-Shar
 BY-SA 3.0]]
 
 Here is a listing of the Windows-1252 character set. You will see that there are
-extra characters at the top of this table that we did not have in the Extended ASCII ("ISO Latin 1") character set, including the relatively new euro sign (&euro;).
+extra characters at the top of this table that we did not have in the Extended ASCII ("ISO Latin 1") character set, beginning with the the relatively new euro sign (&euro;).
 
 [[img-windows-1252]]
 image::cp1252.gif[caption="", title="Windows-1252 (WinLatin1) - Image: Roman Czyborra", alt="Windows-1252", link="http://czyborra.com/charsets/codepages.html", width="300", height="150"]
