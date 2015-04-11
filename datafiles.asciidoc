@@ -110,7 +110,8 @@ Where the options we are using is this example are:
 In this example, we will view the first 64 bytes of an
 http://en.wikipedia.org/wiki/Scalable_Vector_Graphics[SVG] image file.
 The file format stores information about the image in text, even though
-the file is displayed as a graphical image. Our filename is `pie.svg`.
+the file is displayed as a graphical image. Our filename is `pie.svg`.footnote:[While OS X, Linux and Unix systems come with `hexdump`, Windows systems no longer come with something comparable. Instead, you may wish use PowerShell, which does come with recent versions of Windows, download the http://www.fileformat.info/tool/hexdump/hexdump.exe[hexdump.exe] utility and use a command like this: `hexdump.exe pie.svg | select -First 5` ... though it will not produce exactly the same
+output as `hexdump`.]
 
 -------
 $ hexdump -C -n 64 pie.svg
