@@ -285,7 +285,7 @@ image::mojibake_in_email.png[caption="", title="Mojibake in email reply", alt="M
 '''
 
 If a file is created using one character encoding, but is viewed using 
-another, the characters are likely to display incorrectly.footnote:[Our first example of mojibake which begins this section is from the reply window of Thunderbird when replying to a message from a Mailman email-list post. The original message was sent from a person using the Mutt email client. The message was PGP-signed. A quick internet search for the unintended characters brings up a http://forums.mozillazine.org/viewtopic.php?t=626263[useful help page]. Apparently, this character sequence representing "curly quotes" is a https://askleo.com/why_do_i_get_odd_characters_instead_of_quotes_in_my_documents/[common problem].] The resulting 
+another, the characters are likely to display incorrectly.footnote:[Our first example of mojibake which begins this section is from the reply window of Thunderbird when replying to a message from a Mailman email-list post. The original message was sent from a person using the Mutt email client. The message was PGP-signed. A quick internet search for the unintended characters brings up a http://forums.mozillazine.org/viewtopic.php?t=626263[useful help page]. Apparently, this character sequence representing "curly quotes" or "Smart Quotes" is a https://askleo.com/why_do_i_get_odd_characters_instead_of_quotes_in_my_documents/[common problem].] The resulting 
 garbled text is sometimes called http://en.wikipedia.org/wiki/Mojibake[mojibake].
 
 [[img-mojibake-in-ms-word]]
