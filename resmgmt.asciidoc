@@ -269,12 +269,9 @@ def process_latlong(latlong):
     force_file = open ("force/" + "force_" + latlong, "r")
 
     for data_line in data_file.readlines():
-        data_strip = data_line.strip()
-        data_out = data_strip.replace(" ",",")
+        data_out = data_line.strip().replace(" ",",")
         force_line = force_file.readline()
-        force_strip = force_line.strip()
-        force_replace = force_strip.replace(" ","")
-        force_out = force_replace.replace("\t",",")
+        force_out = force_line.strip().replace(" ","").replace("\t",",")
         print latlong_out + "," + data_out + "," + force_out
 
     data_file.close()
