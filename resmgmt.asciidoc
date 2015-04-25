@@ -178,8 +178,7 @@ done
 ----
 
 Requiring only a small fraction of the number lines of code, as compared to the 
-SAS version, we can combine all of the files in just a matter of minutes.footnote:[At 
-the risk of code obfuscation, we can reduce the lines of code to three:
+SAS version, we can combine all of the files in just a matter of minutes.footnote:[At the risk of code obfuscation, we can reduce the lines of code to three:
 ----
 echo 'lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
 for D in data/data_*; do L=${D/#data\/data_/}; F=force/force_$L
