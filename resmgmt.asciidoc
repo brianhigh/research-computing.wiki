@@ -178,8 +178,16 @@ done
 ----
 
 Requiring only a small fraction of the number lines of code, as compared to the 
-SAS version, we can combine all of the files in just a matter of minutes. Here is 
-what this script does: For every (space-delimited) file in our data/ folder, 
+SAS version, we can combine all of the files in just a matter of minutes.footnote:[At 
+the risk of code obfuscation, we can reduce the lines of code to three:
+----
+echo 'lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
+for D in data/data_*; do L=${D/#data\/data_/}; F=force/force_$L
+[ -e $F ] && paste -d, $D $F | sed -e "s/^/$L,/" -e 's/[ \t_,]\+/,/g'; done
+----
+]
+
+Here it works: For every (space-delimited) file in our data/ folder, 
 there is a corresponding (tab-delimited) file in our force/ folder sharing 
 the same location coordinates. We join matching "data" and "force" files, 
 sequentially, line-by-line, by matching paired files on location (latitude 
