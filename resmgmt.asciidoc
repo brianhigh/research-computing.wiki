@@ -224,7 +224,7 @@ done
 Requiring only a small fraction of the number lines of code, as compared to the 
 SAS version, we can combine all of the files in just a matter of minutes.
 
-.Minimal code
+.Aside: Minimal code, maximum ugliness
 ****
 At the risk of code obfuscation, we can reduce the lines of code to three:
 ----
