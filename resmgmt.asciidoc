@@ -159,6 +159,50 @@ on a even modest computer. So, "no", we don't have to load all of the data into 
 We can just "stream" the data, joining and streaming one pair of files to at a time, 
 continually appending the stream of data to an ever-growing output file.
 
+How did we do it? Let's start by looking at the input data formats. Here is a listing 
+showing the first 9 lines of each type of input file:
+
+----
+$ head -9 data/data_45.59375_-122.15625
+27.950 8.170 0.570 3.100
+1.950 6.130 -1.000 3.030
+3.925 5.650 0.490 3.020
+2.400 5.680 -0.880 2.980
+8.200 6.330 0.020 2.990
+1.600 5.560 -0.360 3.040
+14.650 5.420 0.310 3.410
+37.775 5.080 -0.340 3.280
+6.575 6.550 -0.500 3.440
+
+$ head -9 force/force_45.59375_-122.15625
+1915	01	01	237.8379	41.6551	79.8519	0.1660
+1915	01	02	244.8244	40.8866	77.7057	0.1666
+1915	01	03	248.4354	32.9847	84.4258	0.1174
+1915	01	04	246.3062	39.5362	79.5726	0.1494
+1915	01	05	245.5126	38.7405	81.5981	0.1405
+1915	01	06	249.1699	37.5494	81.2203	0.1393
+1915	01	07	254.8844	33.9617	84.0680	0.1190
+1915	01	08	262.6899	35.9732	82.8086	0.1245
+1915	01	09	258.0285	43.1987	79.2479	0.1583
+----
+
+Here is an example of the desired output, showing the header and first 9 data 
+records of the output CSV file:
+
+----
+$ head met.csv 
+lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3
+45.59375,-122.15625,27.950,8.170,0.570,3.100,1915,01,01,237.8379,41.6551,79.8519,0.1660
+45.59375,-122.15625,1.950,6.130,-1.000,3.030,1915,01,02,244.8244,40.8866,77.7057,0.1666
+45.59375,-122.15625,3.925,5.650,0.490,3.020,1915,01,03,248.4354,32.9847,84.4258,0.1174
+45.59375,-122.15625,2.400,5.680,-0.880,2.980,1915,01,04,246.3062,39.5362,79.5726,0.1494
+45.59375,-122.15625,8.200,6.330,0.020,2.990,1915,01,05,245.5126,38.7405,81.5981,0.1405
+45.59375,-122.15625,1.600,5.560,-0.360,3.040,1915,01,06,249.1699,37.5494,81.2203,0.1393
+45.59375,-122.15625,14.650,5.420,0.310,3.410,1915,01,07,254.8844,33.9617,84.0680,0.1190
+45.59375,-122.15625,37.775,5.080,-0.340,3.280,1915,01,08,262.6899,35.9732,82.8086,0.1245
+45.59375,-122.15625,6.575,6.550,-0.500,3.440,1915,01,09,258.0285,43.1987,79.2479,0.1583
+----
+
 Here is the simplest version of the script, written in Bash.
 
 ----
@@ -191,40 +235,6 @@ for D in data/data_*; do L=${D/#data\/data_/}; F=force/force_$L
 We don't recommend this approach, however, as it is now very hard to read!
 ****
 
-Here it works: For every (space-delimited) file in our data/ folder, 
-there is a corresponding (tab-delimited) file in our force/ folder sharing 
-the same location coordinates. We join matching "data" and "force" files, 
-sequentially, line-by-line, by matching paired files on location (latitude 
-and longitude), as found in the file name of each file. (Here is an example 
-of a "data" file name: "data_45.59375_-122.46875".) As we process files, we 
-continually write the combined output "stream" in CSV format to a text file.
-
-Here are example showing the first 9 lines of each type of input file:
-
-----
-$ head -9 data/data_45.59375_-122.15625
-27.950 8.170 0.570 3.100
-1.950 6.130 -1.000 3.030
-3.925 5.650 0.490 3.020
-2.400 5.680 -0.880 2.980
-8.200 6.330 0.020 2.990
-1.600 5.560 -0.360 3.040
-14.650 5.420 0.310 3.410
-37.775 5.080 -0.340 3.280
-6.575 6.550 -0.500 3.440
-
-$ head -9 force/force_45.59375_-122.15625
-1915	01	01	237.8379	41.6551	79.8519	0.1660
-1915	01	02	244.8244	40.8866	77.7057	0.1666
-1915	01	03	248.4354	32.9847	84.4258	0.1174
-1915	01	04	246.3062	39.5362	79.5726	0.1494
-1915	01	05	245.5126	38.7405	81.5981	0.1405
-1915	01	06	249.1699	37.5494	81.2203	0.1393
-1915	01	07	254.8844	33.9617	84.0680	0.1190
-1915	01	08	262.6899	35.9732	82.8086	0.1245
-1915	01	09	258.0285	43.1987	79.2479	0.1583
-----
-
 We can run our script using these Bash commands:
 
 ----
@@ -232,21 +242,13 @@ $ cd /path/to/met
 $ bash metmerge.sh > met.csv
 ----
 
-Here is an output example, showing the header and first 9 data records of the CSV file:
-
-----
-$ head met.csv 
-lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3
-45.59375,-122.15625,27.950,8.170,0.570,3.100,1915,01,01,237.8379,41.6551,79.8519,0.1660
-45.59375,-122.15625,1.950,6.130,-1.000,3.030,1915,01,02,244.8244,40.8866,77.7057,0.1666
-45.59375,-122.15625,3.925,5.650,0.490,3.020,1915,01,03,248.4354,32.9847,84.4258,0.1174
-45.59375,-122.15625,2.400,5.680,-0.880,2.980,1915,01,04,246.3062,39.5362,79.5726,0.1494
-45.59375,-122.15625,8.200,6.330,0.020,2.990,1915,01,05,245.5126,38.7405,81.5981,0.1405
-45.59375,-122.15625,1.600,5.560,-0.360,3.040,1915,01,06,249.1699,37.5494,81.2203,0.1393
-45.59375,-122.15625,14.650,5.420,0.310,3.410,1915,01,07,254.8844,33.9617,84.0680,0.1190
-45.59375,-122.15625,37.775,5.080,-0.340,3.280,1915,01,08,262.6899,35.9732,82.8086,0.1245
-45.59375,-122.15625,6.575,6.550,-0.500,3.440,1915,01,09,258.0285,43.1987,79.2479,0.1583
-----
+How does it work? For every (space-delimited) file in our data/ folder, 
+there is a corresponding (tab-delimited) file in our force/ folder sharing 
+the same location coordinates. We join matching "data" and "force" files, 
+sequentially, line-by-line, by matching paired files on location (latitude 
+and longitude), as found in the file name of each file. (Here is an example 
+of a "data" file name: "data_45.59375_-122.46875".) As we process files, we 
+continually write the combined output "stream" in CSV format to a text file.
 
 A Python version running on a decent server runs about twice as fast as this Bash 
 script running on an old laptop. So, the total run time can be reduced to about 15 
@@ -271,8 +273,8 @@ def process_latlong(latlong):
         data_out = data_strip.replace(" ",",")
         force_line = force_file.readline()
         force_strip = force_line.strip()
-        force_strip2 = force_strip.replace(" ","")
-        force_out = force_strip2.replace("\t",",")
+        force_replace = force_strip.replace(" ","")
+        force_out = force_replace.replace("\t",",")
         print latlong_out + "," + data_out + "," + force_out
 
     data_file.close()
