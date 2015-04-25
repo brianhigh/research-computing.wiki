@@ -191,7 +191,7 @@ records of the output CSV file:
 
 ----
 $ head met.csv 
-lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3
+lat,lng,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3
 45.59375,-122.15625,27.950,8.170,0.570,3.100,1915,01,01,237.8379,41.6551,79.8519,0.1660
 45.59375,-122.15625,1.950,6.130,-1.000,3.030,1915,01,02,244.8244,40.8866,77.7057,0.1666
 45.59375,-122.15625,3.925,5.650,0.490,3.020,1915,01,03,248.4354,32.9847,84.4258,0.1174
@@ -208,7 +208,7 @@ Here is a simple version of a Bash script which can do the job.footnote:[This Ba
 ----
 #!/bin/bash
 
-echo 'lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
+echo 'lat,lng,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
 
 for LATLONG in `find data -type f | sed -n "s/^data\/data_//p"`
 do
@@ -228,7 +228,7 @@ SAS version, we can combine all of the files in just a matter of minutes.
 ****
 At the risk of code obfuscation, we can reduce the lines of code to three:
 ----
-echo 'lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
+echo 'lat,lng,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
 for D in data/data_*; do L=${D/#data\/data_/}; F=force/force_$L
 [ -e $F ] && paste -d, $D $F | sed -e "s/^/$L,/" -e 's/[ \t_,]\+/,/g'; done
 ----
@@ -260,7 +260,7 @@ minutes, using a single Python process (CPU core), and less than 25 MB of RAM (p
 import os
 import sys
 
-hdr = "lat long precip tmax tmin windsp year month day b1 b2 rh b3".split()
+hdr = "lat lng precip tmax tmin windsp year month day b1 b2 rh b3".split()
 print ",".join(hdr)
 
 def process_latlong(latlong):
