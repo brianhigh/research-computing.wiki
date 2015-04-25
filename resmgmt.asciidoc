@@ -130,21 +130,92 @@ set of about 5,000 files later.
 
 This provides sufficient detail to get an idea that this is a resource
 management problem. Either more memory needs to be installed, or the
-SAS program needs to by modified to use less memory.
+(685 line) SAS program needs to by modified to use less memory.
+
+After looking further into this issue, we discovered that there were 5335 
+pairs of files, with each pair consuming 2284 kilobytes.
 
 Let's calculate the memory needed to load the entire dataset into RAM:
 
 ----
-5000 * 864 KB = 4320000 KB
+5335 * 2284 KB = 12185140 KB
 ----
 
-4320000 KB is over 4 GB of RAM. The computer running the analysis did
-not have that much RAM installed. So, the main reason this was running
+12185140 KB is about 12.2 GB of RAM. Plus, as the files were being combined in 
+memory, a second (combined) copy of the data was being collected in a separate 
+table, also stored in memory, before being written out to disk. So, the total 
+memory requirement was over 24 GB of RAM. The computer running the analysis did
+not have nearly that much RAM installed. So, the main reason this was running
 slowly was that the hard disk was used as "swap space" when the RAM 
-had been consumed. This "swapping out" of memory is extremely slow.
+had been consumed. This "swapping out" of memory to and from disk is extremely 
+slow.
 
-But was it necessary to load the entire dataset into RAM? We'll look 
-into that question in another section.
+But was it really necessary to load the entire dataset into RAM (twice)?
+
+We ended up writing a short 
+script that used negligible resources and did the job in less than half an hour 
+on a even modest computer. So, "no", we don't have to load all of the data into RAM. 
+We can just "stream" the data, joining and streaming one pair of files to at a time, 
+continually appending the stream of data to an ever-growing output file.
+
+Here is the simplest version of the script, written in Bash.
+
+----
+#!/bin/bash
+
+echo 'lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
+
+for LATLONG in `find data -type f | sed -n "s/^data\/data_//p"`
+do
+    DATA=data/data_$LATLONG
+    FORCE=force/force_$LATLONG
+
+    if [ -e $FORCE ]; then \
+        paste -d, $DATA $FORCE | sed -e "s/^/$LATLONG,/" -e 's/[ \t_,]\+/,/g'
+    fi
+done
+----
+
+Which we can run as:
+
+----
+$ cd /path/to/met
+$ bash metmerge.sh > met.csv
+----
+
+A Python version running on a decent server runs about twice as fast as this Bash 
+script running on an old laptop. So, the total run time can be reduced to about 15 
+minutes, using a single Python process (CPU core), and less than 25 MB of RAM (peak).
+
+----
+#!/usr/bin/python
+
+import os
+import sys
+
+hdr = "lat long precip tmax tmin windsp year month day b1 b2 rh b3".split()
+print ",".join(hdr)
+
+def process_latlong(latlong):
+    latlong_out = latlong.replace("_",",")
+    data_file = open ("data/" + "data_" + latlong, "r")
+    force_file = open ("force/" + "force_" + latlong, "r")
+
+    for data_line in data_file.readlines():
+        data_strip = data_line.strip()
+        data_out = data_strip.replace(" ",",")
+        force_line = force_file.readline()
+        force_strip = force_line.strip()
+        force_strip2 = force_strip.replace(" ","")
+        force_out = force_strip2.replace("\t",",")
+        print latlong_out + "," + data_out + "," + force_out
+
+    data_file.close()
+    force_file.close()
+
+dir_list = os.listdir("data/")
+for fname in dir_list: process_latlong(fname.strip("data_"))
+----
 
 [[cpu-utilization]]
 === CPU Utilization ===
