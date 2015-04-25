@@ -176,7 +176,43 @@ do
 done
 ----
 
-Which we can run as:
+Here is what it does: For every (space-delimited) file in our data/ folder, 
+there is a corresponding (tab-delimited) file in our force/ folder sharing 
+the same location coordinates. We join matching "data" and "force" files, 
+sequentially, line-by-line, by matching paired files on location (latitude 
+and longitude), as found in the file name of each file. (Here is an example 
+of a "data" file name: "data_45.59375_-122.46875".) As we process files, we 
+continually write the combined output "stream" in CSV format to a text file.
+
+Here are example portions of each type of file:
+
+----
+$ head data/data_45.59375_-122.46875
+20.525 9.770 3.040 3.080
+1.675 7.480 -0.030 3.000
+2.300 6.610 2.320 3.000
+2.125 7.050 0.210 2.940
+4.025 6.970 1.690 2.960
+1.500 7.660 1.190 3.010
+9.725 6.670 2.480 3.350
+23.625 5.610 2.070 3.250
+2.850 7.480 0.580 3.410
+2.825 7.530 1.930 3.260
+
+$ head force/force_45.59375_-122.46875
+1915	01	01	249.8319	38.4160	82.6060	0.1632
+1915	01	02	234.7890	41.7855	76.8244	0.1894
+1915	01	03	263.7401	28.2177	86.6891	0.1102
+1915	01	04	236.5733	40.3042	79.1392	0.1671
+1915	01	05	252.5832	33.9665	83.6098	0.1359
+1915	01	06	242.8250	39.4904	80.1493	0.1678
+1915	01	07	266.3386	28.6491	85.6965	0.1210
+1915	01	08	269.7302	25.0456	87.7869	0.0973
+1915	01	09	237.3506	42.4395	79.4206	0.1688
+1915	01	10	251.5430	37.2574	83.0666	0.1443
+----
+
+We can run our script using these Bash commands:
 
 ----
 $ cd /path/to/met
