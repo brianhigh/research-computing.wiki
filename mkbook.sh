@@ -34,7 +34,6 @@ cat Header.asciidoc \
     resmgmt.asciidoc \
     datafiles.asciidoc \
     databases.asciidoc \
-    buzzwords.asciidoc \
     > "$asciidoc_book"
 
 #for f in pdf epub; do \
