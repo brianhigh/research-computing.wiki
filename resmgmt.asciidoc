@@ -188,7 +188,7 @@ echo 'lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
 for D in data/data_*; do L=${D/#data\/data_/}; F=force/force_$L
 [ -e $F ] && paste -d, $D $F | sed -e "s/^/$L,/" -e 's/[ \t_,]\+/,/g'; done
 ----
-... but we don't recommend this approach, as it is now very hard to read.
+We don't recommend this approach, however, as it is now very hard to read!
 ****
 
 Here it works: For every (space-delimited) file in our data/ folder, 
