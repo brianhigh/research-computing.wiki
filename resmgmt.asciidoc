@@ -203,7 +203,7 @@ lat,long,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3
 45.59375,-122.15625,6.575,6.550,-0.500,3.440,1915,01,09,258.0285,43.1987,79.2479,0.1583
 ----
 
-Here is the simplest version of the script, written in Bash.
+Here is a simple version of the script, written in Bash (and also works in Bash's POSIX mode).
 
 ----
 #!/bin/bash
