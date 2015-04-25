@@ -31,6 +31,9 @@ cat Header.asciidoc \
     Home.asciidoc \
     infosystems.asciidoc \
     sysanal.asciidoc \
+    resmgmt.asciidoc \
+    datafiles.asciidoc \
+    databases.asciidoc \
     buzzwords.asciidoc \
     > "$asciidoc_book"
 
