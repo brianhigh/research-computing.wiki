@@ -145,7 +145,7 @@ Let's calculate the memory needed to load the entire dataset into RAM:
 memory, a second (combined) copy of the data was being collected in a separate 
 table, also stored in memory, before being written out to disk. So, the total 
 memory requirement may have been over 24 GB of RAM, (assuming SAS does not store 
-the data any more efficiently than as ASCII text). The computer running the 
+the data any more efficiently than ASCII text). The computer running the 
 analysis did not have nearly that much RAM installed. So, the main reason this 
 was running slowly was that the hard disk was used as "swap space" when the RAM 
 had been consumed. This "swapping out" of memory to and from disk is extremely 
@@ -153,14 +153,21 @@ slow.
 
 But was it really necessary to load the entire dataset into RAM (twice)?
 
-We ended up writing a short 
-script that used negligible resources and did the job in less than half an hour 
-on a even modest computer. So, "no", we don't have to load all of the data into RAM. 
-We can just "stream" the data, joining and streaming one pair of files to at a time, 
-continually appending the stream of data to an ever-growing output file.
+We ended up writing a short script 
+that used negligible resources and did the job in less than half an hour, even 
+on a modest computer. So, "no", we don't have to load all of the data into RAM. 
+We can just "stream" the data to disk, joining and streaming one pair of files to 
+at a time, continually appending the stream of data to an ever-growing output file.
 
-How did we do it? Let's start by looking at the input data formats. Here is a listing 
-showing the first 9 lines of each type of input file:
+How did we do it? 
+
+Let's start by looking at the input data files. We have two folders of files. For every 
+(space-delimited) file in our data/ folder, there is a corresponding (tab-delimited) 
+file in our force/ folder, sharing the same location coordinates (stored in the 
+filenames). So, we want to link each pair of files on the location, combine the rows 
+line-by-line, then collect the combined rows into a single output data file. 
+
+Here is a listing showing the first 9 lines of each type of input file:
 
 ----
 $ head -9 data/data_45.59375_-122.15625
@@ -203,7 +210,7 @@ lat,lng,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3
 45.59375,-122.15625,6.575,6.550,-0.500,3.440,1915,1,9,258.02,43.198,79.247,0.1583
 ----
 
-Here is a simple version of a Bash script which can do the job.footnote:[This Bash script will also work when run in Bash's POSIX mode.]
+Here is a simple version of a Bash script which can do the job.footnote:[This Bash script will also run in POSIX mode.]
 
 ----
 #!/bin/bash
@@ -232,7 +239,7 @@ echo 'lat,lng,precip,tmax,tmin,windsp,year,month,day,b1,b2,rh,b3'
 for D in data/data_*; do L=${D/#data\/data_/}; F=force/force_$L
 [ -e $F ] && paste -d, $D $F | sed -e "s/^/$L,/" -e 's/[ \t_,]\+/,/g'; done
 ----
-We don't recommend this approach, however, as it is now very hard to read!
+We don't recommend this approach, however, as it's very hard to read and won't run any faster!
 ****
 
 We can run our script using these Bash commands:
@@ -242,9 +249,7 @@ $ cd /path/to/met
 $ bash metmerge.sh > met.csv
 ----
 
-How does it work? For every (space-delimited) file in our data/ folder, 
-there is a corresponding (tab-delimited) file in our force/ folder sharing 
-the same location coordinates. We join matching "data" and "force" files, 
+How does it work? We join matching "data" and "force" files, 
 sequentially, line-by-line, by matching paired files on location (latitude 
 and longitude), as found in the file name of each file. (Here is an example 
 of a "data" file name: "data_45.59375_-122.46875".) As we process files, we 
