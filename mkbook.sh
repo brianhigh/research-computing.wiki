@@ -31,13 +31,16 @@ cat Header.asciidoc \
     Home.asciidoc \
     infosystems.asciidoc \
     sysanal.asciidoc \
+    networking.asciidoc \
+    infosec.asciidoc \
+    instint.asciidoc \
     resmgmt.asciidoc \
     datafiles.asciidoc \
     databases.asciidoc \
     > "$asciidoc_book"
 
-#for f in pdf epub; do \
-for f in epub; do \
+for f in pdf epub; do \
+#for f in epub; do \
     a2x --no-xmllint --conf-file=a2x.conf -d book \
         -f $f "$asciidoc_book"
 done
