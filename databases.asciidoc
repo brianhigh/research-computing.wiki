@@ -4,7 +4,7 @@
 [[databases]]
 == Databases ==
 
-Research produces data, and information that need to be stored for future
+Research produces data and other information that need to be stored for future
 review or processing. Databases are one such solution, offering an
 integrated system of information storage, and management. There are a
 variety of database systems on the market, each with their own pros and
