@@ -56,20 +56,24 @@ interfere with each other, so that each user has a consistent view of
 the database. Durability means the data has been committed to disk. So,
 that in the event of a power failure, crash, etc. your data is safe.
 
-http://en.wikipedia.org/wiki/Database_normalization[*Normalization*] is all about removing redundant data. For example instead
-of storing a customer's contact information with their order. The order
-would refer to a customer ID number, which refers to their contact
-information. Thus, multiple orders can refer to the same data.
+http://en.wikipedia.org/wiki/Database_normalization[*Normalization*] is 
+all about removing redundant data. For example, consider storing a 
+customer's ID with their order instead of their contact information. 
+The order would refer to a customer's ID number, which refers to their 
+contact information, stored separately from the orders. Thus, multiple 
+orders can refer to the same customer contact data record.
 
-http://en.wikipedia.org/wiki/CAP_theorem[*CAP Theorem*] is mostly relevant to distributed NoSQL databases. That is
-databases which are spread across many servers. It states that you can
-not deliver a consistent database view, ensure that every query is
-responded to, and tolerate a failure in the system at the same time. In
+http://en.wikipedia.org/wiki/CAP_theorem[*CAP Theorem*] is mostly 
+relevant to distributed NoSQL databases. That is
+databases which are spread across many servers. It states that you can't
+deliver a consistent database view, ensure that every query is
+responded to, and tolerate a failure in the system -- all at the same time. In
 other words, you must compromise in one of those areas, to guarantee the
 other two.
 
-http://en.wikipedia.org/wiki/Database_schema[*Database Schema*] is a formal description of the database structure. It
-defines the tables, data types, and other rules governing the database.
+http://en.wikipedia.org/wiki/Database_schema[*Database Schema*] is a formal 
+description of the database structure. It defines the tables, data types, and 
+other rules governing the database.
 
 [[flat-file]]
 === Flat File ===
@@ -77,10 +81,11 @@ defines the tables, data types, and other rules governing the database.
 image::Flat_File_Model.jpg[caption="", title="Flat File Model: US Department of Transportation, Public Domain", alt="Flat File", link="http://commons.wikimedia.org/wiki/File:Flat_File_Model.jpg", width=405, height=202]
 '''
 
-http://en.wikipedia.org/wiki/Flat_file_database[Flat file] databases are extremely simple. They are simply a single table
-of values, just like a spreadsheet. The actual data format varies, there
-are proprietary formats like Excel, but open standards like CSV or comma
-separated values, are widely seen.
+http://en.wikipedia.org/wiki/Flat_file_database[Flat file] databases 
+are extremely simple. They are simply a single table
+of values, just like a spreadsheet. The actual data format varies. There
+are proprietary formats like Excel, for example, but open standards like 
+CSV, or comma separated values, are widely seen.
 
 Due to their simple nature, they lack a number of features found in more
 capable database systems. For example, they lack indexing, which means
