@@ -13,7 +13,7 @@ Statisticians, data analysts and data scientists tend to use "data management" t
 
 ==== "(Research) Data Management" ====
 
-Librarians, archivists, and curators often use "data management" to mean *preserving and sharing* research data in organized, centralized, and searchable systems. They procure, archive, curate, catalog, and publish data. Ask them about _metadata_ and _taxonomies_ to see their eyes light up. They may offer to help you create your _data management plan_ for free. "Managed" data is a data collection which has been preserved and made available as a resource.
+Librarians, archivists, and curators often use "data management" to mean *preserving and sharing* research data in organized, centralized, and searchable systems. They procure, archive, curate, catalog, and publish data.footnote:[Surkis A, Read K. Research data management. _Journal of the Medical Library Association : JMLA_. 2015;103(3):154-156. http://dx.doi.org/10.3163%2F1536-5050.103.3.011[doi:10.3163/1536-5050.103.3.011].] Ask them about _metadata_ and _taxonomies_ to see their eyes light up. They may offer to help you create your _data management plan_ for free. "Managed" data is a data collection which has been preserved and made available as a resource.footnote:[Pollock, Ludmila. Data management: Librarians or science informationists? _    Nature_. 2012;490,343. http://www.nature.com/nature/journal/v490/n7420/full/490343d.html[doi:10.1038/490343d]. Published online 17 October 2012.]
 
 ==== "Data(base) Management" ====
 
