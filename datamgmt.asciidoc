@@ -1,3 +1,4 @@
+
 :imagesdir: images
 
 [[data-management]]
@@ -18,7 +19,8 @@ Librarians, archivists, and curators often use "data management" to mean *preser
 
 ==== "Data(base) Management" ====
 
-Computer scientists, information technologists and database administrators (DBAs) think of *designing and managing "databases"*, traditionally "relational databases" (SQL), and more recently "NoSQL" databases. They model, import, index, and export data, with security, performance, scalability, collaboration, and data integrity in mind. Data which is "managed" is organized and maintained in a specific _data system_, not simply a collection of files.
+Computer scientists, information technologists and database administrators (DBAs) think of *designing and managing "databases"*, traditionally "relational database management systems" (RDBMS), and more recently "NoSQL" databases. They model, import, index, and export data, with security, performance, scalability, collaboration, and data integrity in mind. Data which is "managed" is organized and maintained in a properly designed and administered _data system_, not simply a loose collection of files.footnote:[_Database_, https://en.wikipedia.org/wiki/Database[Wikipedia], http://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License[CC
+BY-SA 3.0]]
 
 ==== "(Enterprise) Data Management" ====
 
