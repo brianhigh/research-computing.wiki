@@ -493,7 +493,7 @@ simply a failure of domain name resolution can save you a lot of time
 and aggravation.
 
 Learn how to determine your IP address using tools on your computer or
-web based tools like what is my IP.com.
+web based tools like https://www.whatismyip.com/[whatismyIP.com].
 
 Whether you are attempting to solve a problem by yourself or wind up
 seeking help from another party, knowing some of these techniques will
