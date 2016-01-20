@@ -151,7 +151,7 @@ access-rights will control what kinds of changes you can make.
 
 Learning management systems (LMS) are content management systems geared
 toward educational/academic use. One example, Canvas, is used at the
-Univerisy of Washington. With it, faculty members can start with a
+University of Washington. With it, faculty members can start with a
 pre-configured course website and then add lectures (videos, audio, and
 slides) without having to write code.
 
