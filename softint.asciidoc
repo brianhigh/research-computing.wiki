@@ -2,13 +2,9 @@
 :imagesdir: images
 
 [[application-interfaces]]
-Application Interfaces
-~~~~~~~~~~~~~~~~~~~~~~
+== Software Application Interfaces ==
 
-This presentation will be about application interfaces, the way users
-interact with computing systems.
-
-There are two main types of application interfaces: visual, exaples are
+There are two main types of application interfaces: visual, examples are
 Windows, files and folders, graphics and is the most common modern
 interface. There are also textual interfaces. This is primarily the
 "command line", which is often more powerful and faster than the visual
@@ -16,8 +12,7 @@ interface, but less intuitive. You have to memorize commands before you
 can really make use of it.
 
 [[visual-graphical-interfaces]]
-Visual (Graphical) Interfaces
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== Visual (Graphical) Interfaces ===
 
 Visual interfaces are also known as the graphical user interface or
 "GUI". This is probably the most common contemporary interface for use
@@ -31,8 +26,7 @@ uses web browsers like Internet Explorer, Safari, Firefox, and Chrome.
 The browser connects to a remote webserver to display information.
 
 [[gui]]
-GUI
-^^^
+=== GUI ===
 
 GUIs use visual navigation, "point-n-click", "drag-n-drop", and
 "gestures". These kinds of physical actions should correspond to
@@ -55,8 +49,7 @@ You can kind of poke around and figure out how to work things without
 having a lot of memorized knowledge beforehand.
 
 [[web-interfaces]]
-Web Interfaces
-^^^^^^^^^^^^^^
+=== Web Interfaces ===
 
 In a web interface, a server provides an application to a common client
 application such as a web browser browser. This is most useful for
@@ -69,8 +62,7 @@ known as "downloading"), to people all over the place, then you can do
 it through a web interface very easily.
 
 [[web-technologies]]
-Web Technologies
-~~~~~~~~~~~~~~~~
+==== Web Technologies ====
 
 Web technologies include markup, styles, scripts, and frameworks. Markup
 (HTML) is the way you categorize, organize, and modify web content.
@@ -82,8 +74,7 @@ exchange technologies allow for communications over the web and between
 applications.
 
 [[markup]]
-Markup
-^^^^^^
+===== Markup =====
 
 The most familiar form of "markup" known to most people is "HyperText
 Markup Language", or "HTML". This is the basic language of the web, the
@@ -98,8 +89,7 @@ properties) that will be stored in a header area. You can also define
 custom tags and elements for the purposes of styling or scripts.
 
 [[styles]]
-Styles
-^^^^^^
+===== Styles =====
 
 Styles use "Cascading Style Sheets", or CSS files, to specify the visual
 design of a web page or website, as opposed to the content. Design
@@ -115,8 +105,7 @@ for your website or change it for different users, you can quickly swap
 out styles without affecting any of your content.
 
 [[scripts]]
-Scripts
-^^^^^^^
+===== Scripts =====
 
 There are two categories of scripts used in web technologies. There are
 so-called "server-side" scripts, such as CGI, PHP (probably the most
@@ -144,8 +133,7 @@ offload processing from the server to the client to improve performance,
 for example, to decrease reponse times.
 
 [[web-application-frameworks]]
-Web Application Frameworks
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+===== Web Application Frameworks =====
 
 Frameworks allow users to easily add and modify content without having
 to know the underlying web technologies. Early frameworks were developed
@@ -168,8 +156,7 @@ pre-configured course website and then add lectures (videos, audio, and
 slides) without having to write code.
 
 [[data-exchange]]
-Data Exchange
-^^^^^^^^^^^^^
+===== Data Exchange =====
 
 Hypertext Transfer Protocol, or HTTP, is the basic communications
 protocol of the web. A client sends a request and a server returns a
@@ -217,8 +204,7 @@ resources of a server with the convenience and familiarity of a web
 browser.
 
 [[textual-interfaces]]
-Textual Interfaces
-~~~~~~~~~~~~~~~~~~
+=== Textual Interfaces ===
 
 Most text-based interfaces are command-line interfaces (CLI), though
 some offer text menus and full-screen interfaces. Text-based interfaces
@@ -238,8 +224,7 @@ them within your own application without having to host those resources
 locally yourself.
 
 [[cli]]
-CLI
-^^^
+==== CLI ====
 
 Command-line interfaces (CLI) use text prompts, commands, or menus. They
 have flags and options to modify your command. They take arguments that
@@ -278,8 +263,7 @@ that motivate people to invest time in learning and using CLIs, even
 though they might seem unfriendly or mysterious at first.
 
 [[windows-cli]]
-Windows CLI
-^^^^^^^^^^^
+===== Windows CLI =====
 
 The operating system we know as Microsoft Windows evolved from it's
 command-line ancestor called "Disk Operating System" (DOS). The
@@ -292,8 +276,7 @@ Windows. PowerShell is a more powerful shell that integrates better with
 the more modern features of Windows.
 
 [[bash]]
-Bash
-^^^^
+===== Bash =====
 
 The "Bourne Again Shell", or Bash, is the standard shell or command-line
 interface on Unix systems like Apple OSX and Unix-like systems like
@@ -303,8 +286,7 @@ those of DOS or PowerShell. Cygwin and GitBash are popular Bash
 implementations for Windows.
 
 [[other-clis-in-applications]]
-Other CLIs (in Applications)
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+===== Other CLIs (in Applications) =====
 
 Many scientific and statistics apps use a command-line interface.
 Examples are Stata, R, and MATLAB. While some of the commands used with
@@ -318,8 +300,7 @@ tasks. Again, the main improvement over a GUI may be in much faster data
 manipulation.
 
 [[api]]
-API
-~~~
+==== API ====
 
 An "Application Programming Interface" (API) is a code library useful
 for building modular systems, automation and back-end data transfer.
