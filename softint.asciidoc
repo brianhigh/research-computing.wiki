@@ -4,9 +4,11 @@
 [[application-interfaces]]
 == Software Application Interfaces ==
 
-There are two main types of application interfaces: visual, examples are
-Windows, files and folders, graphics and is the most common modern
-interface. There are also textual interfaces. This is primarily the
+There are two main types of application interfaces: *visual* and *textual*.
+Example elements of visual interfaces are
+windows, files, folders, and graphics. The visual interface is the 
+most common modern software application 
+interface. There are also textual interfaces. This interface is primarily a
 "command line", which is often more powerful and faster than the visual
 interface, but less intuitive. You have to memorize commands before you
 can really make use of it.
@@ -14,25 +16,26 @@ can really make use of it.
 [[visual-graphical-interfaces]]
 === Visual (Graphical) Interfaces ===
 
-Visual interfaces are also known as the graphical user interface or
+A visual interface are also known as a graphical user interface or
 "GUI". This is probably the most common contemporary interface for use
-with computers, especially on the user (client) side. This interface
-type uses visual, graphical visual representations to interact with
-files and applications. Some examples are files and folders, windows,
-icons, applications, and buttons.
+with computers, especially on the end-user (client) side. This interface
+type uses visual, graphical representations to interact with
+files and applications. Some examples of visual interfaces and their 
+graphical elements are files and folders, windows, icons, applications, 
+and buttons.
 
-We will also talk a little bit about web interfaces. This inteface type
-uses web browsers like Internet Explorer, Safari, Firefox, and Chrome.
-The browser connects to a remote webserver to display information.
+We will also introduce web interfaces. This interface type
+makes use of web browsers like Internet Explorer, Safari, Firefox, and 
+Chrome. The browser connects to a remote webserver to display information.
 
 [[gui]]
 === GUI ===
 
 GUIs use visual navigation, "point-n-click", "drag-n-drop", and
 "gestures". These kinds of physical actions should correspond to
-computer behavior. They should be fairly intuitive.
+computer behaviour. They should be fairly intuitive.
 
-Examples of intuitive GUI behavior include:
+Examples of intuitive GUI behaviour include:
 
 * Dragging a folder icon onto another should move that folder into the
 other.
@@ -45,21 +48,17 @@ visual aid (like photo editing or video editing) is a natural fit for a
 GUI.
 
 A GUI is probably a more intuitive interface for most computer users.
-You can kind of poke around and figure out how to work things without
-having a lot of memorized knowledge beforehand.
+You can explore the interface by simply "poking around" to figure out 
+how things work without having a lot of memorized knowledge beforehand.
 
 [[web-interfaces]]
 === Web Interfaces ===
 
-In a web interface, a server provides an application to a common client
-application such as a web browser browser. This is most useful for
-network-centric, multi-user, distributed apps. If you have one,
-centralized application (or data source) and you want to get it out to a
-lot of different users, especially if they are located all around the
-country or the world, then a web interface is very useful for that. It
-can also be used to transfer a remote file to a local machine (commonly
-known as "downloading"), to people all over the place, then you can do
-it through a web interface very easily.
+On the web, a server provides an interface to a common client
+application such as a web browser. This is most useful for
+network-centric, multi-user, distributed apps. For example, a web interface 
+will allow you to deliver a centralized application (or data source) 
+to a lot of different people, no matter where they are located.
 
 [[web-technologies]]
 ==== Web Technologies ====
@@ -67,9 +66,9 @@ it through a web interface very easily.
 Web technologies include markup, styles, scripts, and frameworks. Markup
 (HTML) is the way you categorize, organize, and modify web content.
 Styles (often bundled as "themes") are the design side of a web
-interface. Scripts allow for more complex interaction than basic HTML,
-some more dynamic content and design. Frameworks are generalized web
-structures used to build modular web sites and applications. Data
+interface. Scripts allow for more complex interaction than basic HTML
+-- more dynamic content and personalized design. Frameworks are generalized 
+web structures used to build modular web sites and applications. Data
 exchange technologies allow for communications over the web and between
 applications.
 
@@ -83,7 +82,7 @@ primary language used to format web pages and build websites. It uses
 user (unless they view the "source").
 
 Tags and elements can have default effects, like the <b> tag for bolding
-text. It can also be used for strictly organization purposes. For
+text. It can also be used strictly for organization purposes. For
 example, a header tag will denote information (such as document
 properties) that will be stored in a header area. You can also define
 custom tags and elements for the purposes of styling or scripts.
@@ -102,14 +101,16 @@ You can quickly change the look of your website without changing the
 content by switching stylesheets. This is the reason why it's important
 to separate your design and your content. If you want to update the look
 for your website or change it for different users, you can quickly swap
-out styles without affecting any of your content.
+out styles without affecting (requiring changes to) any of your content.
 
 [[scripts]]
 ===== Scripts =====
 
-There are two categories of scripts used in web technologies. There are
-so-called "server-side" scripts, such as CGI, PHP (probably the most
-common), ASP (a Microsoft technology), JSP (based on Java), and a Python
+There are two categories of scripts used in web technologies: 
+so-called "server-side" and "client-side" scripts. 
+
+Examples of server-side scripting include CGI, PHP (probably the most
+common), ASP (a Microsoft technology), JSP (based on Java), and Python
 web frameworks.
 
 Server-side scripts take data from the client web browser and process
@@ -130,7 +131,7 @@ validate input values.
 
 Client-side scripting is also useful for offline processing or to
 offload processing from the server to the client to improve performance,
-for example, to decrease reponse times.
+for example, to decrease response times.
 
 [[web-application-frameworks]]
 ===== Web Application Frameworks =====
@@ -143,24 +144,24 @@ content up on the web, frameworks make this really easy. Once you
 install a web framework on your website, you can add and remove users,
 pages and videos, all through a GUI interface in the browser.
 
-Content management systems (CMS) are the main type of framework you will
-see. Examples are Drupal, Wordpress, and Django. Drupal, an open-source
-framework, is popular on university campuses like the University of
-Washington. The pages will all have a standardized look, and
-access-rights will control what kinds of changes you can make.
+Content management systems (CMS) are the main type of web framework you 
+will see. Examples are Drupal, Wordpress, and Django. Drupal, an 
+open-source framework, is popular on university campuses like the 
+University of Washington. The pages will all have a standardized look, 
+and access-rights will control what kinds of changes you can make.
 
 Learning management systems (LMS) are content management systems geared
 toward educational/academic use. One example, Canvas, is used at the
 University of Washington. With it, faculty members can start with a
 pre-configured course website and then add lectures (videos, audio, and
-slides) without having to write code.
+slides) and "wiki" pages without having to write code.
 
 [[data-exchange]]
 ===== Data Exchange =====
 
 Hypertext Transfer Protocol, or HTTP, is the basic communications
 protocol of the web. A client sends a request and a server returns a
-response. For example, of you want to load a web page, your broswer
+response. For example, of you want to load a web page, your browser
 sends a request to the server and the server returns the data needed to
 load the web page. All you have to do is click on "hyperlinks" or enter
 an address into the "address bar" (also called the "location bar") to
@@ -168,7 +169,7 @@ load new pages. The browser handles details of the communications
 protocol for you.
 
 Extensible Markup Language (XML) is another markup format, similar to
-HTML, but with a generalized and flexible capabilities. XML is used as
+HTML, but with more generalized and flexible capabilities. XML is used as
 the data exchange format for Rich Site Summary (RSS), a service offering
 news syndication in the form of a "news feed". This allows content
 creators to push out new content to their users very easily and
@@ -180,7 +181,7 @@ Simple Object Access Protocol (SOAP) is a communications standard for
 sending XML formatted data between web applications. This allows a
 website to offer content and functionality that may come from several
 other websites, regardless of the programming language used to build the
-website or what computing platform it may be running on.
+website or what computing platform it (or the client) may be running on.
 
 JavaScript Object Notation (JSON) is an alternative to XML, which is
 simpler and easier for humans to read and write. JSON uses a
@@ -189,7 +190,7 @@ by colons and enclosed by brackets.
 
 One major application of JSON is Asynchronous JavaScript and XML (AJAX),
 which uses XML or JSON to facilitate highly interactive web
-applications. AJAX performs allows data exchange to be performed in the
+applications. AJAX exchanges data between the client and server in the
 background to minimize disruptions to the web user and offer a smoother
 user experience. A web application built using AJAX will allow data to
 flow between the browser and the server dynamically, without requiring a
@@ -210,7 +211,7 @@ Most text-based interfaces are command-line interfaces (CLI), though
 some offer text menus and full-screen interfaces. Text-based interfaces
 contain nothing but characters, lines, and sometimes colors. Mouse
 capabilities are limited and vary from application to application.
-Therefore almost all interaction is through the keyboard. You can do
+Therefore, almost all interaction is through the keyboard. You can do
 some basic graphics, simulated with text, but there are not a lot of
 visual elements to these interfaces.
 
@@ -227,7 +228,7 @@ locally yourself.
 ==== CLI ====
 
 Command-line interfaces (CLI) use text prompts, commands, or menus. They
-have flags and options to modify your command. They take arguments that
+have flags and options to modify command execution. They take arguments that
 you want the command to act on, such as a file name. They are great for
 data manipulation because you can quickly use these commands (or create
 scripts containing many text commands) to manipulate data often a lot
@@ -240,19 +241,21 @@ because they are very quick to respond and minimize the amount of
 overhead sent over a network.
 
 On operating systems offering a GUI "desktop" environment, such as
-Windows or OSX, text-based interfaces are often run inside of a GUI
+Windows or OSX, text-based interfaces are often run inside of a graphical
 "window" to offer basic control of the application through "clipboard"
 features like copy and paste (using a mouse) or standard window buttons
-("close", "minimize", and "maximize"). CLIs require exact commands,
+such as "close", "minimize", and "maximize". CLIs require exact commands,
 including spelling, case, and syntax. You have to learn and memorize the
-commands and their usage to be productive with CLIs.
+commands and their usage to be productive with CLIs. The commands offer 
+some built-in help facilities, and there are extensive on-line reference
+manuals if you need more help with basic usage or advanced syntax.
 
 You can manipulate your data a lot faster using a CLI, in many cases,
 assuming you are familiar with the commands and their options. This
 takes practice, so those who make frequent use of a CLI will see greater
-productivity gains from using it compared to the occasional user. This
+productivity gains from using it, compared to the occasional user. This
 is why a CLI is less popular on computer systems designed for less
-technical or less specialized users.
+technical, less specialized, or more casual users.
 
 As you become a "power user" of a system, you will naturally look for
 efficiencies, like replacing many mouse clicks with a few keystrokes. As
@@ -268,7 +271,7 @@ though they might seem unfriendly or mysterious at first.
 The operating system we know as Microsoft Windows evolved from it's
 command-line ancestor called "Disk Operating System" (DOS). The
 command-line interpreter was a program called COMMAND.COM, later
-replaced by CMD.EXE in Windows NT and its modern decendents, including
+replaced by CMD.EXE in Windows NT and its modern descendants, including
 Windows XP, Vista, Windows 7, Windows 10 and the various Windows Server
 versions since Windows NT. PowerShell was released with Windows XP
 Service Pack 2 (SP2) and has been included with later versions of
@@ -279,9 +282,9 @@ the more modern features of Windows.
 ===== Bash =====
 
 The "Bourne Again Shell", or Bash, is the standard shell or command-line
-interface on Unix systems like Apple OSX and Unix-like systems like
+interface on Unix systems such as Apple OSX and Unix-like systems like
 Linux. You can also install Bash onto Windows with some third-party
-applications if you prefer the features or commands of Bash more than
+utilities if you prefer the features or commands of Bash more than
 those of DOS or PowerShell. Cygwin and GitBash are popular Bash
 implementations for Windows.
 
@@ -309,7 +312,7 @@ network connection.
 
 An example of using a remote API would be using the Google Maps API to
 geocode location information (like postal addresses), or to build custom
-maps using a base map layer from Google centered on your specified
+maps using a base map layer from Google, centered on your specified
 location with your preferred zoom level.
 
 Since APIs are accessed through program code, and code is usually
